@@ -1,141 +1,147 @@
 {
-  "atualizado": "19/11/2026 (OI do pregao 18/11)",
-  "pregao": "18/11/2026",
-  "virada": 170820,
-  "exterior": "Neutro",
-  "vix": "22,16 (-9,8%)",
+  "atualizado": "11/12/2026 20:46 (OI do pregao 10/12)",
+  "pregao": "10/12/2026",
+  "virada": 168530,
+  "exterior": "Risk On",
+  "vix": "23,25 (-11,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Senado aprovou o pacote fiscal; dolar a R$ 5,92 e ata do Fed dura pesam",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 3.180 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 179815,
+      "valor": 174975,
       "tipo": "resistencia"
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 174725,
+      "valor": 172515,
       "tipo": "resistencia"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 170820,
+      "valor": 168530,
       "tipo": "virada"
     },
     {
-      "nome": "Suporte forte (EWZ put + BOVA11 put)",
-      "valor": 168560,
+      "nome": "Suporte EWZ put",
+      "valor": 164040,
       "tipo": "suporte"
     },
     {
-      "nome": "Suporte forte (5 ativos)",
-      "valor": 168425,
+      "nome": "Suporte BOVA11 put",
+      "valor": 162370,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "179.335 - 179.815",
+      "faixa": "175.530 - 175.870",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "EWZ call, QQQ call, SPY call"
-    },
-    {
-      "faixa": "174.725 - 175.160",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "SPY virada, IWM call, BOVA11 call"
-    },
-    {
-      "faixa": "168.425 - 168.925",
-      "tipo": "Suporte",
-      "ativos": "5 ativos",
-      "detalhe": "SPY put, IWM put, EWZ put, BOVA11 put, SPX put"
+      "detalhe": "IWM call, SPY call, QQQ call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.323,63",
+      "preco": "7.066,17",
       "regime": "Negativo",
-      "detalhe": "Virada 8.299; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "730,20",
+      "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 756,95; suporte 730"
+      "detalhe": "Virada 722,54; suporte 705"
     },
     {
       "ticker": "QQQ",
-      "preco": "659,51",
+      "preco": "640,57",
       "regime": "Negativo",
-      "detalhe": "Virada 693,13; suporte 650"
+      "detalhe": "Virada 657,87; suporte 640"
     },
     {
       "ticker": "IWM",
-      "preco": "270,12",
+      "preco": "263,25",
       "regime": "Negativo",
-      "detalhe": "Virada 284,56; suporte 270"
+      "detalhe": "Virada 276,78; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,07",
+      "preco": "30,24",
       "regime": "Negativo",
-      "detalhe": "Virada 34,04; suporte 30; resistencia 32"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
     {
-      "hora": "10:30",
-      "evento": "EUA: Pedidos de seguro-desemprego",
+      "hora": "09:00",
+      "evento": "BR: IPCA de novembro (IBGE)",
       "impacto": "Alto",
-      "detalhe": "203 mil vs proj. 198 mil"
+      "detalhe": "0,36% vs proj. 0,35% • anterior 0,14%"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Fed Filadelfia (nov)",
+      "hora": "09:00",
+      "evento": "BR: IBC-Br de outubro (BC)",
+      "impacto": "Medio",
+      "detalhe": "0,1% vs proj. 0,2% • anterior -0,2%"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Câmara vota PEC do ajuste fiscal em 2º turno",
       "impacto": "Alto",
-      "detalhe": "Proj. 20,6; anterior 20,9"
+      "detalhe": "Texto-base aprovado, pacote desidratado"
     },
     {
-      "hora": "11:25",
-      "evento": "EUA: Jefferson (Fed) discursa",
+      "hora": "11:40",
+      "evento": "EUA: Discursos de Goolsbee e Barkin (Fed)",
       "impacto": "Medio",
-      "detalhe": ""
+      "detalhe": "Goolsbee: inflação é o grande problema; altas dependem dela"
     },
     {
-      "hora": "11:45",
-      "evento": "BR: Leilao do Tesouro",
+      "hora": "16:00",
+      "evento": "EUA: Discursos de Waller e Cook (Fed)",
       "impacto": "Medio",
-      "detalhe": "LTN e NTN-F"
+      "detalhe": "Falas de dirigentes do Fed (16h e 16h15)"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Indicadores antecedentes (out)",
-      "impacto": "Medio",
-      "detalhe": ""
+      "hora": "18:00",
+      "evento": "BR: Resultado da reunião extraordinária do CMN",
+      "impacto": "Baixo",
+      "detalhe": "Após o fechamento; pesa na abertura de segunda"
     }
   ],
   "noticias": [
     {
-      "titulo": "Senado aprova pacote fiscal; texto vai a Camara",
+      "titulo": "Pacote fiscal aprovado, mas desidratado pelo Congresso",
       "tema": "Fiscal - peso alto",
-      "vies": "Alta",
-      "url": "https://www.bomdiamercado.com.br/morning-call/senado-aprova-pacote-fiscal-mercado-pode-ter-alivio/"
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/economia/pacote-ajuste-fiscal-2027-divida-publica/"
     },
     {
-      "titulo": "Dolar sobe a R$ 5,92; BC vende US$ 1 bi",
-      "tema": "Cambio - peso alto",
+      "titulo": "Petróleo despenca e Petrobras cai quase 4%",
+      "tema": "Petróleo - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/impresso/noticia/2026/11/19/dolar-volta-a-subir-e-alcanca-r-586-juro-futuro-tem-alta.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/"
     },
     {
-      "titulo": "Ata do Fed sinaliza nova alta de juros",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "IPCA sobe 0,36% em novembro e trava corte da Selic",
+      "tema": "Juros - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/economia/ipca-novembro-sobe-036-alimentos-servicos-travam-corte-selic/"
+    },
+    {
+      "titulo": "IBC-Br abaixo do esperado reforça risco de recessão",
+      "tema": "Atividade - peso médio",
       "vies": "Baixa",
-      "url": "https://br.advfn.com/jornal/2026/11/ata-do-fomc-sinaliza-novos-aumentos-de-juros-nos-eua-e-reforca-preocupacao-com-inflacao"
+      "url": "https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/"
+    },
+    {
+      "titulo": "Minério tem queda semanal com menos estímulos na China",
+      "tema": "Minério / Vale - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/minerio-tem-queda-semanal-conforme-esperancas-de-novos-estimulos-na-china-diminuem/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
