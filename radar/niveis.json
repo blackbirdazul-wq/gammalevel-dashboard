@@ -1,5 +1,5 @@
 {
-  "atualizado": "11/12/2026 22:47 (OI do pregao 10/12)",
+  "atualizado": "12/12/2026 00:48 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -35,6 +35,12 @@
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, QQQ call"
+    },
+    {
+      "faixa": "163.800 - 164.110",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "SPY put, EWZ put, SPX put"
     }
   ],
   "exterior_lista": [
@@ -48,19 +54,19 @@
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 722,54; suporte 705"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "640,57",
       "regime": "Negativo",
-      "detalhe": "Virada 657,87; suporte 640"
+      "detalhe": "Virada 668,41; suporte 640"
     },
     {
       "ticker": "IWM",
       "preco": "263,25",
       "regime": "Negativo",
-      "detalhe": "Virada 276,78; suporte 260"
+      "detalhe": "Virada 285,69; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -71,72 +77,48 @@
   ],
   "agenda": [
     {
-      "hora": "09:00",
-      "evento": "BR: IPCA de novembro (IBGE)",
-      "impacto": "Alto",
-      "detalhe": "0,36% vs proj. 0,35% • anterior 0,14% • 12m 4,82%"
-    },
-    {
-      "hora": "09:00",
-      "evento": "BR: IBC-Br de outubro (BC)",
+      "hora": "08:25",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "0,1% vs proj. 0,2%"
+      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio após IPCA acima do teto"
     },
     {
-      "hora": "10:00",
-      "evento": "BR: Câmara vota PEC do ajuste fiscal (2º turno)",
-      "impacto": "Alto",
-      "detalhe": "Texto-base aprovado; pacote saiu desidratado"
-    },
-    {
-      "hora": "11:40",
-      "evento": "EUA: Goolsbee e Barkin (Fed) falam",
-      "impacto": "Medio",
-      "detalhe": "Goolsbee: inflação é o grande problema; altas dependem dela"
-    },
-    {
-      "hora": "16:00",
-      "evento": "EUA: Christopher Waller (Fed) fala",
-      "impacto": "Medio",
-      "detalhe": "Apoiou alta de 0,25 pp; projeções com sinal hawkish adequado"
-    },
-    {
-      "hora": "16:15",
-      "evento": "EUA: Lisa Cook (Fed) fala",
-      "impacto": "Medio",
-      "detalhe": "Vê mais 2 ou 3 altas de juros necessárias"
+      "hora": "15:00",
+      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
+      "impacto": "Baixo",
+      "detalhe": "Dados parciais do mês"
     }
   ],
   "noticias": [
     {
-      "titulo": "Câmara aprova PEC do ajuste fiscal, mas pacote desidratado",
+      "titulo": "Câmara aprova pacote fiscal diluído; Ibov cai 3% na semana",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-e-texto-segue-para-sancao-no-congresso/"
+      "url": "https://www.moneytimes.com.br/ibovespa-cai-x-com-aprovacao-do-pacote-fiscal-na-camara-e-queda-da-petrobras-davs/"
     },
     {
-      "titulo": "Petróleo cai ~6% com novo governo em Israel; Petrobras -4%",
+      "titulo": "Brent despenca 6% e Petrobras cai ~4%, puxando o Ibovespa",
       "tema": "Petróleo - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
     },
     {
-      "titulo": "Lisa Cook: Fed ainda precisa subir juros mais 2 ou 3 vezes",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "IPCA de 0,36% estoura teto (4,82% em 12m); Selic alta",
+      "tema": "Inflação/Selic - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/"
+      "url": "https://www.infomoney.com.br/economia/ipca-novembro-sobe-036-alimentos-servicos-travam-corte-selic/"
     },
     {
-      "titulo": "IPCA de novembro sobe 0,36%, em linha; 12 meses em 4,82%",
-      "tema": "Inflação - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/"
+      "titulo": "Minério cai 6,3% na semana e vai à mínima em 4 anos",
+      "tema": "Minério/Vale - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/minerio-tem-queda-semanal-conforme-esperancas-de-novos-estimulos-na-china-diminuem/"
     },
     {
-      "titulo": "IBC-Br sobe 0,1% em outubro, abaixo do esperado",
-      "tema": "Atividade - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/"
+      "titulo": "Juros futuros caem com tombo do petróleo",
+      "tema": "Juros - peso médio",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/11/juros-futuros-tem-queda-em-dia-de-tombo-dos-precos-do-petroleo.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
