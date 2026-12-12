@@ -1,5 +1,5 @@
 {
-  "atualizado": "12/12/2026 04:48 (OI do pregao 10/12)",
+  "atualizado": "12/12/2026 09:46 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -60,13 +60,13 @@
       "ticker": "QQQ",
       "preco": "640,57",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 668,41; suporte 640"
     },
     {
       "ticker": "IWM",
       "preco": "263,25",
       "regime": "Negativo",
-      "detalhe": "Virada 284,95; suporte 260"
+      "detalhe": "Virada 285,69; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -78,9 +78,15 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "Projeções de Selic, IPCA, câmbio e PIB após Copom e IPCA"
+      "detalhe": "1º Focus após IPCA nov. 0,36% e Selic mantida em 13,75%"
+    },
+    {
+      "hora": "10:15",
+      "evento": "BR: Monitor do PIB-FGV (out)",
+      "impacto": "Baixo",
+      "detalhe": "Sem projeção divulgada"
     },
     {
       "hora": "15:00",
@@ -91,34 +97,34 @@
   ],
   "noticias": [
     {
-      "titulo": "Pacote fiscal aprovado, mas desidratado no Congresso",
-      "tema": "Fiscal - peso alto",
+      "titulo": "Petróleo cai 6% e Petrobras tomba ~4%; Ibov -3% na semana",
+      "tema": "Petróleo/Petrobras - peso alto",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
     },
     {
-      "titulo": "Brent cai 6% e Petrobras recua cerca de 4%",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Pacote fiscal aprovado, mas desidratado no Congresso",
+      "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://br.investing.com/news/stock-market-news/ibovespa-fecha-em-queda-com-perdas-de-petrobras-dados-economicos-e-ajuste-fiscal-2152370"
+      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-11-12-26-lils-davs/"
     },
     {
-      "titulo": "Fed sinaliza mais altas de juros em 2027",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "Fed acena mais altas de juros em 2027; IA pesa em NY",
+      "tema": "Juros EUA - peso médio",
       "vies": "Baixa",
-      "url": "https://oglobo.globo.com/economia/financas/noticia/2026/12/11/dolar-bolsa-hoje-frustracao-com-pacote-fiscal-e-pressao-externa.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026"
     },
     {
-      "titulo": "IPCA em linha; IBC-Br abaixo do esperado",
-      "tema": "Inflação/Atividade - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
-    },
-    {
-      "titulo": "Ata do Copom (15) e RPM (17) no radar da semana",
+      "titulo": "Ata do Copom (ter) e RPM (qui) após IPCA acima do teto",
       "tema": "Juros BR - peso médio",
       "vies": "Neutro",
-      "url": "https://realnacional.ai/noticia/selic-ata-copom-relatorio-bc-pacote-fiscal-galipolo/"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-central-justifica-selic-estacionada-enquanto-europa-e-japao-fecham-o-ano-dos-juros/"
+    },
+    {
+      "titulo": "Dólar cai a R$ 5,75, mas Ibovespa recua 3% na semana",
+      "tema": "Câmbio - peso baixo",
+      "vies": "Neutro",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
