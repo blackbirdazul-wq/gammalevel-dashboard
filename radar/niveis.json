@@ -1,5 +1,5 @@
 {
-  "atualizado": "12/12/2026 12:47 (OI do pregao 10/12)",
+  "atualizado": "12/12/2026 13:48 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 174970,
+      "valor": 174975,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 164035,
+      "valor": 164040,
       "tipo": "suporte"
     },
     {
@@ -31,13 +31,13 @@
   ],
   "confluencias": [
     {
-      "faixa": "175.525 - 175.865",
+      "faixa": "175.530 - 175.870",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, QQQ call"
     },
     {
-      "faixa": "163.795 - 164.105",
+      "faixa": "163.800 - 164.110",
       "tipo": "Suporte",
       "ativos": "3 ativos",
       "detalhe": "SPY put, EWZ put, SPX put"
@@ -66,7 +66,7 @@
       "ticker": "IWM",
       "preco": "263,25",
       "regime": "Negativo",
-      "detalhe": "Virada 285,69; suporte 260"
+      "detalhe": "Virada 284,95; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -78,53 +78,47 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB)",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "1º Focus após IPCA nov. 0,36% e Selic mantida em 13,75%"
-    },
-    {
-      "hora": "10:15",
-      "evento": "BR: Monitor do PIB-FGV (out)",
-      "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "1º Focus após IPCA nov 0,36% e Selic mantida em 13,75%"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Dado semanal; sem projeção publicada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Petróleo cai 6% e Petrobras tomba ~4%; Ibov -3% na semana",
-      "tema": "Petróleo/Petrobras - peso alto",
+      "titulo": "Pacote fiscal aprovado, mas desidratado no Congresso",
+      "tema": "Fiscal - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
+    },
+    {
+      "titulo": "Brent despenca 6% e Petrobras tomba ~4%; Ibov -3% na semana",
+      "tema": "Petróleo - peso alto",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
     },
     {
-      "titulo": "Pacote fiscal aprovado, mas desidratado no Congresso",
-      "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-11-12-26-lils-davs/"
-    },
-    {
-      "titulo": "Fed acena mais altas de juros em 2027; IA pesa em NY",
-      "tema": "Juros EUA - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026"
-    },
-    {
-      "titulo": "Ata do Copom (ter) e RPM (qui) após IPCA acima do teto",
+      "titulo": "IPCA a 4,82% em 12 meses; ata do Copom sai na terça",
       "tema": "Juros BR - peso médio",
-      "vies": "Neutro",
+      "vies": "Baixa",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-central-justifica-selic-estacionada-enquanto-europa-e-japao-fecham-o-ano-dos-juros/"
     },
     {
-      "titulo": "Dólar cai a R$ 5,75, mas Ibovespa recua 3% na semana",
-      "tema": "Câmbio - peso baixo",
+      "titulo": "Fed sobe juros e retoma compra extra de US$ 10 bi em T-bills",
+      "tema": "Juros EUA - peso médio",
       "vies": "Neutro",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/"
+      "url": "https://infomoney.com.br/mundo/fed-retomara-compra-adicional-de-us-10-bi-em-t-bills-para-fins-de-gestao-de-reservas/"
+    },
+    {
+      "titulo": "Vale sobe com visão positiva do Jefferies para 2027",
+      "tema": "Vale/Minério - peso baixo",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-avanca-com-alivio-no-petroleo-e-nos-juros-futuros-petrobras-cai-mais-de-2percent.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
