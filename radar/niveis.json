@@ -1,5 +1,5 @@
 {
-  "atualizado": "13/12/2026 02:48 (OI do pregao 10/12)",
+  "atualizado": "13/12/2026 03:48 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -78,24 +78,18 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
-      "impacto": "Medio",
-      "detalhe": "Anterior: mediana Selic fim de 2026 em 13,75%"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Pesquisa de Expectativas de Empresas (Firmus) – BC",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
-    },
-    {
-      "hora": "15:00",
-      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
-      "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Anterior: mediana Selic 13,75% no fim de 2026"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Houthis atacam instalações de petróleo e gás sauditas",
+      "tema": "Petróleo - peso alto",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/"
+    },
     {
       "titulo": "Pacote fiscal desidratado aumenta pressão sobre Trabuco",
       "tema": "Fiscal - peso alto",
@@ -103,28 +97,22 @@
       "url": "https://valor.globo.com/politica/noticia/2026/12/12/anlise-saldo-da-votao-do-pacote-fiscal-aumenta-presso-sobre-trabuco.ghtml"
     },
     {
-      "titulo": "Brent cai 6% e Petrobras tomba; Ibovespa perde 3% na semana",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Ibovespa cai 3% na semana com tombo da Petrobras",
+      "tema": "Petrobras - peso médio",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
     },
     {
-      "titulo": "Fed mais duro pesa; Ibovespa fecha aos 165 mil pontos",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Baixa",
-      "url": "https://br.advfn.com/noticias/PAPERBR/2026/artigo/99888803"
-    },
-    {
-      "titulo": "IPCA 0,36% em nov.; ata do Copom sai na terça",
-      "tema": "Juros BR - peso médio",
+      "titulo": "Ata do Copom e RPM na semana após IPCA de 0,36%",
+      "tema": "Juros - peso médio",
       "vies": "Neutro",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-central-justifica-selic-estacionada-enquanto-europa-e-japao-fecham-o-ano-dos-juros/"
     },
     {
-      "titulo": "Minério recua em Singapura e petróleo limita alta da bolsa",
-      "tema": "Commodities - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/"
+      "titulo": "Câmara aprova PEC do ajuste fiscal em 2º turno",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-e-texto-segue-para-sancao-no-congresso/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
