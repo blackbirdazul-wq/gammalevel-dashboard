@@ -1,5 +1,5 @@
 {
-  "atualizado": "13/12/2026 06:47 (OI do pregao 10/12)",
+  "atualizado": "13/12/2026 08:47 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -54,19 +54,19 @@
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 733,85; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "640,57",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 668,41; suporte 640"
     },
     {
       "ticker": "IWM",
       "preco": "263,25",
       "regime": "Negativo",
-      "detalhe": "Virada 285,69; suporte 260"
+      "detalhe": "Virada 284,95; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -78,41 +78,53 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB)",
+      "evento": "BR: Boletim Focus (BC) – 1º após Copom manter Selic em 13,75%",
+      "impacto": "Medio",
+      "detalhe": "Projeções de IPCA, Selic, câmbio e PIB; IPCA 2026 anterior 5,18%"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Pesquisa de Expectativas de Empresas (Firmus/BC)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: mediana Selic 13,75% no fim de 2026"
+      "detalhe": "Sem projeção de consenso divulgada"
+    },
+    {
+      "hora": "15:00",
+      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
+      "impacto": "Baixo",
+      "detalhe": "Dado semanal; sem projeção de consenso"
     }
   ],
   "noticias": [
     {
-      "titulo": "Houthis atacam instalações de petróleo e gás sauditas",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/"
-    },
-    {
-      "titulo": "Pacote fiscal desidratado aumenta pressão sobre Trabuco",
+      "titulo": "Pacote fiscal desidratado mantém Ibovespa em queda semanal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/12/anlise-saldo-da-votao-do-pacote-fiscal-aumenta-presso-sobre-trabuco.ghtml"
+      "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils"
     },
     {
-      "titulo": "Ibovespa cai 3% na semana com tombo da Petrobras",
-      "tema": "Petrobras - peso médio",
+      "titulo": "Analistas cortam preços-alvo da Petrobras após novo plano",
+      "tema": "Petrobras - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/13/analistas-cortam-preos-alvo-da-petrobras-aps-aumento-dos-investimentos-previstos-pela-estatal.ghtml"
     },
     {
-      "titulo": "Ata do Copom e RPM na semana após IPCA de 0,36%",
+      "titulo": "Bloqueio dos EUA ao petróleo iraniano à China agita oferta",
+      "tema": "Petróleo - peso médio",
+      "vies": "Neutro",
+      "url": "https://br.investing.com/news/economy-news/guerra-do-ira-aprofunda-crise-energetica-com-bloqueio-de-petroleo-a-china-2152741"
+    },
+    {
+      "titulo": "Ata do Copom e IPCA acima do teto pautam juros na semana",
       "tema": "Juros - peso médio",
       "vies": "Neutro",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-central-justifica-selic-estacionada-enquanto-europa-e-japao-fecham-o-ano-dos-juros/"
     },
     {
-      "titulo": "Câmara aprova PEC do ajuste fiscal em 2º turno",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Ibovespa fecha a 165.174 pts e dólar cai a R$ 5,75",
+      "tema": "Câmbio - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-e-texto-segue-para-sancao-no-congresso/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
