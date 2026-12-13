@@ -1,5 +1,5 @@
 {
-  "atualizado": "13/12/2026 12:49 (OI do pregao 10/12)",
+  "atualizado": "13/12/2026 16:52 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -54,7 +54,7 @@
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 733,85; suporte 700"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -77,23 +77,35 @@
   ],
   "agenda": [
     {
-      "hora": "08:30",
+      "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "1º pós-Copom (Selic mantida em 13,75%); projeções Selic/IPCA"
+      "detalhe": "Expectativas p/ Selic, IPCA, câmbio e PIB; Selic em 13,75%"
     },
     {
-      "hora": "10:15",
-      "evento": "BR: Monitor do PIB de outubro (FGV)",
+      "hora": "10:00",
+      "evento": "EUA: Casa Branca: comitê de inquérito sobre Lisa Cook (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Pressão sobre o Fed; Cook não deve participar"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Pesquisa de Expectativas de Empresas (Firmus/BC)",
       "impacto": "Baixo",
-      "detalhe": "Atividade; IBC-Br de out. veio abaixo do esperado"
+      "detalhe": "Sem projeção divulgada"
+    },
+    {
+      "hora": "15:00",
+      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
+      "impacto": "Baixo",
+      "detalhe": "Sem projeção divulgada"
     }
   ],
   "noticias": [
     {
       "titulo": "Pacote fiscal desidratado; economistas veem insuficiência",
       "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/"
     },
     {
@@ -103,22 +115,22 @@
       "url": "https://valor.globo.com/empresas/noticia/2026/12/13/analistas-cortam-preos-alvo-da-petrobras-aps-aumento-dos-investimentos-previstos-pela-estatal.ghtml"
     },
     {
-      "titulo": "Brent despenca 6% e Petrobras derruba Ibovespa (-3% semana)",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Ibovespa cede 3% na semana com tombo do petróleo e Petrobras",
+      "tema": "Petróleo - peso médio",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
     },
     {
-      "titulo": "Fed hawkish: quanto o S&P 500 precisa cair p/ mudar rumo",
+      "titulo": "Fed sinaliza mais altas em 2027; S&P 500 no radar",
       "tema": "Juros EUA - peso médio",
       "vies": "Baixa",
       "url": "https://www.moneytimes.com.br/sp-500-teria-de-cair-mais-10-para-fed-considerar-mudanca-de-rumo-diz-pesquisador-igdl/"
     },
     {
-      "titulo": "Live de Lula sem ministros; recado pesa sobre Trabuco",
-      "tema": "Política - peso médio",
+      "titulo": "Semana tem ata do Copom (ter) e RPM com Selic em 13,75%",
+      "tema": "Juros BR - peso médio",
       "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/o-mercado-esperava-ministros-recebeu-zeca-pagodinho-e-torcida-pelo-palmeiras-o-que-lula-sinalizou-na-live-jcav/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/13/agenda-de-mercados-ata-do-copom-e-reunioes-de-bce-boj-e-boe-sao-destaque.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
