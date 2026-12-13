@@ -1,5 +1,5 @@
 {
-  "atualizado": "13/12/2026 11:47 (OI do pregao 10/12)",
+  "atualizado": "13/12/2026 12:49 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -48,7 +48,7 @@
       "ticker": "SPX",
       "preco": "7.066,17",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.342; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -60,7 +60,7 @@
       "ticker": "QQQ",
       "preco": "640,57",
       "regime": "Negativo",
-      "detalhe": "Virada 668,41; suporte 640"
+      "detalhe": "Virada 678,82; suporte 620"
     },
     {
       "ticker": "IWM",
@@ -77,30 +77,24 @@
   ],
   "agenda": [
     {
-      "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC) – 1º após Copom manter Selic em 13,75%",
+      "hora": "08:30",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "Projeções de IPCA, Selic, câmbio e PIB; IPCA 2026 anterior 5,18%"
+      "detalhe": "1º pós-Copom (Selic mantida em 13,75%); projeções Selic/IPCA"
     },
     {
-      "hora": "10:00",
-      "evento": "BR: Pesquisa de Expectativas de Empresas (Firmus/BC)",
+      "hora": "10:15",
+      "evento": "BR: Monitor do PIB de outubro (FGV)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção de consenso divulgada"
-    },
-    {
-      "hora": "15:00",
-      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
-      "impacto": "Baixo",
-      "detalhe": "Dado semanal; sem projeção de consenso"
+      "detalhe": "Atividade; IBC-Br de out. veio abaixo do esperado"
     }
   ],
   "noticias": [
     {
-      "titulo": "Pacote fiscal desidratado mantém Ibovespa em queda semanal",
+      "titulo": "Pacote fiscal desidratado; economistas veem insuficiência",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils"
+      "url": "https://moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/"
     },
     {
       "titulo": "Analistas cortam preços-alvo da Petrobras após novo plano",
@@ -109,22 +103,22 @@
       "url": "https://valor.globo.com/empresas/noticia/2026/12/13/analistas-cortam-preos-alvo-da-petrobras-aps-aumento-dos-investimentos-previstos-pela-estatal.ghtml"
     },
     {
-      "titulo": "Bloqueio dos EUA ao petróleo iraniano à China agita oferta",
-      "tema": "Petróleo - peso médio",
-      "vies": "Neutro",
-      "url": "https://br.investing.com/news/economy-news/guerra-do-ira-aprofunda-crise-energetica-com-bloqueio-de-petroleo-a-china-2152741"
+      "titulo": "Brent despenca 6% e Petrobras derruba Ibovespa (-3% semana)",
+      "tema": "Petróleo - peso alto",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml"
     },
     {
-      "titulo": "Ata do Copom e IPCA acima do teto pautam juros na semana",
-      "tema": "Juros - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-central-justifica-selic-estacionada-enquanto-europa-e-japao-fecham-o-ano-dos-juros/"
+      "titulo": "Fed hawkish: quanto o S&P 500 precisa cair p/ mudar rumo",
+      "tema": "Juros EUA - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.moneytimes.com.br/sp-500-teria-de-cair-mais-10-para-fed-considerar-mudanca-de-rumo-diz-pesquisador-igdl/"
     },
     {
-      "titulo": "Ibovespa fecha a 165.174 pts e dólar cai a R$ 5,75",
-      "tema": "Câmbio - peso médio",
+      "titulo": "Live de Lula sem ministros; recado pesa sobre Trabuco",
+      "tema": "Política - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026"
+      "url": "https://www.moneytimes.com.br/o-mercado-esperava-ministros-recebeu-zeca-pagodinho-e-torcida-pelo-palmeiras-o-que-lula-sinalizou-na-live-jcav/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
