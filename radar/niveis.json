@@ -1,5 +1,5 @@
 {
-  "atualizado": "14/12/2026 00:54 (OI do pregao 10/12)",
+  "atualizado": "14/12/2026 01:56 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 174970,
+      "valor": 174975,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 164035,
+      "valor": 164040,
       "tipo": "suporte"
     },
     {
@@ -31,13 +31,13 @@
   ],
   "confluencias": [
     {
-      "faixa": "175.525 - 175.865",
+      "faixa": "175.530 - 175.870",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, QQQ call"
     },
     {
-      "faixa": "163.795 - 164.105",
+      "faixa": "163.800 - 164.110",
       "tipo": "Suporte",
       "ativos": "3 ativos",
       "detalhe": "SPY put, EWZ put, SPX put"
@@ -48,13 +48,13 @@
       "ticker": "SPX",
       "preco": "7.066,17",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.342; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 733,85; suporte 700"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -78,53 +78,65 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: BC: Relatório Focus (semanal)",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "Expectativas de IPCA, Selic, PIB e câmbio"
+      "detalhe": "Anterior: IPCA 2026 5,18% • 2027 5,32%"
     },
     {
       "hora": "10:00",
-      "evento": "BR: BC: Pesquisa de Expectativas de Empresas (Firmus)",
+      "evento": "EUA: Comitê da Casa Branca sobre Lisa Cook (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Inquérito sobre a diretora do Fed; até 4h de duração"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Pesquisa de Expectativas de Empresas (Firmus)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção de consenso"
+      "detalhe": "Sem projeção divulgada"
+    },
+    {
+      "hora": "10:15",
+      "evento": "BR: Monitor do PIB FGV (out)",
+      "impacto": "Baixo",
+      "detalhe": "Sem projeção divulgada"
     },
     {
       "hora": "15:00",
-      "evento": "BR: Secex: Balança comercial (semanal)",
+      "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção de consenso"
+      "detalhe": "Sem projeção divulgada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Pacote fiscal desidratado derruba Ibovespa",
+      "titulo": "Petróleo sobe após mínimas de 4 meses; Petrobras no foco",
+      "tema": "Petróleo - peso alto",
+      "vies": "Alta",
+      "url": "https://br.investing.com/news/commodities-news/petroleo-sobe-apos-minimas-de-4-meses-com-preocupacoes-de-excesso-de-oferta-2152850"
+    },
+    {
+      "titulo": "Futuros de NY sobem após perdas semanais com IA e juros",
+      "tema": "Exterior - peso alto",
+      "vies": "Alta",
+      "url": "https://br.investing.com/news/stock-market-news/futuros-americanos-sobem-apos-perdas-semanais-com-ia-e-juros-2152847"
+    },
+    {
+      "titulo": "Ibovespa cai 3% na semana com pacote fiscal desidratado",
       "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
-    },
-    {
-      "titulo": "Fed sobe juros e dot plot prevê mais 2 altas em 2027",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/"
-    },
-    {
-      "titulo": "Analistas cortam preço-alvo da Petrobras",
-      "tema": "Petrobras - peso médio",
-      "vies": "Baixa",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/13/analistas-cortam-preos-alvo-da-petrobras-aps-aumento-dos-investimentos-previstos-pela-estatal.ghtml"
-    },
-    {
-      "titulo": "Petróleo cai mais de 5% e Petrobras tomba ~4%",
-      "tema": "Petróleo - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/do-risco-fiscal-ao-futuro-da-selic-ibovespa-enfrenta-mais-um-teste-apos-semana-turbulenta/"
-    },
-    {
-      "titulo": "Ata do Copom (terça) e RPM com Selic em 13,75%",
-      "tema": "Juros BR - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-cai-3-na-semana-com-repercussao-do-pacote-fiscal-e-decisoes-de-juros/"
+    },
+    {
+      "titulo": "Dólar global perto da máxima de 21 meses pós-alta do Fed",
+      "tema": "Câmbio - peso médio",
+      "vies": "Baixa",
+      "url": "https://br.investing.com/news/forex-news/moedas-asiaticas-estaveis-enquanto-dolar-se-mantem-perto-de-maxima-de-21-meses-2152880"
+    },
+    {
+      "titulo": "Semana tem ata do Copom e decisões de BCE, BoJ e BoE",
+      "tema": "Juros - peso médio",
+      "vies": "Neutro",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/13/agenda-de-mercados-ata-do-copom-e-reunioes-de-bce-boj-e-boe-sao-destaque.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
