@@ -1,13 +1,18 @@
 {
-  "atualizado": "14/12/2026 15:06 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 16:07 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168215,
   "exterior": "Risk Off",
-  "vix": "23,95 (+3,0%)",
+  "vix": "23,38 (+0,6%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 4.615 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 4.505 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 175665,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Virada BOVA11",
       "valor": 168215,
@@ -19,59 +24,54 @@
       "tipo": "resistencia"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 164965,
-      "tipo": "resistencia"
+      "nome": "Suporte EWZ put",
+      "valor": 164685,
+      "tipo": "suporte"
     },
     {
       "nome": "Suporte BOVA11 put",
       "valor": 162635,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 159465,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "163.170 - 163.405",
+      "faixa": "162.635 - 163.180",
       "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "SPY put, QQQ put, SPX put"
+      "ativos": "4 ativos",
+      "detalhe": "SPY put, QQQ put, SPX put, BOVA11 put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.018,48",
+      "preco": "7.032,79",
       "regime": "Negativo",
-      "detalhe": "Virada 8.390; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "700,83",
+      "preco": "702,28",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 725,87; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "636,41",
+      "preco": "637,93",
       "regime": "Negativo",
-      "detalhe": "Virada 666,30; suporte 635"
+      "detalhe": "Virada 665,85; suporte 635"
     },
     {
       "ticker": "IWM",
-      "preco": "261,75",
+      "preco": "262,19",
       "regime": "Negativo",
-      "detalhe": "Virada 283,89; suporte 260"
+      "detalhe": "Virada 283,71; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,75",
+      "preco": "29,82",
       "regime": "Negativo",
-      "detalhe": "Virada 31,24; suporte 29; resistência 30"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
@@ -79,57 +79,69 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2026 5,20% vs 5,18% ant. • Selic 2027 13% (estável)"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Pesquisa Firmus (BC)",
-      "impacto": "Baixo",
-      "detalhe": "IPCA 2026 5,1% (de 5,0%) • 2027 5,0% (de 4,5%)"
+      "detalhe": "IPCA 2026: 5,20% • anterior 5,18%; Selic 2027 13% (estável)"
     },
     {
       "hora": "10:15",
-      "evento": "BR: Monitor do PIB-FGV (out)",
+      "evento": "BR: Monitor do PIB FGV (out)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: estável em set (m/m)"
+      "detalhe": "Anterior: setembro estável (m/m)"
+    },
+    {
+      "hora": "11:11",
+      "evento": "EUA: Musalem (Fed St. Louis) fala à CNBC",
+      "impacto": "Medio",
+      "detalhe": "Juros ainda não restritivos; prevê mais altas até 2º tri"
+    },
+    {
+      "hora": "13:30",
+      "evento": "EUA: Leilão de T-bills de 3 meses",
+      "impacto": "Baixo",
+      "detalhe": "Anterior 4,255%"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Semanal"
+      "detalhe": "2ª semana dez: superávit de US$ 1,459 bi"
+    },
+    {
+      "hora": "18:00",
+      "evento": "EUA: Balanço Oracle (após fechamento)",
+      "impacto": "Medio",
+      "detalhe": "Após fechamento de NY; teste para tech na abertura de amanhã"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa cai a 164 mil pts pressionado por Vale (-3%)",
+      "titulo": "Vale e siderúrgicas caem com 3ª baixa seguida do minério",
       "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
+      "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/"
     },
     {
-      "titulo": "Dólar sobe a R$ 5,78 em sintonia com o exterior",
-      "tema": "Câmbio - peso alto",
+      "titulo": "Ibovespa recua com Vale e desconfiança fiscal",
+      "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-recua-com-vale-e-desconfianca-fiscal-em-dia-de-liquidez-reduzida.ghtml"
+    },
+    {
+      "titulo": "Musalem (Fed): juros não são restritivos e precisam subir",
+      "tema": "Juros EUA - peso médio",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/14/juros-ainda-nao-sao-restritivos-e-precisam-subir-diz-musalem-do-fed.ghtml"
     },
     {
       "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%",
-      "tema": "Juros / Inflação - peso médio",
+      "tema": "Inflação / Juros - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
     },
     {
-      "titulo": "Durigan: BRB não será comprado pela Caixa nem federalizado",
-      "tema": "Bancos - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/durigan-diz-que-caminho-para-brb-nao-passa-por-compra-pela-caixa-ou-federalizacao/"
-    },
-    {
-      "titulo": "Dino vota por manter início da jornada 5x2 em 16/12",
-      "tema": "Fiscal / Custos - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/"
+      "titulo": "Dólar sobe a R$ 5,77 em sintonia com o exterior",
+      "tema": "Câmbio - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
