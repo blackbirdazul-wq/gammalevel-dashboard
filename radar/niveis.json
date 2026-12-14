@@ -1,153 +1,134 @@
 {
-  "atualizado": "14/12/2026 12:02 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 13:04 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
-  "virada": 168570,
+  "virada": 168215,
   "exterior": "Risk On",
-  "vix": "22,43 (-3,5%)",
+  "vix": "22,34 (-3,9%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 4.155 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 4.255 pts",
   "niveis": [
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 180345,
-      "tipo": "resistencia"
-    },
-    {
-      "nome": "Resist. BOVA11 call wall",
-      "valor": 172800,
-      "tipo": "resistencia"
-    },
-    {
       "nome": "Virada BOVA11",
-      "valor": 168570,
+      "valor": 168215,
       "tipo": "virada"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 163950,
-      "tipo": "suporte"
+      "nome": "Resist. BOVA11 call wall",
+      "valor": 167720,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 164125,
+      "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
       "valor": 162635,
       "tipo": "suporte"
-    }
-  ],
-  "confluencias": [
-    {
-      "faixa": "168.120 - 168.570",
-      "tipo": "Pivo",
-      "ativos": "3 ativos",
-      "detalhe": "BOVA11 virada, QQQ virada, SPY virada"
     },
     {
-      "faixa": "162.140 - 162.635",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "BOVA11 put, QQQ put, SPY put"
+      "nome": "Suporte EWZ put",
+      "valor": 158655,
+      "tipo": "suporte"
     }
   ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.108,65",
+      "preco": "7.092,10",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.260; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "709,82",
+      "preco": "708,22",
       "regime": "Negativo",
-      "detalhe": "Virada 725,82; suporte 700"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "648,10",
+      "preco": "645,62",
       "regime": "Negativo",
-      "detalhe": "Virada 663,77; suporte 640"
+      "detalhe": "Virada 678,82; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "265,19",
+      "preco": "264,28",
       "regime": "Negativo",
-      "detalhe": "Virada 283,60; suporte 260"
+      "detalhe": "Virada 283,36; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,09",
+      "preco": "29,97",
       "regime": "Negativo",
-      "detalhe": "Virada 31,23; suporte 30; resistência 33"
+      "detalhe": "Virada 31,24; suporte 29; resistência 30"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
-      "impacto": "Medio",
-      "detalhe": "IPCA 2026 a 5,20% vs 5,18% anterior • Selic 2027 em 13%"
+      "impacto": "Alto",
+      "detalhe": "IPCA 2026: 5,20% vs 5,18% anterior • Selic 2027: 13% (estável)"
     },
     {
       "hora": "10:15",
       "evento": "BR: Monitor do PIB-FGV (outubro)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: setembro estável vs agosto"
-    },
-    {
-      "hora": "11:07",
-      "evento": "BR: Pesquisa Firmus (BC)",
-      "impacto": "Medio",
-      "detalhe": "Empresas: IPCA 2026 5,1% (de 5,0%); PIB 2026 1,7% (de 1,9%)"
+      "detalhe": "Anterior: 3º tri -0,2% t/t; setembro estável"
     },
     {
       "hora": "11:22",
-      "evento": "EUA: Musalem (Fed St. Louis) à CNBC",
+      "evento": "EUA: Musalem (Fed St. Louis) fala à CNBC",
       "impacto": "Medio",
-      "detalhe": "Juros não são restritivos; prevê mais algumas altas"
+      "detalhe": "Juros ainda não restritivos; prevê mais altas até a primavera"
     },
     {
       "hora": "15:00",
-      "evento": "BR: Balança comercial semanal",
+      "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Ainda não divulgada"
+      "detalhe": "Sem projeção divulgada"
     },
     {
       "hora": "18:00",
-      "evento": "EUA: Balanço da Oracle (após o fechamento)",
+      "evento": "EUA: Balanço da Oracle (após fechamento de NY)",
       "impacto": "Medio",
-      "detalhe": "Teste para tecnologia/IA; pesa na abertura de terça"
+      "detalhe": "Teste para o setor de tecnologia/IA; pesa na abertura de amanhã"
     }
   ],
   "noticias": [
     {
-      "titulo": "Minério cai pelo 3º dia e Vale e siderúrgicas pesam",
-      "tema": "Minério/Vale - peso alto",
+      "titulo": "Vale cai com minério no menor nível desde 2022",
+      "tema": "Minério - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/"
     },
     {
-      "titulo": "Ibovespa recua com Vale e desconfiança fiscal",
-      "tema": "Fiscal/Juros - peso alto",
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%; DIs sobem",
+      "tema": "Juros BR - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
+    },
+    {
+      "titulo": "Ibovespa recua com Vale e desconfiança fiscal; bancos caem",
+      "tema": "Fiscal - peso médio",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-recua-com-vale-e-desconfianca-fiscal-em-dia-de-liquidez-reduzida.ghtml"
     },
     {
-      "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%",
-      "tema": "Inflação - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/"
-    },
-    {
-      "titulo": "Musalem (Fed) defende mais altas de juros; dólar a R$5,77",
+      "titulo": "Musalem (Fed) defende mais altas; dólar sobe a R$ 5,77",
       "tema": "Juros EUA - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
     },
     {
-      "titulo": "Petrobras retoma Albacora e soma ao menos 30 mil bpd",
+      "titulo": "Petrobras sobe com petróleo e retomada de Albacora",
       "tema": "Petrobras - peso baixo",
       "vies": "Alta",
-      "url": "https://br.investing.com/news/commodities-news/petrobras-retoma-producao-no-campo-de-albacora-e-preve-adicionar-ao-menos-30-mil-bpd-2153360"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
