@@ -1,9 +1,9 @@
 {
-  "atualizado": "14/12/2026 03:56 (OI do pregao 10/12)",
+  "atualizado": "14/12/2026 05:57 (OI do pregao 10/12)",
   "pregao": "10/12/2026",
   "virada": 0,
   "exterior": "Risk On",
-  "vix": "23,25 (-11,4%)",
+  "vix": "22,91 (-1,5%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
@@ -54,7 +54,7 @@
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 733,85; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -80,63 +80,45 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "Anterior: IPCA 2026 5,18% • 2027 5,32%"
-    },
-    {
-      "hora": "10:00",
-      "evento": "EUA: Comitê da Casa Branca sobre Lisa Cook (Fed)",
-      "impacto": "Medio",
-      "detalhe": "Inquérito sobre a diretora do Fed; até 4h de duração"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Pesquisa de Expectativas de Empresas (Firmus)",
-      "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
-    },
-    {
-      "hora": "10:15",
-      "evento": "BR: Monitor do PIB FGV (out)",
-      "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Anterior: IPCA 2027 5,32% • PIB 2027 0,71%"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Dado semanal"
     }
   ],
   "noticias": [
     {
-      "titulo": "Petróleo sobe após mínimas de 4 meses; Petrobras no foco",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
-      "url": "https://br.investing.com/news/commodities-news/petroleo-sobe-apos-minimas-de-4-meses-com-preocupacoes-de-excesso-de-oferta-2152850"
-    },
-    {
-      "titulo": "Futuros de NY sobem após perdas semanais com IA e juros",
-      "tema": "Exterior - peso alto",
-      "vies": "Alta",
-      "url": "https://br.investing.com/news/stock-market-news/futuros-americanos-sobem-apos-perdas-semanais-com-ia-e-juros-2152847"
-    },
-    {
-      "titulo": "Ibovespa cai 3% na semana com pacote fiscal desidratado",
+      "titulo": "Ajuste desidratado aumenta pressão sobre Trabuco",
       "tema": "Fiscal - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-cai-3-na-semana-com-repercussao-do-pacote-fiscal-e-decisoes-de-juros/"
-    },
-    {
-      "titulo": "Dólar global perto da máxima de 21 meses pós-alta do Fed",
-      "tema": "Câmbio - peso médio",
       "vies": "Baixa",
-      "url": "https://br.investing.com/news/forex-news/moedas-asiaticas-estaveis-enquanto-dolar-se-mantem-perto-de-maxima-de-21-meses-2152880"
+      "url": "https://valor.globo.com/politica/noticia/2026/12/14/saldo-da-votacao-do-ajuste-aumenta-pressao-sobre-trabuco.ghtml"
     },
     {
-      "titulo": "Semana tem ata do Copom e decisões de BCE, BoJ e BoE",
+      "titulo": "Futuros de NY sobem ~0,7%; petróleo sobe e minério cai 3%",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-inicia-semana-em-alta-com-balancos-de-oracle-e-micron-no-radar/"
+    },
+    {
+      "titulo": "Ibovespa abre semana sob pressão após cair 3%; Focus e China",
+      "tema": "Bolsa - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/"
+    },
+    {
+      "titulo": "Ata do Copom (ter) e RPM (qui) no foco com Selic a 13,75%",
       "tema": "Juros - peso médio",
       "vies": "Neutro",
       "url": "https://valor.globo.com/financas/noticia/2026/12/13/agenda-de-mercados-ata-do-copom-e-reunioes-de-bce-boj-e-boe-sao-destaque.ghtml"
+    },
+    {
+      "titulo": "Ibre: pacotes não ancoraram expectativas fiscais",
+      "tema": "Fiscal - peso baixo",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/14/ajuste-pode-se-tornar-expansionista-se-governo-ancorar-expectativas-fiscais-sugere-carta-do-ibre.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
