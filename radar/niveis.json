@@ -1,16 +1,16 @@
 {
-  "atualizado": "14/12/2026 09:58 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 11:00 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168420,
   "exterior": "Neutro",
-  "vix": "23,68 (+1,8%)",
+  "vix": "23,48 (+1,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 3.650 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 4.020 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 174360,
+      "valor": 173970,
       "tipo": "resistencia"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163460,
+      "valor": 163095,
       "tipo": "suporte"
     },
     {
@@ -36,16 +36,16 @@
   ],
   "confluencias": [
     {
-      "faixa": "174.910 - 175.255",
+      "faixa": "174.520 - 174.860",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, QQQ call"
     },
     {
-      "faixa": "163.225 - 163.535",
+      "faixa": "162.635 - 163.165",
       "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "SPY put, EWZ put, SPX put"
+      "ativos": "4 ativos",
+      "detalhe": "SPY put, EWZ put, SPX put, BOVA11 put"
     }
   ],
   "exterior_lista": [
@@ -53,19 +53,19 @@
       "ticker": "SPX",
       "preco": "7.066,17",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.342; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 733,85; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "640,57",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 668,41; suporte 640"
     },
     {
       "ticker": "IWM",
@@ -85,63 +85,63 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2026: 5,20% vs 5,18% anterior • Selic 2027 em 13%"
+      "detalhe": "IPCA 2026 5,20% vs 5,18% anterior; Selic 2027 13%"
+    },
+    {
+      "hora": "09:00",
+      "evento": "BR: STF julga transição 6×1→5×2 (virtual, até 15/12)",
+      "impacto": "Medio",
+      "detalhe": "Placar 2×0 por manter início em 16/12"
     },
     {
       "hora": "10:15",
-      "evento": "BR: Monitor do PIB-FGV (outubro)",
+      "evento": "BR: Monitor do PIB FGV (out)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: setembro estável vs agosto"
-    },
-    {
-      "hora": "13:30",
-      "evento": "EUA: Leilão de T-bills de 3 e 6 meses",
-      "impacto": "Baixo",
-      "detalhe": "Leilão do Tesouro dos EUA"
+      "detalhe": "Anterior: 3º tri −0,2% t/t; set. estável m/m"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal"
+      "detalhe": "Semanal"
     },
     {
       "hora": "18:00",
-      "evento": "EUA: Balanço da Oracle",
+      "evento": "EUA: Balanço Oracle (após fechamento NY)",
       "impacto": "Medio",
-      "detalhe": "Após o fechamento de NY; pesa na abertura de terça"
+      "detalhe": "Foco em financiamento de data centers/IA"
     }
   ],
   "noticias": [
     {
-      "titulo": "Focus eleva IPCA 2026 pela 4ª semana seguida, a 5,20%",
-      "tema": "Juros - peso alto",
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%",
+      "tema": "Juros/Inflação - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
     },
     {
-      "titulo": "Trump não descarta novos ataques ao Irã; petróleo sobe",
-      "tema": "Petróleo - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mundo/trump-nao-descarta-novos-ataques-ao-ira-e-afirma-que-pais-esta-enfraquecido/"
-    },
-    {
-      "titulo": "Inflação em 2027: El Niño, fim da 6×1 e reforma pressionam",
-      "tema": "Inflação - peso médio",
+      "titulo": "Minério cai 3% em Dalian e Vale pressiona o Ibovespa",
+      "tema": "Minério - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/"
+      "url": "https://br.investing.com/news/economic-indicators/ibovespa-e-dolar-hoje-focus-orcamento-de-2027-e-g20-no-radar-2153035"
     },
     {
-      "titulo": "Dino vota por manter início da jornada 5×2 em 16/12",
-      "tema": "Política/Fiscal - peso médio",
+      "titulo": "Dólar sobe a R$ 5,77; Irã ataca base dos EUA no Kuwait",
+      "tema": "Câmbio/Geopolítica - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
     },
     {
-      "titulo": "Lula vai ao G20 e adia anúncio de ministros",
-      "tema": "Política - peso baixo",
+      "titulo": "STF retoma julgamento do fim da escala 6×1",
+      "tema": "Trabalhista - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/"
+      "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-stf-retoma-julgamento-sobre-jornada-de-trabalho/"
+    },
+    {
+      "titulo": "Oracle após o fechamento e G20 testam ânimo com IA",
+      "tema": "Exterior - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/focus-pesquisa-firmus-balanco-oracle-agenda-14122026"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
