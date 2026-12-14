@@ -1,18 +1,13 @@
 {
-  "atualizado": "14/12/2026 14:05 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 15:06 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168215,
   "exterior": "Risk Off",
-  "vix": "23,94 (+3,0%)",
+  "vix": "23,95 (+3,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 3.915 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 4.615 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 176015,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Virada BOVA11",
       "valor": 168215,
@@ -24,117 +19,117 @@
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 165015,
-      "tipo": "suporte"
+      "nome": "Resist. EWZ call wall",
+      "valor": 164965,
+      "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
       "valor": 162635,
       "tipo": "suporte"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 159465,
+      "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "163.170 - 163.405",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "SPY put, QQQ put, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.044,90",
+      "preco": "7.018,48",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.390; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "703,53",
+      "preco": "700,83",
       "regime": "Negativo",
-      "detalhe": "Virada 724,57; suporte 700"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "639,52",
+      "preco": "636,41",
       "regime": "Negativo",
-      "detalhe": "Virada 662,83; suporte 640"
+      "detalhe": "Virada 666,30; suporte 635"
     },
     {
       "ticker": "IWM",
-      "preco": "262,72",
+      "preco": "261,75",
       "regime": "Negativo",
-      "detalhe": "Virada 283,47; suporte 260"
+      "detalhe": "Virada 283,89; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,87",
+      "preco": "29,75",
       "regime": "Negativo",
-      "detalhe": "Virada 31,20; suporte 30; resistência 32"
+      "detalhe": "Virada 31,24; suporte 29; resistência 30"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
-      "impacto": "Alto",
-      "detalhe": "IPCA 2026 sobe a 5,20%, 4ª alta semanal seguida"
+      "impacto": "Medio",
+      "detalhe": "IPCA 2026 5,20% vs 5,18% ant. • Selic 2027 13% (estável)"
     },
     {
-      "hora": "09:00",
-      "evento": "BR: STF retoma julgamento da transição do fim da escala 6x1",
-      "impacto": "Medio",
-      "detalhe": "Relator Dino propõe manter início da jornada 5x2 em 16/12"
+      "hora": "10:00",
+      "evento": "BR: Pesquisa Firmus (BC)",
+      "impacto": "Baixo",
+      "detalhe": "IPCA 2026 5,1% (de 5,0%) • 2027 5,0% (de 4,5%)"
     },
     {
       "hora": "10:15",
-      "evento": "BR: Monitor do PIB-FGV (outubro)",
+      "evento": "BR: Monitor do PIB-FGV (out)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: 3º tri -0,2% t/t; setembro estável"
-    },
-    {
-      "hora": "11:22",
-      "evento": "EUA: Musalem (Fed St. Louis) fala à CNBC",
-      "impacto": "Alto",
-      "detalhe": "Juros ainda não restritivos; prevê mais altas até a primavera"
-    },
-    {
-      "hora": "13:30",
-      "evento": "EUA: Leilão de T-bills de 3 e 6 meses",
-      "impacto": "Baixo",
-      "detalhe": "Último 3 meses: 4,255%"
+      "detalhe": "Anterior: estável em set (m/m)"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Semanal; sem projeção"
+      "detalhe": "Semanal"
     }
   ],
   "noticias": [
     {
-      "titulo": "Focus eleva IPCA 2026 a 5,20%, 4ª alta seguida",
-      "tema": "Inflação/Juros - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
-    },
-    {
-      "titulo": "Fed: Musalem defende novas altas de juros nos EUA",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "Ibovespa cai a 164 mil pts pressionado por Vale (-3%)",
+      "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
     },
     {
-      "titulo": "VALE3 cai mais de 3% e lidera pressão no Ibovespa",
-      "tema": "Minério/Vale - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/vale-aperta-controle-a-fornecedores-apos-cerco-dos-eua-a-faccoes-dizem-fontes/"
-    },
-    {
-      "titulo": "Dólar sobe a R$ 5,77 e juros futuros avançam",
-      "tema": "Câmbio - peso médio",
+      "titulo": "Dólar sobe a R$ 5,78 em sintonia com o exterior",
+      "tema": "Câmbio - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/"
     },
     {
-      "titulo": "Durigan descarta compra do BRB pela Caixa",
-      "tema": "Bancos/Fiscal - peso médio",
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%",
+      "tema": "Juros / Inflação - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
+    },
+    {
+      "titulo": "Durigan: BRB não será comprado pela Caixa nem federalizado",
+      "tema": "Bancos - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/politica/durigan-diz-que-caminho-para-brb-nao-passa-por-compra-pela-caixa-ou-federalizacao/"
+    },
+    {
+      "titulo": "Dino vota por manter início da jornada 5x2 em 16/12",
+      "tema": "Fiscal / Custos - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
