@@ -1,16 +1,16 @@
 {
-  "atualizado": "14/12/2026 08:58 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 09:58 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168420,
   "exterior": "Neutro",
-  "vix": "23,30 (+0,2%)",
+  "vix": "23,68 (+1,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 3.075 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 3.650 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 174970,
+      "valor": 174360,
       "tipo": "resistencia"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 164035,
+      "valor": 163460,
       "tipo": "suporte"
     },
     {
@@ -36,13 +36,13 @@
   ],
   "confluencias": [
     {
-      "faixa": "175.525 - 175.865",
+      "faixa": "174.910 - 175.255",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, QQQ call"
     },
     {
-      "faixa": "163.795 - 164.105",
+      "faixa": "163.225 - 163.535",
       "tipo": "Suporte",
       "ativos": "3 ativos",
       "detalhe": "SPY put, EWZ put, SPX put"
@@ -59,7 +59,7 @@
       "ticker": "SPY",
       "preco": "705,29",
       "regime": "Negativo",
-      "detalhe": "Virada 733,85; suporte 700"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -85,63 +85,63 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2026 5,20% vs 5,18% anterior • Selic 2027 13% (estável)"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Pesquisa Firmus (BC) – expectativas das empresas",
-      "impacto": "Baixo",
-      "detalhe": "Primeira divulgação; sem projeção"
+      "detalhe": "IPCA 2026: 5,20% vs 5,18% anterior • Selic 2027 em 13%"
     },
     {
       "hora": "10:15",
-      "evento": "BR: Monitor do PIB-FGV (out)",
+      "evento": "BR: Monitor do PIB-FGV (outubro)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: estável em set (m/m); 3T -0,2% t/t"
+      "detalhe": "Anterior: setembro estável vs agosto"
     },
     {
       "hora": "13:30",
-      "evento": "EUA: Leilões de T-bills de 3 e 6 meses",
+      "evento": "EUA: Leilão de T-bills de 3 e 6 meses",
       "impacto": "Baixo",
-      "detalhe": "Anterior 4,255% (3m) • 4,390% (6m)"
+      "detalhe": "Leilão do Tesouro dos EUA"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção"
+      "detalhe": "Dado semanal"
+    },
+    {
+      "hora": "18:00",
+      "evento": "EUA: Balanço da Oracle",
+      "impacto": "Medio",
+      "detalhe": "Após o fechamento de NY; pesa na abertura de terça"
     }
   ],
   "noticias": [
     {
-      "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%",
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana seguida, a 5,20%",
       "tema": "Juros - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
     },
     {
-      "titulo": "Minério cai 3% em Dalian, 3ª queda seguida; pesa em Vale",
-      "tema": "Minério - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
-    },
-    {
       "titulo": "Trump não descarta novos ataques ao Irã; petróleo sobe",
       "tema": "Petróleo - peso médio",
-      "vies": "Alta",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/trump-nao-descarta-novos-ataques-ao-ira-e-afirma-que-pais-esta-enfraquecido/"
     },
     {
-      "titulo": "Desconfiança fiscal persiste; foco em Selic e Orçamento",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Inflação em 2027: El Niño, fim da 6×1 e reforma pressionam",
+      "tema": "Inflação - peso médio",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/14/manha-no-mercado-investidores-buscam-sinais-sobre-cortes-da-selic-em-semana-de-decisoes-de-juros-no-exterior.ghtml"
+      "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/"
     },
     {
-      "titulo": "STF começa a julgar transição para escala 5x2",
+      "titulo": "Dino vota por manter início da jornada 5×2 em 16/12",
+      "tema": "Política/Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/"
+    },
+    {
+      "titulo": "Lula vai ao G20 e adia anúncio de ministros",
       "tema": "Política - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/"
+      "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
