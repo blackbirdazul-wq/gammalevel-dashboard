@@ -1,12 +1,12 @@
 {
-  "atualizado": "14/12/2026 18:10 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 20:12 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168215,
   "exterior": "Risk Off",
-  "vix": "24,46 (+5,2%)",
+  "vix": "24,61 (+5,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 4.495 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 4.340 pts",
   "niveis": [
     {
       "nome": "Virada BOVA11",
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164570,
+      "valor": 164810,
       "tipo": "resistencia"
     },
     {
@@ -30,46 +30,39 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159085,
+      "valor": 159315,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "164.080 - 164.570",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "EWZ call, SPY call, SPX put"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "6.984,58",
       "regime": "Negativo",
-      "detalhe": "Virada 8.385; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.438; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "697,33",
+      "preco": "697,43",
       "regime": "Negativo",
-      "detalhe": "Virada 725,09; suporte 690"
+      "detalhe": "Virada 726,70; suporte 690"
     },
     {
       "ticker": "QQQ",
       "preco": "631,80",
       "regime": "Negativo",
-      "detalhe": "Virada 666,90; suporte 630"
+      "detalhe": "Virada 668,94; suporte 630"
     },
     {
       "ticker": "IWM",
-      "preco": "260,87",
+      "preco": "260,92",
       "regime": "Negativo",
-      "detalhe": "Virada 283,85; suporte 260"
+      "detalhe": "Virada 284,00; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,85",
+      "preco": "29,83",
       "regime": "Negativo",
       "detalhe": "Virada 31,24; suporte 29; resistência 30"
     }
@@ -77,65 +70,65 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
+      "evento": "BR: Boletim Focus",
       "impacto": "Medio",
-      "detalhe": "IPCA 2026: 5,20% • anterior 5,18%; Selic 2027: 13% (estável)"
+      "detalhe": "IPCA 2026 5,20% vs 5,18% anterior • Selic 13,75%"
     },
     {
-      "hora": "10:15",
-      "evento": "BR: Monitor do PIB-FGV (outubro)",
+      "hora": "08:00",
+      "evento": "BR: Ata do Copom (ter 15/12)",
+      "impacto": "Alto",
+      "detalhe": "Selic mantida em 13,75% • sinais p/ retomada de cortes"
+    },
+    {
+      "hora": "08:00",
+      "evento": "BR: IGP-10 dezembro (ter 15/12)",
       "impacto": "Baixo",
-      "detalhe": "Anterior: 3T -0,2% t/t; setembro estável"
+      "detalhe": "Anterior 0,76%"
     },
     {
-      "hora": "12:26",
-      "evento": "EUA: Musalem (Fed St. Louis) à CNBC",
+      "hora": "10:30",
+      "evento": "EUA: PPI novembro (ter 15/12)",
+      "impacto": "Alto",
+      "detalhe": "Proj. -0,2% m/m • anterior +0,3%"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Empire Manufacturing dez (ter 15/12)",
       "impacto": "Medio",
-      "detalhe": "Prevê mais altas de juros até a primavera de 2027"
-    },
-    {
-      "hora": "15:00",
-      "evento": "BR: Balança comercial semanal (Secex)",
-      "impacto": "Baixo",
-      "detalhe": "Semana +US$ 1,459 bi • dezembro +US$ 2,612 bi"
-    },
-    {
-      "hora": "18:05",
-      "evento": "EUA: Balanço da Oracle (após fechamento)",
-      "impacto": "Medio",
-      "detalhe": "Teste para tecnologia; pesa na abertura de terça"
+      "detalhe": "Atividade industrial de NY"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa recua com tombo de 4,5% da Vale; minério cai 3%",
-      "tema": "Minério / Vale - peso alto",
+      "titulo": "Minério cai 3% em Dalian e Vale derruba Ibovespa",
+      "tema": "Minério/Vale - peso alto",
       "vies": "Baixa",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml"
     },
     {
-      "titulo": "Dólar fecha em alta a R$ 5,77 com pressão fiscal e Fed",
-      "tema": "Câmbio / Fiscal - peso alto",
+      "titulo": "NY cai com bancos, IA e Fed sinalizando novas altas",
+      "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-041-com-pressao-fiscal-no-brasil-e-expectativa-de-aperto-monetario-nos-eua-davs/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
     },
     {
-      "titulo": "Musalem, do Fed, reforça novas altas de juros nos EUA",
-      "tema": "Juros EUA - peso médio",
+      "titulo": "Dólar sobe a R$ 5,77; estrangeiros tiram R$ 10,4 bi",
+      "tema": "Câmbio/Fluxo - peso médio",
       "vies": "Baixa",
-      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/14/dolarbolsaibovespafechamento14dezembro2026.ghtm"
+      "url": "https://br.investing.com/news/stock-market-news/ibovespa-perde-os-164-mil-pontos-com-vale-e-ny-dolar-sobe-a-r-577-2153653"
     },
     {
-      "titulo": "Focus eleva IPCA 2026 pela 4ª semana seguida, a 5,20%",
-      "tema": "Inflação / Juros - peso médio",
+      "titulo": "Bancos caem em bloco com piora de expectativas",
+      "tema": "Bancos/Fiscal - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/"
     },
     {
-      "titulo": "Juros altos, fiscal e baixa liquidez pesam no fim de ano",
-      "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/"
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana; ata sai amanhã",
+      "tema": "Inflação/Juros - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
