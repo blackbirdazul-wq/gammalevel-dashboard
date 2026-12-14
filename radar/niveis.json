@@ -1,16 +1,16 @@
 {
-  "atualizado": "14/12/2026 07:57 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 08:58 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168420,
   "exterior": "Neutro",
-  "vix": "23,79 (+2,3%)",
+  "vix": "23,30 (+0,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 3.070 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 3.075 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 174975,
+      "valor": 174970,
       "tipo": "resistencia"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 164040,
+      "valor": 164035,
       "tipo": "suporte"
     },
     {
@@ -36,13 +36,13 @@
   ],
   "confluencias": [
     {
-      "faixa": "175.530 - 175.870",
+      "faixa": "175.525 - 175.865",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, QQQ call"
     },
     {
-      "faixa": "163.800 - 164.110",
+      "faixa": "163.795 - 164.105",
       "tipo": "Suporte",
       "ativos": "3 ativos",
       "detalhe": "SPY put, EWZ put, SPX put"
@@ -85,17 +85,23 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "1º Focus após Selic mantida em 13,75%"
+      "detalhe": "IPCA 2026 5,20% vs 5,18% anterior • Selic 2027 13% (estável)"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Pesquisa Firmus (BC) – expectativas das empresas",
+      "impacto": "Baixo",
+      "detalhe": "Primeira divulgação; sem projeção"
     },
     {
       "hora": "10:15",
-      "evento": "BR: Monitor do PIB de outubro (FGV)",
+      "evento": "BR: Monitor do PIB-FGV (out)",
       "impacto": "Baixo",
-      "detalhe": "Atividade de outubro"
+      "detalhe": "Anterior: estável em set (m/m); 3T -0,2% t/t"
     },
     {
       "hora": "13:30",
-      "evento": "EUA: Leilão de T-bills de 3 e 6 meses",
+      "evento": "EUA: Leilões de T-bills de 3 e 6 meses",
       "impacto": "Baixo",
       "detalhe": "Anterior 4,255% (3m) • 4,390% (6m)"
     },
@@ -103,39 +109,39 @@
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal"
+      "detalhe": "Sem projeção"
     }
   ],
   "noticias": [
     {
-      "titulo": "Pacote fiscal de R$ 100 bi é desidratado",
-      "tema": "Fiscal - peso alto",
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana, a 5,20%",
+      "tema": "Juros - peso alto",
       "vies": "Baixa",
-      "url": "https://moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/"
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
     },
     {
-      "titulo": "Ásia fecha em alta e futuros de NY sobem com tecnologia",
-      "tema": "Exterior - peso alto",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-recuperacao-das-acoes-de-tecnologia-fets/"
-    },
-    {
-      "titulo": "Minério de ferro cai 3,05% em Dalian; pressão sobre Vale",
+      "titulo": "Minério cai 3% em Dalian, 3ª queda seguida; pesa em Vale",
       "tema": "Minério - peso médio",
       "vies": "Baixa",
-      "url": "https://br.advfn.com/jornal/2026/12/bom-dia-advfn-inicio-da-cupula-de-lideres-do-g20-resultados-da-oracle-boletim-focus-kepler-weber-contra-oferta-do-mubadala"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
     },
     {
-      "titulo": "Ibovespa tenta reverter queda; petróleo sobe ~0,9%",
+      "titulo": "Trump não descarta novos ataques ao Irã; petróleo sobe",
       "tema": "Petróleo - peso médio",
       "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/ibovespa-tenta-reverter-mare-vermelha-de-olho-no-g20-ibovespa-em-dolar-sobe-nesta-segunda-feira-14-jcav/"
+      "url": "https://www.infomoney.com.br/mundo/trump-nao-descarta-novos-ataques-ao-ira-e-afirma-que-pais-esta-enfraquecido/"
     },
     {
-      "titulo": "Ibovespa abre semana de olho no Focus e na ata do Copom",
-      "tema": "Juros BR - peso médio",
+      "titulo": "Desconfiança fiscal persiste; foco em Selic e Orçamento",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/14/manha-no-mercado-investidores-buscam-sinais-sobre-cortes-da-selic-em-semana-de-decisoes-de-juros-no-exterior.ghtml"
+    },
+    {
+      "titulo": "STF começa a julgar transição para escala 5x2",
+      "tema": "Política - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/"
+      "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
