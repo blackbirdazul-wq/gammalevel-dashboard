@@ -1,18 +1,13 @@
 {
-  "atualizado": "14/12/2026 17:09 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 18:10 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 168215,
   "exterior": "Risk Off",
-  "vix": "23,67 (+1,8%)",
+  "vix": "24,46 (+5,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 4.530 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 4.495 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 175445,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Virada BOVA11",
       "valor": 168215,
@@ -24,48 +19,59 @@
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 164480,
-      "tipo": "suporte"
+      "nome": "Resist. EWZ call wall",
+      "valor": 164570,
+      "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
       "valor": 162635,
       "tipo": "suporte"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 159085,
+      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "163.140 - 163.360",
-      "tipo": "Suporte",
+      "faixa": "164.080 - 164.570",
+      "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPY put, QQQ put, SPX put"
+      "detalhe": "EWZ call, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.023,49",
+      "preco": "6.984,58",
       "regime": "Negativo",
-      "detalhe": "Virada 8.357; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.385; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "701,39",
+      "preco": "697,33",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 725,09; suporte 690"
     },
     {
       "ticker": "QQQ",
-      "preco": "636,58",
+      "preco": "631,80",
       "regime": "Negativo",
-      "detalhe": "Virada 665,92; suporte 635"
+      "detalhe": "Virada 666,90; suporte 630"
+    },
+    {
+      "ticker": "IWM",
+      "preco": "260,87",
+      "regime": "Negativo",
+      "detalhe": "Virada 283,85; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,86",
+      "preco": "29,85",
       "regime": "Negativo",
-      "detalhe": "Virada 31,20; suporte 30; resistência 32"
+      "detalhe": "Virada 31,24; suporte 29; resistência 30"
     }
   ],
   "agenda": [
@@ -73,51 +79,63 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2026 5,20% • anterior 5,18% (4ª alta seguida)"
+      "detalhe": "IPCA 2026: 5,20% • anterior 5,18%; Selic 2027: 13% (estável)"
     },
     {
-      "hora": "11:22",
+      "hora": "10:15",
+      "evento": "BR: Monitor do PIB-FGV (outubro)",
+      "impacto": "Baixo",
+      "detalhe": "Anterior: 3T -0,2% t/t; setembro estável"
+    },
+    {
+      "hora": "12:26",
       "evento": "EUA: Musalem (Fed St. Louis) à CNBC",
       "impacto": "Medio",
-      "detalhe": "Juros não são restritivos; prevê mais altas até o 2º tri"
+      "detalhe": "Prevê mais altas de juros até a primavera de 2027"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Superávit de US$ 1,459 bi na 2ª semana de dezembro"
+      "detalhe": "Semana +US$ 1,459 bi • dezembro +US$ 2,612 bi"
+    },
+    {
+      "hora": "18:05",
+      "evento": "EUA: Balanço da Oracle (após fechamento)",
+      "impacto": "Medio",
+      "detalhe": "Teste para tecnologia; pesa na abertura de terça"
     }
   ],
   "noticias": [
     {
-      "titulo": "Vale tomba ~4% com minério na mínima desde 2022",
-      "tema": "Minério - peso alto",
+      "titulo": "Ibovespa recua com tombo de 4,5% da Vale; minério cai 3%",
+      "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/vale-tomba-mais-de-3-e-perde-r-10-bilhoes-em-valor-de-mercado-so-hoje/"
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/"
     },
     {
-      "titulo": "Dólar volta a se fortalecer e vai a R$ 5,77",
-      "tema": "Câmbio - peso alto",
+      "titulo": "Dólar fecha em alta a R$ 5,77 com pressão fiscal e Fed",
+      "tema": "Câmbio / Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/14/dolar-hoje-volta-a-se-fortalecer-globalmente-no-brasil-moeda-vai-a-r-577.ghtml"
+      "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-041-com-pressao-fiscal-no-brasil-e-expectativa-de-aperto-monetario-nos-eua-davs/"
     },
     {
-      "titulo": "Ibovespa recua com Vale e desconfiança fiscal",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Musalem, do Fed, reforça novas altas de juros nos EUA",
+      "tema": "Juros EUA - peso médio",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-recua-com-vale-e-desconfianca-fiscal-em-dia-de-liquidez-reduzida.ghtml"
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/14/dolarbolsaibovespafechamento14dezembro2026.ghtm"
     },
     {
-      "titulo": "Focus eleva IPCA 2026 a 5,20% pela 4ª semana",
-      "tema": "Inflação - peso médio",
+      "titulo": "Focus eleva IPCA 2026 pela 4ª semana seguida, a 5,20%",
+      "tema": "Inflação / Juros - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
     },
     {
-      "titulo": "Musalem (Fed) defende novas altas de juros nos EUA",
-      "tema": "Juros EUA - peso médio",
+      "titulo": "Juros altos, fiscal e baixa liquidez pesam no fim de ano",
+      "tema": "Fiscal - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
