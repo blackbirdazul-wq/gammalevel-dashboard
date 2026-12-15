@@ -1,5 +1,5 @@
 {
-  "atualizado": "14/12/2026 23:12 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 00:15 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164815,
+      "valor": 164785,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159320,
+      "valor": 159290,
       "tipo": "suporte"
     },
     {
@@ -35,25 +35,25 @@
       "ticker": "SPX",
       "preco": "6.984,58",
       "regime": "Negativo",
-      "detalhe": "Virada 8.438; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.416; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "697,43",
       "regime": "Negativo",
-      "detalhe": "Virada 726,70; suporte 690"
+      "detalhe": "Virada 739,42; suporte 690"
     },
     {
       "ticker": "QQQ",
       "preco": "631,80",
       "regime": "Negativo",
-      "detalhe": "Virada 668,94; suporte 630"
+      "detalhe": "Virada 675,09; suporte 630"
     },
     {
       "ticker": "IWM",
       "preco": "260,92",
       "regime": "Negativo",
-      "detalhe": "Virada 284,00; suporte 260"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -64,66 +64,72 @@
   ],
   "agenda": [
     {
-      "hora": "08:25",
-      "evento": "BR: Boletim Focus",
-      "impacto": "Medio",
-      "detalhe": "IPCA 2026 5,20% vs 5,18% anterior • Selic 13,75%"
+      "hora": "08:00",
+      "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
+      "impacto": "Alto",
+      "detalhe": "Pistas sobre retomada de cortes em 2027"
     },
     {
       "hora": "08:00",
-      "evento": "BR: Ata do Copom (ter 15/12)",
-      "impacto": "Alto",
-      "detalhe": "Selic mantida em 13,75% • sinais p/ retomada de cortes"
-    },
-    {
-      "hora": "08:00",
-      "evento": "BR: IGP-10 dezembro (ter 15/12)",
-      "impacto": "Baixo",
-      "detalhe": "Anterior 0,76%"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: PPI novembro (ter 15/12)",
-      "impacto": "Alto",
-      "detalhe": "Proj. -0,2% m/m • anterior +0,3%"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Empire Manufacturing dez (ter 15/12)",
+      "evento": "BR: IGP-10 de dezembro (FGV)",
       "impacto": "Medio",
-      "detalhe": "Atividade industrial de NY"
+      "detalhe": "Anterior 0,8%"
+    },
+    {
+      "hora": "09:00",
+      "evento": "EUA: Discurso de Bowman (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Fala de dirigente do Fed; nova fala às 12:00"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Congresso: sessão para LDO/Orçamento 2027",
+      "impacto": "Alto",
+      "detalhe": "Votação prevista das diretrizes do Orçamento 2027"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: PPI de novembro",
+      "impacto": "Alto",
+      "detalhe": "Proj. -0,2% m/m • anterior 0,3%; núcleo proj. 0,2%"
+    },
+    {
+      "hora": "15:15",
+      "evento": "EUA: Discurso de Williams (Fed NY)",
+      "impacto": "Medio",
+      "detalhe": "Fala de dirigente do FOMC"
     }
   ],
   "noticias": [
     {
-      "titulo": "Minério cai 3% em Dalian e Vale derruba Ibovespa",
+      "titulo": "Ibovespa cai 0,98%, a 163,5 mil, menor nível desde janeiro",
       "tema": "Minério/Vale - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/"
     },
     {
-      "titulo": "NY cai com bancos, IA e Fed sinalizando novas altas",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "Dúvidas sobre pacote fiscal seguem pesando no Ibovespa",
+      "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/"
     },
     {
-      "titulo": "Dólar sobe a R$ 5,77; estrangeiros tiram R$ 10,4 bi",
-      "tema": "Câmbio/Fluxo - peso médio",
+      "titulo": "Fed sinaliza altas em 2027; dólar sobe a R$ 5,77",
+      "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
       "url": "https://br.investing.com/news/stock-market-news/ibovespa-perde-os-164-mil-pontos-com-vale-e-ny-dolar-sobe-a-r-577-2153653"
     },
     {
-      "titulo": "Bancos caem em bloco com piora de expectativas",
-      "tema": "Bancos/Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/"
+      "titulo": "Ata do Copom e RPM são destaques da semana",
+      "tema": "Juros BR - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
     },
     {
-      "titulo": "Focus eleva IPCA 2026 pela 4ª semana; ata sai amanhã",
-      "tema": "Inflação/Juros - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/"
+      "titulo": "Piora das expectativas de inflação pressiona bancos",
+      "tema": "Inflação - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
