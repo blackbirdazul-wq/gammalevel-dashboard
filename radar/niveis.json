@@ -1,17 +1,22 @@
 {
-  "atualizado": "15/12/2026 12:27 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 13:28 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "25,23 (+2,5%)",
+  "vix": "24,69 (+0,3%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164260,
+      "valor": 181840,
       "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 170475,
+      "tipo": "suporte"
     },
     {
       "nome": "Resist. BOVA11 call wall",
@@ -22,57 +27,46 @@
       "nome": "Suporte BOVA11 put",
       "valor": 148150,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 79295,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "170.915 - 171.105",
+      "faixa": "170.475 - 170.975",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPY virada, QQQ virada, IWM call"
-    },
-    {
-      "faixa": "164.585 - 165.005",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "SPY call, SPX call, IWM put"
+      "detalhe": "SPY virada, QQQ virada, EWZ put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.963,62",
+      "preco": "6.968,25",
       "regime": "Negativo",
-      "detalhe": "Virada 8.373; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.441; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "695,63",
+      "preco": "696,09",
       "regime": "Negativo",
-      "detalhe": "Virada 725,87; suporte 695"
+      "detalhe": "Virada 726,59; suporte 695"
     },
     {
       "ticker": "QQQ",
-      "preco": "633,03",
+      "preco": "635,11",
       "regime": "Negativo",
-      "detalhe": "Virada 659,94; suporte 630"
+      "detalhe": "Virada 661,04; suporte 630"
     },
     {
       "ticker": "IWM",
-      "preco": "259,04",
+      "preco": "259,46",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 283,55; suporte 250"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,95",
+      "preco": "28,83",
       "regime": "Negativo",
-      "detalhe": "Virada 31,22; suporte 14; resistência 29"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
@@ -80,13 +74,19 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Tom vigilante; Selic 13,75% sem prazo para retomar cortes"
+      "detalhe": "Tom firme: Selic 13,75% por mais tempo, sem sinal de corte"
     },
     {
       "hora": "08:00",
       "evento": "BR: IGP-10 (dez)",
-      "impacto": "Baixo",
-      "detalhe": "0,65% vs proj. 1,1% • anterior 0,76%"
+      "impacto": "Medio",
+      "detalhe": "0,65% vs proj. 1,1% • anterior 0,8%"
+    },
+    {
+      "hora": "10:15",
+      "evento": "EUA: Empregos ADP semanal",
+      "impacto": "Medio",
+      "detalhe": "1,3 mil • anterior 12 mil (rev.)"
     },
     {
       "hora": "10:30",
@@ -97,52 +97,46 @@
     {
       "hora": "10:30",
       "evento": "EUA: Núcleo do PPI (nov) m/m",
-      "impacto": "Medio",
+      "impacto": "Alto",
       "detalhe": "0,4% vs proj. 0,2% • anterior 0,0% (rev.)"
     },
     {
-      "hora": "11:00",
-      "evento": "BR: Tesouro: leilão de NTN-B e LFT",
-      "impacto": "Medio",
-      "detalhe": "Leilão de títulos públicos"
-    },
-    {
       "hora": "15:15",
-      "evento": "EUA: John Williams (Fed) fala",
+      "evento": "EUA: Discurso de John Williams (Fed NY)",
       "impacto": "Medio",
-      "detalhe": "Ainda por vir"
+      "detalhe": "A realizar; pistas sobre juros dos EUA"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom fecha porta para corte e adia alívio na Selic",
+      "titulo": "Ata do Copom tem tom duro e adia corte da Selic",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
+      "url": "https://br.advfn.com/jornal/2026/12/ata-copom-adota-tom-mais-duro-e-sinaliza-selic-elevada-por-mais-tempo-desaceleracao-da-economia-nao-garante-corte-de-juros"
     },
     {
-      "titulo": "Trump e Xi no G20 com trégua comercial perto do fim",
-      "tema": "Exterior - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/"
-    },
-    {
-      "titulo": "Nvidia oscila forte com escrutínio sobre Huang",
-      "tema": "Bolsas EUA - peso médio",
+      "titulo": "Wall Street recua com Nvidia; PPI eleva temor de juros",
+      "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/acoes-da-nvidia-tem-oscilacao-drastico-enquanto-escrutinio-sobre-huang-persiste/"
+      "url": "https://br.advfn.com/jornal/2026/12/wall-street-recua-novamente-com-queda-da-nvidia-inflacao-ao-produtor-aumenta-temor-de-juros-mais-altos-em-2027"
     },
     {
-      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção ao diesel e gasolina",
-      "tema": "Petrobras - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
+      "titulo": "Petróleo cai e pesa sobre Petrobras; fiscal preocupa",
+      "tema": "Petróleo - peso médio",
+      "vies": "Baixa",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-15-12-2026/"
     },
     {
-      "titulo": "Empréstimo da Caixa vira opção para BRB após caso Master",
-      "tema": "Bancos - peso baixo",
+      "titulo": "Dólar ronda R$ 5,78 com ata do Copom e DXY forte",
+      "tema": "Câmbio - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/"
+    },
+    {
+      "titulo": "Canadá e Brasil iniciam negociação de acordo comercial",
+      "tema": "Comércio - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/brasil/apos-ministro-descartar-federalizacao-emprestimo-da-caixa-se-torna-opcao-para-brb/"
+      "url": "https://br.investing.com/news/economy-news/canada-e-brasil-iniciam-negociacoes-para-acordo-comercial-bilateral-2154497"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
