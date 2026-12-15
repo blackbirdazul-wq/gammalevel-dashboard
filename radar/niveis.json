@@ -1,16 +1,16 @@
 {
-  "atualizado": "15/12/2026 17:34 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 18:35 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "24,30 (-1,3%)",
+  "vix": "25,40 (+3,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164670,
+      "valor": 164375,
       "tipo": "resistencia"
     },
     {
@@ -25,46 +25,46 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 79495,
+      "valor": 79355,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "164.670 - 165.000",
+      "faixa": "164.905 - 165.430",
       "tipo": "Resistencia",
-      "ativos": "4 ativos",
-      "detalhe": "SPY call, SPX call, IWM call, EWZ call"
+      "ativos": "3 ativos",
+      "detalhe": "SPY put, SPX call, IWM put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.932,18",
+      "preco": "6.893,46",
       "regime": "Negativo",
-      "detalhe": "Virada 8.531; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.548; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "692,35",
+      "preco": "688,57",
       "regime": "Negativo",
-      "detalhe": "Virada 727,21; suporte 690"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "631,28",
+      "preco": "626,53",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 660,66; suporte 625"
     },
     {
       "ticker": "IWM",
-      "preco": "257,50",
+      "preco": "256,57",
       "regime": "Negativo",
-      "detalhe": "Virada 283,48; suporte 250"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,74",
+      "preco": "28,71",
       "regime": "Negativo",
       "detalhe": "Virada 31,23; suporte 14; resistência 29"
     }
@@ -72,71 +72,65 @@
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
+      "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Tom cauteloso; mercado adia corte da Selic para meados de 2027"
+      "detalhe": "Tom mais duro; afasta corte da Selic (13,75%) em janeiro"
     },
     {
       "hora": "08:00",
-      "evento": "BR: IGP-10 de dezembro",
+      "evento": "BR: IGP-10 de dezembro (FGV)",
       "impacto": "Medio",
-      "detalhe": "0,65% • anterior 0,76%"
+      "detalhe": "0,65% vs proj. 1,1% • anterior 0,76%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI de novembro (mensal / anual)",
+      "evento": "EUA: PPI de novembro (mensal)",
       "impacto": "Alto",
-      "detalhe": "-0,1% vs proj. -0,1% • anual 5,7% vs proj. 5,9%"
+      "detalhe": "-0,1% vs proj. -0,1% • anterior 0,1% (rev.)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Núcleo do PPI de novembro (mensal / anual)",
+      "evento": "EUA: Núcleo do PPI de novembro (mensal)",
       "impacto": "Alto",
-      "detalhe": "0,4% vs proj. 0,2% • anual 4,9% vs proj. 5,1%"
+      "detalhe": "0,4% vs proj. 0,2% • anterior 0,0% (rev.)"
     },
     {
-      "hora": "11:00",
-      "evento": "BR: Tesouro: leilão de NTN-B e LFT",
+      "hora": "15:52",
+      "evento": "EUA: John Williams (Fed NY) discursa",
       "impacto": "Medio",
-      "detalhe": "NTN-B e LFT; resultado não verificado"
-    },
-    {
-      "hora": "15:15",
-      "evento": "EUA: Discurso de John Williams (Fed NY)",
-      "impacto": "Alto",
-      "detalhe": "Novo aperto monetário provavelmente adequado em 2027"
+      "detalhe": "Diz que novas altas de juros em 2027 podem ser adequadas"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom fecha porta para corte e adia alívio na Selic",
+      "titulo": "Ata do Copom mais dura adia corte da Selic para meio de 2027",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
     },
     {
-      "titulo": "Williams, do Fed, defende mais altas de juros em 2027",
+      "titulo": "Núcleo do PPI acima do previsto; Williams vê mais altas",
       "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
-      "url": "https://br.investing.com/news/economy-news/williams-do-fed-defende-mais-altas-de-juros-para-conter-a-inflacao-2154602"
+      "url": "https://www.infomoney.com.br/economia/ppi-inflacao-ao-produtor-nos-eua-novembro/"
     },
     {
-      "titulo": "Petróleo cai com temor de excesso de oferta",
-      "tema": "Petróleo - peso médio",
+      "titulo": "Minério na mínima de 4 anos pressiona Vale (VALE3)",
+      "tema": "Minério / Vale - peso médio",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/petroleo-tem-pouca-variacao-diante-das-preocupacoes-com-excesso-de-oferta-fets/"
+      "url": "https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/"
     },
     {
-      "titulo": "Brasil, Canadá e México formam grupo frente a Trump",
-      "tema": "Comércio - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/brasil-canada-e-mexico-vao-formar-grupo-para-conter-influencia-de-trump/"
+      "titulo": "Bolsa barata, mas estrangeiro olha para o fiscal, diz BBI",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/brasil-e-o-mercado-mais-barato-da-regiao-mas-estrangeiro-olha-para-o-fiscal-diz-bbi/"
     },
     {
-      "titulo": "Motta vê difícil votar projeto de supersalários neste ano",
-      "tema": "Fiscal - peso baixo",
+      "titulo": "Brasil, Canadá e México anunciam cooperação comercial no G20",
+      "tema": "Exterior - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/"
+      "url": "https://www.infomoney.com.br/mundo/brasil-canada-e-mexico-anunciam-cooperacao-em-comercio-e-seguranca-em-nota-conjunta/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
