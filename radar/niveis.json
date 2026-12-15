@@ -1,22 +1,17 @@
 {
-  "atualizado": "15/12/2026 15:31 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 16:32 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "24,70 (+0,4%)",
+  "vix": "24,71 (+0,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 182095,
+      "valor": 164405,
       "tipo": "resistencia"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 170715,
-      "tipo": "suporte"
     },
     {
       "nome": "Resist. BOVA11 call wall",
@@ -27,116 +22,115 @@
       "nome": "Suporte BOVA11 put",
       "valor": 148150,
       "tipo": "suporte"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 79370,
+      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "170.530 - 170.745",
+      "faixa": "164.405 - 164.895",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "QQQ virada, EWZ put, IWM call"
+      "detalhe": "SPY call, SPX put, EWZ call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.936,42",
+      "preco": "6.946,09",
       "regime": "Negativo",
-      "detalhe": "Virada 8.512; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "692,73",
+      "preco": "693,72",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 727,47; suporte 690"
     },
     {
       "ticker": "QQQ",
-      "preco": "632,17",
+      "preco": "632,80",
       "regime": "Negativo",
-      "detalhe": "Virada 660,47; suporte 630"
-    },
-    {
-      "ticker": "IWM",
-      "preco": "258,76",
-      "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 660,76; suporte 630"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,72",
+      "preco": "28,83",
       "regime": "Negativo",
-      "detalhe": "Virada 31,20; suporte 30; resistência 32"
+      "detalhe": "Virada 31,23; suporte 14; resistência 29"
     }
   ],
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: Ata do Copom",
+      "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
       "impacto": "Alto",
-      "detalhe": "Selic 13,75% por período prolongado; sem sinal de corte"
+      "detalhe": "Sem sinal de corte no curto prazo; mercado adia alívio p/ 2027"
     },
     {
       "hora": "08:00",
-      "evento": "BR: IGP-10 (dez)",
-      "impacto": "Medio",
-      "detalhe": "0,65% no mês • 6,27% no ano (FGV)"
+      "evento": "BR: IGP-10 de dezembro (FGV)",
+      "impacto": "Baixo",
+      "detalhe": "0,65% • anterior 0,76%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI (nov) mensal / anual",
+      "evento": "EUA: PPI de novembro",
       "impacto": "Alto",
-      "detalhe": "-0,1% m/m, como esperado • 5,7% a/a vs proj. 5,9%"
+      "detalhe": "-0,1% m/m vs proj. -0,1% • anual 5,7% vs proj. 5,9%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Núcleo do PPI (nov)",
-      "impacto": "Alto",
-      "detalhe": "0,4% m/m vs proj. 0,2% • 4,9% a/a vs proj. 5,1%"
+      "evento": "EUA: Núcleo do PPI de novembro",
+      "impacto": "Medio",
+      "detalhe": "0,4% m/m vs proj. 0,2% • anual 4,9% vs proj. 5,1%"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Discurso de Bowman (Fed)",
+      "hora": "11:00",
+      "evento": "BR: Tesouro: leilão de NTN-B e LFT",
       "impacto": "Medio",
-      "detalhe": "Dirigente do FOMC; mercado vê alta de juros em janeiro"
+      "detalhe": "Resultado não conferido"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: Discurso de Williams (Fed NY)",
+      "evento": "EUA: John Williams (Fed NY) discursa",
       "impacto": "Medio",
-      "detalhe": "Dirigente do FOMC"
+      "detalhe": "Vê novas altas de juros em 2027 adequadas; inflação elevada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom: mercado adia corte da Selic para meio de 2027",
+      "titulo": "Ata do Copom adia alívio da Selic",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
     },
     {
-      "titulo": "Produção industrial da China desacelera; minério recua",
-      "tema": "Minério / China - peso médio",
+      "titulo": "Williams (Fed) vê novas altas de juros em 2027",
+      "tema": "Juros EUA - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
+    },
+    {
+      "titulo": "Produção industrial da China desacelera",
+      "tema": "Minério/China - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
     },
     {
-      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção ao diesel e gasolina",
+      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção",
       "tema": "Petrobras - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
     },
     {
-      "titulo": "Trump e Xi no G20 com trégua comercial perto do fim",
-      "tema": "Exterior - peso médio",
+      "titulo": "Brasil, Canadá e México formam grupo comercial",
+      "tema": "Comércio - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/"
-    },
-    {
-      "titulo": "Motta: 'vai ficar difícil' votar supersalários neste ano",
-      "tema": "Fiscal - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/"
+      "url": "https://www.infomoney.com.br/politica/brasil-canada-e-mexico-vao-formar-grupo-para-conter-influencia-de-trump/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
