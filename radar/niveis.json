@@ -1,5 +1,5 @@
 {
-  "atualizado": "15/12/2026 04:14 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 05:16 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164785,
+      "valor": 164800,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159290,
+      "valor": 159305,
       "tipo": "suporte"
     },
     {
@@ -47,7 +47,7 @@
       "ticker": "QQQ",
       "preco": "631,80",
       "regime": "Negativo",
-      "detalhe": "Virada 675,09; suporte 630"
+      "detalhe": "Virada 678,82; suporte 620"
     },
     {
       "ticker": "IWM",
@@ -67,69 +67,69 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
       "impacto": "Alto",
-      "detalhe": "Pistas sobre retomada de cortes em 2027"
+      "detalhe": "Sinais sobre retomada de cortes em 2027"
     },
     {
       "hora": "08:00",
-      "evento": "BR: IGP-10 de dezembro (FGV)",
+      "evento": "BR: IGP-10 de dezembro (mensal)",
       "impacto": "Medio",
-      "detalhe": "Anterior 0,8%"
-    },
-    {
-      "hora": "09:00",
-      "evento": "EUA: Discurso de Bowman (Fed)",
-      "impacto": "Medio",
-      "detalhe": "Fala de dirigente do Fed; nova fala às 12:00"
+      "detalhe": "Proj. 1,1% • anterior 0,8%"
     },
     {
       "hora": "10:00",
-      "evento": "BR: Congresso: sessão para LDO/Orçamento 2027",
-      "impacto": "Alto",
-      "detalhe": "Votação prevista das diretrizes do Orçamento 2027"
+      "evento": "BR: Congresso: sessão de vetos, LDO 2027 e créditos",
+      "impacto": "Medio",
+      "detalhe": "Votação da LDO 2027 (PLN 2/26) e vetos"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI de novembro",
+      "evento": "EUA: PPI de novembro (mensal)",
       "impacto": "Alto",
-      "detalhe": "Proj. -0,2% m/m • anterior 0,3%; núcleo proj. 0,2%"
+      "detalhe": "Proj. -0,2% • anterior 0,3%; núcleo proj. 0,2%"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Discurso de Michelle Bowman (Fed) no Senado",
+      "impacto": "Medio",
+      "detalhe": "Comitê Bancário do Senado; também fala às 9h"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: Discurso de Williams (Fed NY)",
+      "evento": "EUA: Discurso de John Williams (Fed NY)",
       "impacto": "Medio",
-      "detalhe": "Fala de dirigente do FOMC"
+      "detalhe": "Pistas sobre juros dos EUA em 2027"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa cai 0,98%, a 163,5 mil, menor nível desde janeiro",
-      "tema": "Minério/Vale - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/"
+      "titulo": "Ata do Copom às 8h pode mexer com apostas de juros",
+      "tema": "Juros BR - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-ata-do-copom-e-inflacao-nos-eua-podem-mudar-as-apostas-para-os-juros/"
     },
     {
-      "titulo": "Dúvidas sobre pacote fiscal seguem pesando no Ibovespa",
+      "titulo": "Minério na mínima desde 2022 pressiona Vale e siderúrgicas",
+      "tema": "Minério / Vale - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/"
+    },
+    {
+      "titulo": "Ceticismo fiscal e juros altos pesam sobre o Ibovespa",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/"
     },
     {
-      "titulo": "Fed sinaliza altas em 2027; dólar sobe a R$ 5,77",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "China: produção industrial e varejo abaixo do esperado",
+      "tema": "China - peso médio",
       "vies": "Baixa",
-      "url": "https://br.investing.com/news/stock-market-news/ibovespa-perde-os-164-mil-pontos-com-vale-e-ny-dolar-sobe-a-r-577-2153653"
+      "url": "https://br.investing.com/news/economic-indicators/producao-industrial-da-china-cresce-menos-que-o-esperado-em-novembro-2153709"
     },
     {
-      "titulo": "Ata do Copom e RPM são destaques da semana",
-      "tema": "Juros BR - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
-    },
-    {
-      "titulo": "Piora das expectativas de inflação pressiona bancos",
-      "tema": "Inflação - peso médio",
+      "titulo": "Wall Street recua com tecnologia e Fed mais duro",
+      "tema": "Juros EUA - peso médio",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/"
+      "url": "https://br.advfn.com/jornal/2026/12/bolsas-de-wall-street-recuam-com-desempenho-fraco-das-acoes-de-tecnologia-juros-do-fed-e-riscos-de-credito-preocupam-investidores"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
