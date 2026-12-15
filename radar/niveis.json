@@ -1,16 +1,16 @@
 {
-  "atualizado": "15/12/2026 16:32 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 17:34 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "24,71 (+0,4%)",
+  "vix": "24,30 (-1,3%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164405,
+      "valor": 164670,
       "tipo": "resistencia"
     },
     {
@@ -25,40 +25,46 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 79370,
+      "valor": 79495,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "164.405 - 164.895",
+      "faixa": "164.670 - 165.000",
       "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "SPY call, SPX put, EWZ call"
+      "ativos": "4 ativos",
+      "detalhe": "SPY call, SPX call, IWM call, EWZ call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.946,09",
+      "preco": "6.932,18",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.531; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "693,72",
+      "preco": "692,35",
       "regime": "Negativo",
-      "detalhe": "Virada 727,47; suporte 690"
+      "detalhe": "Virada 727,21; suporte 690"
     },
     {
       "ticker": "QQQ",
-      "preco": "632,80",
+      "preco": "631,28",
       "regime": "Negativo",
-      "detalhe": "Virada 660,76; suporte 630"
+      "detalhe": "Virada 678,82; suporte 620"
+    },
+    {
+      "ticker": "IWM",
+      "preco": "257,50",
+      "regime": "Negativo",
+      "detalhe": "Virada 283,48; suporte 250"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,83",
+      "preco": "28,74",
       "regime": "Negativo",
       "detalhe": "Virada 31,23; suporte 14; resistência 29"
     }
@@ -68,69 +74,69 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
       "impacto": "Alto",
-      "detalhe": "Sem sinal de corte no curto prazo; mercado adia alívio p/ 2027"
+      "detalhe": "Tom cauteloso; mercado adia corte da Selic para meados de 2027"
     },
     {
       "hora": "08:00",
-      "evento": "BR: IGP-10 de dezembro (FGV)",
-      "impacto": "Baixo",
+      "evento": "BR: IGP-10 de dezembro",
+      "impacto": "Medio",
       "detalhe": "0,65% • anterior 0,76%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI de novembro",
+      "evento": "EUA: PPI de novembro (mensal / anual)",
       "impacto": "Alto",
-      "detalhe": "-0,1% m/m vs proj. -0,1% • anual 5,7% vs proj. 5,9%"
+      "detalhe": "-0,1% vs proj. -0,1% • anual 5,7% vs proj. 5,9%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Núcleo do PPI de novembro",
-      "impacto": "Medio",
-      "detalhe": "0,4% m/m vs proj. 0,2% • anual 4,9% vs proj. 5,1%"
+      "evento": "EUA: Núcleo do PPI de novembro (mensal / anual)",
+      "impacto": "Alto",
+      "detalhe": "0,4% vs proj. 0,2% • anual 4,9% vs proj. 5,1%"
     },
     {
       "hora": "11:00",
       "evento": "BR: Tesouro: leilão de NTN-B e LFT",
       "impacto": "Medio",
-      "detalhe": "Resultado não conferido"
+      "detalhe": "NTN-B e LFT; resultado não verificado"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: John Williams (Fed NY) discursa",
-      "impacto": "Medio",
-      "detalhe": "Vê novas altas de juros em 2027 adequadas; inflação elevada"
+      "evento": "EUA: Discurso de John Williams (Fed NY)",
+      "impacto": "Alto",
+      "detalhe": "Novo aperto monetário provavelmente adequado em 2027"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom adia alívio da Selic",
+      "titulo": "Ata do Copom fecha porta para corte e adia alívio na Selic",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
     },
     {
-      "titulo": "Williams (Fed) vê novas altas de juros em 2027",
+      "titulo": "Williams, do Fed, defende mais altas de juros em 2027",
       "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
+      "url": "https://br.investing.com/news/economy-news/williams-do-fed-defende-mais-altas-de-juros-para-conter-a-inflacao-2154602"
     },
     {
-      "titulo": "Produção industrial da China desacelera",
-      "tema": "Minério/China - peso médio",
+      "titulo": "Petróleo cai com temor de excesso de oferta",
+      "tema": "Petróleo - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
+      "url": "https://www.moneytimes.com.br/petroleo-tem-pouca-variacao-diante-das-preocupacoes-com-excesso-de-oferta-fets/"
     },
     {
-      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção",
-      "tema": "Petrobras - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
-    },
-    {
-      "titulo": "Brasil, Canadá e México formam grupo comercial",
+      "titulo": "Brasil, Canadá e México formam grupo frente a Trump",
       "tema": "Comércio - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/politica/brasil-canada-e-mexico-vao-formar-grupo-para-conter-influencia-de-trump/"
+    },
+    {
+      "titulo": "Motta vê difícil votar projeto de supersalários neste ano",
+      "tema": "Fiscal - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
