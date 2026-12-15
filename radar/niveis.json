@@ -1,9 +1,9 @@
 {
-  "atualizado": "15/12/2026 07:17 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 08:18 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk On",
-  "vix": "23,60 (-4,1%)",
+  "vix": "23,86 (-3,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
@@ -35,7 +35,7 @@
       "ticker": "SPX",
       "preco": "6.984,58",
       "regime": "Negativo",
-      "detalhe": "Virada 8.416; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.073; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -67,69 +67,69 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Selic mantida em 13,75%; pistas sobre cortes em 2027"
+      "detalhe": "Selic 13,75%; restrição maior e por mais tempo, riscos altistas"
     },
     {
       "hora": "08:00",
-      "evento": "BR: IGP-10 (dez) – FGV",
+      "evento": "BR: IGP-10 (dez)",
       "impacto": "Medio",
-      "detalhe": "Proj. 1,1% • anterior 0,8%"
+      "detalhe": "0,65% vs proj. 1,1% • anterior 0,76%"
+    },
+    {
+      "hora": "09:00",
+      "evento": "EUA: Discurso de Bowman (Fed) – também às 12h",
+      "impacto": "Medio",
+      "detalhe": "Pistas sobre juros dos EUA em 2027"
     },
     {
       "hora": "10:00",
       "evento": "BR: Congresso: sessão de vetos e LDO 2027",
       "impacto": "Medio",
-      "detalhe": "Votação da LDO 2027 e créditos orçamentários"
+      "detalhe": "Votação de vetos, LDO 2027 e créditos orçamentários"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI (nov) – inflação ao produtor",
+      "evento": "EUA: PPI (nov) e Empire State (dez)",
       "impacto": "Alto",
-      "detalhe": "Proj. -0,2% m/m • anterior 0,3%; núcleo proj. 0,2%"
-    },
-    {
-      "hora": "12:00",
-      "evento": "EUA: Discurso de Bowman (Fed) no Senado",
-      "impacto": "Medio",
-      "detalhe": "Pistas sobre novas altas de juros em 2027"
+      "detalhe": "PPI m/m proj. -0,2% • anterior 0,3%; núcleo proj. 0,2%"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: Discurso de Williams (Fed)",
+      "evento": "EUA: Discurso de Williams (Fed NY)",
       "impacto": "Medio",
-      "detalhe": "Sinais sobre a trajetória dos juros nos EUA"
+      "detalhe": "Sinais sobre próximos passos do Fed"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom e PPI dos EUA podem mudar apostas de juros",
-      "tema": "Juros - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-ata-do-copom-e-inflacao-nos-eua-podem-mudar-as-apostas-para-os-juros/"
+      "titulo": "Ata do Copom: restrição maior e por mais tempo",
+      "tema": "Juros BR - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/"
     },
     {
-      "titulo": "Dólar ganha força com Fed e Vale pesa sobre a bolsa",
+      "titulo": "Dólar ganha força no exterior e Vale pesa sobre a bolsa",
       "tema": "Câmbio - peso alto",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/15/dolar-ganha-forca-no-exterior-e-vale-pesa-sobre-a-bolsa-local.ghtml"
     },
     {
-      "titulo": "China fraca em novembro e Ásia fecha em queda",
+      "titulo": "China decepciona: produção industrial cresce só 4,6%",
       "tema": "Minério/China - peso médio",
       "vies": "Baixa",
-      "url": "https://br.advfn.com/jornal/2026/12/mercados-asiaticos-fecharam-em-baixa-indicadores-chineses-ficaram-abaixo-das-expectativas-em-novembro"
+      "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
     },
     {
-      "titulo": "Futuros de NY sobem ~1% após balanço da Oracle",
+      "titulo": "Oracle supera projeções e futuros dos EUA sobem",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-apontam-recuperacao-apos-oracle-a-espera-do-ppi/"
+      "url": "https://br.advfn.com/jornal/2026/12/bom-dia-advfn-oracle-divulga-balanco-e-supera-projecao-inflacao-ao-produtor-ppi-nos-eua-ata-do-copom-e-mais"
     },
     {
-      "titulo": "WINZ26 cai 1% a 163.940 e mantém viés de baixa",
-      "tema": "Técnico WIN - peso médio",
+      "titulo": "Focus piora e pacote fiscal segue sob dúvida",
+      "tema": "Fiscal - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-15122026/"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
