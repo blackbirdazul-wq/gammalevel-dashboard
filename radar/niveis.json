@@ -1,5 +1,5 @@
 {
-  "atualizado": "15/12/2026 01:15 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 02:16 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164805,
+      "valor": 164800,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159310,
+      "valor": 159305,
       "tipo": "suporte"
     },
     {
