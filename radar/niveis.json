@@ -1,17 +1,22 @@
 {
-  "atualizado": "15/12/2026 14:29 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 15:31 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "25,03 (+1,7%)",
+  "vix": "24,70 (+0,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164970,
+      "valor": 182095,
       "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 170715,
+      "tipo": "suporte"
     },
     {
       "nome": "Resist. BOVA11 call wall",
@@ -22,51 +27,46 @@
       "nome": "Suporte BOVA11 put",
       "valor": 148150,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 79640,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "164.970 - 165.225",
+      "faixa": "170.530 - 170.745",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPY call, SPX call, EWZ call"
+      "detalhe": "QQQ virada, EWZ put, IWM call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.938,26",
+      "preco": "6.936,42",
       "regime": "Negativo",
-      "detalhe": "Virada 8.432; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.512; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "692,90",
+      "preco": "692,73",
       "regime": "Negativo",
-      "detalhe": "Virada 726,73; suporte 690"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "632,63",
+      "preco": "632,17",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 660,47; suporte 630"
     },
     {
       "ticker": "IWM",
-      "preco": "258,39",
+      "preco": "258,76",
       "regime": "Negativo",
-      "detalhe": "Virada 283,60; suporte 250"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,75",
+      "preco": "28,72",
       "regime": "Negativo",
-      "detalhe": "Virada 31,23; suporte 14; resistência 29"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
@@ -74,69 +74,69 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Selic 13,75%; restrição maior e por mais tempo"
+      "detalhe": "Selic 13,75% por período prolongado; sem sinal de corte"
     },
     {
       "hora": "08:00",
       "evento": "BR: IGP-10 (dez)",
       "impacto": "Medio",
-      "detalhe": "0,65% vs proj. 0,66% • anterior 0,76%"
+      "detalhe": "0,65% no mês • 6,27% no ano (FGV)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI (nov) mensal",
+      "evento": "EUA: PPI (nov) mensal / anual",
       "impacto": "Alto",
-      "detalhe": "-0,1% vs proj. -0,1% • anterior 0,1% (revisado)"
+      "detalhe": "-0,1% m/m, como esperado • 5,7% a/a vs proj. 5,9%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Núcleo do PPI (nov) mensal",
+      "evento": "EUA: Núcleo do PPI (nov)",
       "impacto": "Alto",
-      "detalhe": "0,4% vs proj. 0,2% • anterior 0,0% (revisado)"
+      "detalhe": "0,4% m/m vs proj. 0,2% • 4,9% a/a vs proj. 5,1%"
     },
     {
       "hora": "12:00",
       "evento": "EUA: Discurso de Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Membro do FOMC"
+      "detalhe": "Dirigente do FOMC; mercado vê alta de juros em janeiro"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: Discurso de Williams (Fed)",
-      "impacto": "Alto",
-      "detalhe": "Membro do FOMC; a realizar"
+      "evento": "EUA: Discurso de Williams (Fed NY)",
+      "impacto": "Medio",
+      "detalhe": "Dirigente do FOMC"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom adia alívio na Selic, vê mercado",
-      "tema": "Juros Brasil - peso alto",
+      "titulo": "Ata do Copom: mercado adia corte da Selic para meio de 2027",
+      "tema": "Juros BR - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
     },
     {
-      "titulo": "Produção industrial da China desacelera em novembro",
-      "tema": "China / Minério - peso médio",
+      "titulo": "Produção industrial da China desacelera; minério recua",
+      "tema": "Minério / China - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
     },
     {
-      "titulo": "Nvidia oscila com escrutínio sobre Huang; IA no foco",
-      "tema": "Exterior - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/acoes-da-nvidia-tem-oscilacao-drastico-enquanto-escrutinio-sobre-huang-persiste/"
-    },
-    {
-      "titulo": "Motta vê difícil votar projeto de supersalários no ano",
-      "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/"
-    },
-    {
-      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção aos combustíveis",
-      "tema": "Petrobras - peso baixo",
+      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção ao diesel e gasolina",
+      "tema": "Petrobras - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
+    },
+    {
+      "titulo": "Trump e Xi no G20 com trégua comercial perto do fim",
+      "tema": "Exterior - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/"
+    },
+    {
+      "titulo": "Motta: 'vai ficar difícil' votar supersalários neste ano",
+      "tema": "Fiscal - peso baixo",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
