@@ -1,21 +1,21 @@
 {
-  "atualizado": "15/12/2026 09:19 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 10:21 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk On",
-  "vix": "23,85 (-3,1%)",
+  "vix": "23,31 (-5,3%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164690,
+      "valor": 164595,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159200,
+      "valor": 159105,
       "tipo": "suporte"
     },
     {
@@ -41,13 +41,13 @@
       "ticker": "SPY",
       "preco": "697,43",
       "regime": "Negativo",
-      "detalhe": "Virada 743,03; suporte 700"
+      "detalhe": "Virada 739,42; suporte 690"
     },
     {
       "ticker": "QQQ",
       "preco": "631,80",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 675,09; suporte 630"
     },
     {
       "ticker": "IWM",
@@ -67,69 +67,69 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Selic 13,75%; restrição maior e por mais tempo; viés altista"
-    },
-    {
-      "hora": "08:00",
-      "evento": "BR: IGP-10 (dezembro)",
-      "impacto": "Medio",
-      "detalhe": "0,65% vs proj. 1,18% (Bradesco) • anterior 0,76%"
-    },
-    {
-      "hora": "09:00",
-      "evento": "EUA: Michelle Bowman (Fed) discursa",
-      "impacto": "Medio",
-      "detalhe": "Volta a falar às 12h"
+      "detalhe": "Selic em 13,75%; restrição maior e por mais tempo, sem data p/ cortes"
     },
     {
       "hora": "10:00",
-      "evento": "BR: Congresso: sessão sobre vetos e LDO 2027",
+      "evento": "BR: Sessão do Congresso: vetos, LDO 2027 e créditos",
       "impacto": "Medio",
-      "detalhe": "Vetos presidenciais, LDO 2027 e créditos orçamentários"
+      "detalhe": "Votação de vetos, LDO de 2027 e créditos orçamentários"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI (novembro)",
+      "evento": "EUA: PPI (nov)",
       "impacto": "Alto",
-      "detalhe": "Proj. -0,2% m/m (núcleo 0,2%) • anterior 0,3%"
+      "detalhe": "Proj. -0,2% m/m (núcleo +0,2%) • anterior 0,3%"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Empire State (dez)",
+      "impacto": "Medio",
+      "detalhe": "Proj. 10,3 • anterior 7,8"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Michelle Bowman (Fed) no Comitê Bancário do Senado",
+      "impacto": "Medio",
+      "detalhe": "Discurso após alta de juros do Fed na semana passada"
     },
     {
       "hora": "15:15",
       "evento": "EUA: John Williams (Fed NY) discursa",
       "impacto": "Medio",
-      "detalhe": "Após alta do Fed para 4,00%-4,25%"
+      "detalhe": "Mercado vê 82% de chance de nova alta de 0,25 p.p. em janeiro"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom: juros altos por mais tempo",
+      "titulo": "Ata do Copom: BC defende firmeza e Selic alta por mais tempo",
       "tema": "Juros BR - peso alto",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas/"
     },
     {
-      "titulo": "China decepciona; minério cai pela 4ª sessão e pesa em Vale",
-      "tema": "Minério/China - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
-    },
-    {
-      "titulo": "Oracle alivia temor com IA; futuros de NY sobem",
+      "titulo": "Futuros dos EUA sobem após Oracle aliviar temores com IA",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/"
     },
     {
-      "titulo": "Trump e Xi negociam no G20 com trégua perto do fim",
+      "titulo": "China: produção industrial desacelera; minério cai",
+      "tema": "Minério/Vale - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
+    },
+    {
+      "titulo": "Trump e Xi no G20 com trégua comercial perto do fim",
       "tema": "Comércio global - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/"
     },
     {
-      "titulo": "Camex cria grupo para retaliar tarifaço dos EUA",
-      "tema": "Comércio BR-EUA - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
+      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção a diesel e gasolina",
+      "tema": "Petrobras - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
