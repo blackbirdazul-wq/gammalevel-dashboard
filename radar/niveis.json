@@ -1,5 +1,5 @@
 {
-  "atualizado": "15/12/2026 18:35 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 19:36 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
@@ -31,10 +31,10 @@
   ],
   "confluencias": [
     {
-      "faixa": "164.905 - 165.430",
+      "faixa": "177.015 - 177.590",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPY put, SPX call, IWM put"
+      "detalhe": "IWM call, SPY call, EWZ virada"
     }
   ],
   "exterior_lista": [
@@ -42,7 +42,7 @@
       "ticker": "SPX",
       "preco": "6.893,46",
       "regime": "Negativo",
-      "detalhe": "Virada 8.548; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.577; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -54,13 +54,13 @@
       "ticker": "QQQ",
       "preco": "626,53",
       "regime": "Negativo",
-      "detalhe": "Virada 660,66; suporte 625"
+      "detalhe": "Virada 678,82; suporte 620"
     },
     {
       "ticker": "IWM",
       "preco": "256,57",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 283,85; suporte 250"
     },
     {
       "ticker": "EWZ",
@@ -72,65 +72,65 @@
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: Ata do Copom",
+      "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
       "impacto": "Alto",
-      "detalhe": "Tom mais duro; afasta corte da Selic (13,75%) em janeiro"
+      "detalhe": "Tom mais duro; mercado afasta corte em janeiro"
     },
     {
-      "hora": "08:00",
-      "evento": "BR: IGP-10 de dezembro (FGV)",
+      "hora": "10:15",
+      "evento": "EUA: ADP semanal de empregos",
+      "impacto": "Baixo",
+      "detalhe": "+1,3 mil • anterior +12,0 mil"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: PPI de novembro (m/m)",
       "impacto": "Medio",
-      "detalhe": "0,65% vs proj. 1,1% • anterior 0,76%"
+      "detalhe": "-0,1% vs proj. -0,1% • anual 5,7% vs proj. 5,9%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI de novembro (mensal)",
-      "impacto": "Alto",
-      "detalhe": "-0,1% vs proj. -0,1% • anterior 0,1% (rev.)"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Núcleo do PPI de novembro (mensal)",
-      "impacto": "Alto",
-      "detalhe": "0,4% vs proj. 0,2% • anterior 0,0% (rev.)"
+      "evento": "EUA: Núcleo do PPI de novembro (m/m)",
+      "impacto": "Medio",
+      "detalhe": "0,4% vs proj. 0,2% • anual 4,9% vs proj. 5,1%"
     },
     {
       "hora": "15:52",
-      "evento": "EUA: John Williams (Fed NY) discursa",
+      "evento": "EUA: Discurso de John Williams (Fed NY)",
       "impacto": "Medio",
       "detalhe": "Diz que novas altas de juros em 2027 podem ser adequadas"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom mais dura adia corte da Selic para meio de 2027",
+      "titulo": "Ata do Copom adia corte da Selic para meados de 2027",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
     },
     {
-      "titulo": "Núcleo do PPI acima do previsto; Williams vê mais altas",
+      "titulo": "PPI nos EUA: núcleo acima do esperado em novembro",
       "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ppi-inflacao-ao-produtor-nos-eua-novembro/"
     },
     {
-      "titulo": "Minério na mínima de 4 anos pressiona Vale (VALE3)",
-      "tema": "Minério / Vale - peso médio",
+      "titulo": "Vale: minério de ferro na mínima em quatro anos",
+      "tema": "Minério - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/"
     },
     {
-      "titulo": "Bolsa barata, mas estrangeiro olha para o fiscal, diz BBI",
-      "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/brasil-e-o-mercado-mais-barato-da-regiao-mas-estrangeiro-olha-para-o-fiscal-diz-bbi/"
-    },
-    {
-      "titulo": "Brasil, Canadá e México anunciam cooperação comercial no G20",
-      "tema": "Exterior - peso baixo",
+      "titulo": "Brasil, Canadá e México anunciam cooperação comercial",
+      "tema": "Comércio - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/brasil-canada-e-mexico-anunciam-cooperacao-em-comercio-e-seguranca-em-nota-conjunta/"
+    },
+    {
+      "titulo": "Bolsa barata em 2027: BBI vê oportunidade, Citi cauteloso",
+      "tema": "Fluxo/Estrangeiro - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/bolsa-barata-em-2027-por-que-bradesco-bbi-ve-oportunidade-e-citi-mantem-cautela/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
