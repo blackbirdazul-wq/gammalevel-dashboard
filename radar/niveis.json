@@ -1,21 +1,21 @@
 {
-  "atualizado": "15/12/2026 10:21 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 11:23 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk On",
-  "vix": "23,31 (-5,3%)",
+  "vix": "23,60 (-4,1%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164595,
+      "valor": 164220,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159105,
+      "valor": 153275,
       "tipo": "suporte"
     },
     {
@@ -29,19 +29,26 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "163.650 - 164.220",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "EWZ call, SPY put, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "6.984,58",
       "regime": "Negativo",
-      "detalhe": "Virada 8.416; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "697,43",
       "regime": "Negativo",
-      "detalhe": "Virada 739,42; suporte 690"
+      "detalhe": "Virada 739,42; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -59,7 +66,7 @@
       "ticker": "EWZ",
       "preco": "29,83",
       "regime": "Negativo",
-      "detalhe": "Virada 31,24; suporte 29; resistência 30"
+      "detalhe": "Virada 31,24; suporte 28; resistência 30"
     }
   ],
   "agenda": [
@@ -67,67 +74,67 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Selic em 13,75%; restrição maior e por mais tempo, sem data p/ cortes"
+      "detalhe": "Tom vigilante; Selic em 13,75% por período prolongado"
     },
     {
-      "hora": "10:00",
-      "evento": "BR: Sessão do Congresso: vetos, LDO 2027 e créditos",
+      "hora": "08:00",
+      "evento": "BR: IGP-10 (dez)",
       "impacto": "Medio",
-      "detalhe": "Votação de vetos, LDO de 2027 e créditos orçamentários"
+      "detalhe": "0,65% vs proj. 1,1% • anterior 0,76%"
     },
     {
       "hora": "10:30",
       "evento": "EUA: PPI (nov)",
       "impacto": "Alto",
-      "detalhe": "Proj. -0,2% m/m (núcleo +0,2%) • anterior 0,3%"
+      "detalhe": "-0,1% m/m; núcleo 0,4% vs proj. 0,2% • anual 5,7% vs 5,9%"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Empire State (dez)",
+      "hora": "11:00",
+      "evento": "BR: Tesouro: leilão de NTN-B e LFT",
       "impacto": "Medio",
-      "detalhe": "Proj. 10,3 • anterior 7,8"
+      "detalhe": "Oferta de NTN-B e LFT"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Michelle Bowman (Fed) no Comitê Bancário do Senado",
+      "evento": "EUA: Bowman (Fed) no Comitê Bancário do Senado",
       "impacto": "Medio",
-      "detalhe": "Discurso após alta de juros do Fed na semana passada"
+      "detalhe": "Fala no Senado; CME vê 82% de alta de juros em janeiro"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: John Williams (Fed NY) discursa",
+      "evento": "EUA: Discurso de Williams (Fed)",
       "impacto": "Medio",
-      "detalhe": "Mercado vê 82% de chance de nova alta de 0,25 p.p. em janeiro"
+      "detalhe": "Discurso de membro do FOMC"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom: BC defende firmeza e Selic alta por mais tempo",
+      "titulo": "Ata do Copom: BC defende firmeza e serenidade nos juros",
       "tema": "Juros BR - peso alto",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas/"
     },
     {
-      "titulo": "Futuros dos EUA sobem após Oracle aliviar temores com IA",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/"
-    },
-    {
       "titulo": "China: produção industrial desacelera; minério cai",
-      "tema": "Minério/Vale - peso médio",
+      "tema": "Minério/China - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
     },
     {
+      "titulo": "Escala 5x2: STF tem 5 votos para nova jornada",
+      "tema": "Fiscal/Político - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/politica/escala-5x2-zanin-segue-relator-e-stf-tem-5-votos-para-nova-jornada-comecar-quarta/"
+    },
+    {
       "titulo": "Trump e Xi no G20 com trégua comercial perto do fim",
-      "tema": "Comércio global - peso médio",
+      "tema": "Exterior - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/"
     },
     {
-      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção a diesel e gasolina",
-      "tema": "Petrobras - peso baixo",
+      "titulo": "Petrobras recebe R$ 9,7 bi de subvenção a combustíveis",
+      "tema": "Petrobras - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
     }
