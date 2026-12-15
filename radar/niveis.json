@@ -1,36 +1,31 @@
 {
-  "atualizado": "14/12/2026 20:12 (OI do pregao 11/12)",
+  "atualizado": "14/12/2026 22:12 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
-  "virada": 168215,
+  "virada": 0,
   "exterior": "Risk Off",
   "vix": "24,61 (+5,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 4.340 pts",
+  "contexto": "",
   "niveis": [
     {
-      "nome": "Virada BOVA11",
-      "valor": 168215,
-      "tipo": "virada"
-    },
-    {
-      "nome": "Resist. BOVA11 call wall",
-      "valor": 167720,
+      "nome": "Resist. EWZ call wall",
+      "valor": 164815,
       "tipo": "resistencia"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 164810,
+      "nome": "Suporte EWZ put",
+      "valor": 159320,
+      "tipo": "suporte"
+    },
+    {
+      "nome": "Resist. BOVA11 call wall",
+      "valor": 148145,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 162635,
-      "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 159315,
+      "valor": 148145,
       "tipo": "suporte"
     }
   ],
