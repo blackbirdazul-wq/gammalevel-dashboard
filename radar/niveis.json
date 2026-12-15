@@ -1,21 +1,21 @@
 {
-  "atualizado": "15/12/2026 08:18 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 09:19 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk On",
-  "vix": "23,86 (-3,0%)",
+  "vix": "23,85 (-3,1%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164785,
+      "valor": 164690,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 159290,
+      "valor": 159200,
       "tipo": "suporte"
     },
     {
@@ -35,19 +35,19 @@
       "ticker": "SPX",
       "preco": "6.984,58",
       "regime": "Negativo",
-      "detalhe": "Virada 8.073; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.416; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "697,43",
       "regime": "Negativo",
-      "detalhe": "Virada 739,42; suporte 690"
+      "detalhe": "Virada 743,03; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "631,80",
       "regime": "Negativo",
-      "detalhe": "Virada 675,09; suporte 630"
+      "detalhe": "Virada 678,82; suporte 620"
     },
     {
       "ticker": "IWM",
@@ -67,69 +67,69 @@
       "hora": "08:00",
       "evento": "BR: Ata do Copom",
       "impacto": "Alto",
-      "detalhe": "Selic 13,75%; restrição maior e por mais tempo, riscos altistas"
+      "detalhe": "Selic 13,75%; restrição maior e por mais tempo; viés altista"
     },
     {
       "hora": "08:00",
-      "evento": "BR: IGP-10 (dez)",
+      "evento": "BR: IGP-10 (dezembro)",
       "impacto": "Medio",
-      "detalhe": "0,65% vs proj. 1,1% • anterior 0,76%"
+      "detalhe": "0,65% vs proj. 1,18% (Bradesco) • anterior 0,76%"
     },
     {
       "hora": "09:00",
-      "evento": "EUA: Discurso de Bowman (Fed) – também às 12h",
+      "evento": "EUA: Michelle Bowman (Fed) discursa",
       "impacto": "Medio",
-      "detalhe": "Pistas sobre juros dos EUA em 2027"
+      "detalhe": "Volta a falar às 12h"
     },
     {
       "hora": "10:00",
-      "evento": "BR: Congresso: sessão de vetos e LDO 2027",
+      "evento": "BR: Congresso: sessão sobre vetos e LDO 2027",
       "impacto": "Medio",
-      "detalhe": "Votação de vetos, LDO 2027 e créditos orçamentários"
+      "detalhe": "Vetos presidenciais, LDO 2027 e créditos orçamentários"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PPI (nov) e Empire State (dez)",
+      "evento": "EUA: PPI (novembro)",
       "impacto": "Alto",
-      "detalhe": "PPI m/m proj. -0,2% • anterior 0,3%; núcleo proj. 0,2%"
+      "detalhe": "Proj. -0,2% m/m (núcleo 0,2%) • anterior 0,3%"
     },
     {
       "hora": "15:15",
-      "evento": "EUA: Discurso de Williams (Fed NY)",
+      "evento": "EUA: John Williams (Fed NY) discursa",
       "impacto": "Medio",
-      "detalhe": "Sinais sobre próximos passos do Fed"
+      "detalhe": "Após alta do Fed para 4,00%-4,25%"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom: restrição maior e por mais tempo",
+      "titulo": "Ata do Copom: juros altos por mais tempo",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/"
+      "url": "https://www.infomoney.com.br/economia/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas/"
     },
     {
-      "titulo": "Dólar ganha força no exterior e Vale pesa sobre a bolsa",
-      "tema": "Câmbio - peso alto",
-      "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/15/dolar-ganha-forca-no-exterior-e-vale-pesa-sobre-a-bolsa-local.ghtml"
-    },
-    {
-      "titulo": "China decepciona: produção industrial cresce só 4,6%",
-      "tema": "Minério/China - peso médio",
+      "titulo": "China decepciona; minério cai pela 4ª sessão e pesa em Vale",
+      "tema": "Minério/China - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/producao-industrial-da-china-desacelera-e-cresce-46-em-novembro/"
     },
     {
-      "titulo": "Oracle supera projeções e futuros dos EUA sobem",
+      "titulo": "Oracle alivia temor com IA; futuros de NY sobem",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
-      "url": "https://br.advfn.com/jornal/2026/12/bom-dia-advfn-oracle-divulga-balanco-e-supera-projecao-inflacao-ao-produtor-ppi-nos-eua-ata-do-copom-e-mais"
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/"
     },
     {
-      "titulo": "Focus piora e pacote fiscal segue sob dúvida",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Trump e Xi negociam no G20 com trégua perto do fim",
+      "tema": "Comércio global - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/"
+    },
+    {
+      "titulo": "Camex cria grupo para retaliar tarifaço dos EUA",
+      "tema": "Comércio BR-EUA - peso baixo",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
