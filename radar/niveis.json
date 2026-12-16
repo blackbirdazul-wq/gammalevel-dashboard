@@ -1,26 +1,21 @@
 {
-  "atualizado": "16/12/2026 11:46 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 12:48 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
-  "virada": 166460,
+  "virada": 166205,
   "exterior": "Risk On",
-  "vix": "24,65 (-3,0%)",
+  "vix": "24,84 (-2,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 80 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 205 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 185350,
+      "valor": 172445,
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 173765,
-      "tipo": "suporte"
-    },
-    {
       "nome": "Virada BOVA11",
-      "valor": 166460,
+      "valor": 166205,
       "tipo": "virada"
     },
     {
@@ -32,109 +27,121 @@
       "nome": "Suporte BOVA11 put",
       "valor": 162420,
       "tipo": "suporte"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 160885,
+      "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "168.160 - 168.515",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "IWM call, SPY call, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.919,82",
+      "preco": "6.910,17",
       "regime": "Negativo",
-      "detalhe": "Virada 8.576; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "691,26",
+      "preco": "690,19",
       "regime": "Negativo",
-      "detalhe": "Virada 737,29; suporte 680"
+      "detalhe": "Virada 723,34; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "633,73",
+      "preco": "632,10",
       "regime": "Negativo",
       "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "256,81",
+      "preco": "256,12",
       "regime": "Negativo",
-      "detalhe": "Virada 283,90; suporte 250"
+      "detalhe": "Virada 275,86; suporte 250"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,73",
+      "preco": "28,72",
       "regime": "Negativo",
-      "detalhe": "Virada 31,20; suporte 30; resistência 32"
+      "detalhe": "Virada 31,06; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
-      "hora": "09:00",
-      "evento": "BR: BC: Questionário Pré-Copom",
-      "impacto": "Medio",
-      "detalhe": "Pesquisa de expectativas do BC antes do Copom"
-    },
-    {
       "hora": "10:30",
       "evento": "EUA: Vendas no varejo (nov)",
       "impacto": "Alto",
-      "detalhe": "0,0% vs proj. 0,0% • anterior 0,2%; núcleo 0,0% vs -0,1%"
+      "detalhe": "0,0% vs proj. 0,0% • ant. 0,3% • núcleo 0,0% (proj. -0,1%)"
     },
     {
       "hora": "11:15",
       "evento": "EUA: Produção industrial (nov)",
       "impacto": "Medio",
-      "detalhe": "-0,1% vs proj. 0,0% • anterior -0,4%"
+      "detalhe": "-0,1% vs proj. +0,1% • anterior -0,4%"
     },
     {
       "hora": "11:40",
-      "evento": "EUA: Discurso Michelle Bowman (Fed)",
+      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Altas do Fed apertam condições; emprego sem dinamismo"
+      "detalhe": "Inflação elevada e persistente; pronta a ajustar a política"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMI S&P Global prévia (dez)",
+      "evento": "EUA: PMI composto S&P Global (dez, prévia)",
       "impacto": "Medio",
-      "detalhe": "Proj. serviços 54,4 e ind. 54,0 • anterior 53,8 e 53,8"
+      "detalhe": "51,3 • anterior 53,7 (menor desde março)"
     },
     {
-      "hora": "17:00",
-      "evento": "BR: Durigan (Fazenda) reúne-se com Marinho (Trabalho)",
-      "impacto": "Medio",
-      "detalhe": "Pauta: escala 5x2 / nova jornada; CMO vota Orçamento 2027"
+      "hora": "12:00",
+      "evento": "BR: Questionário Pré-Copom (BC)",
+      "impacto": "Baixo",
+      "detalhe": "Resultados agregados de dezembro"
+    },
+    {
+      "hora": "14:30",
+      "evento": "BR: Fluxo cambial semanal (BC)",
+      "impacto": "Baixo",
+      "detalhe": "Entradas e saídas de dólar da semana"
     }
   ],
   "noticias": [
     {
-      "titulo": "CMO vota Orçamento 2027 com medidas do pacote fiscal",
+      "titulo": "Sancionada lei que eleva CSLL de bancos e taxa big techs",
       "tema": "Fiscal - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/varejo-e-industria-nos-eua-orcamento-2027-e-mais-destaques-desta-quarta-feira/"
-    },
-    {
-      "titulo": "Produção industrial dos EUA cai 0,1% em novembro",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Neutro",
-      "url": "https://valor.globo.com/mundo/noticia/2026/12/16/producao-industrial-nos-eua-recua-01percent-em-novembro-ante-outubro-informa-fed.ghtml"
-    },
-    {
-      "titulo": "Greer: acordo Brasil-Canadá-México não afeta os EUA",
-      "tema": "Exterior - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mundo/greer-afirma-que-acordo-entre-brasil-canada-e-mexico-nao-influenciara-os-eua/"
-    },
-    {
-      "titulo": "Lei que eleva imposto sobre bancos é sancionada",
-      "tema": "Bancos - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
     },
     {
-      "titulo": "Gestores LatAm já esperam queda do PIB do Brasil em 2027",
-      "tema": "Juros BR - peso baixo",
-      "vies": "Neutro",
+      "titulo": "Produção industrial dos EUA cai 0,1% em nov, abaixo da proj.",
+      "tema": "Juros EUA - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/economia/producao-industrial-dos-eua-cai-01-em-novembro-ante-expectativa-de-avanco/"
+    },
+    {
+      "titulo": "Gestores já esperam queda do PIB do Brasil e corte da Selic",
+      "tema": "Juros - peso médio",
+      "vies": "Alta",
       "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
+    },
+    {
+      "titulo": "Dólar oscila perto de R$ 5,77 com DXY em alta no exterior",
+      "tema": "Câmbio - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/"
+    },
+    {
+      "titulo": "Atlas/Bloomberg: desaprovação de Lula sobe para 50,5%",
+      "tema": "Política - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/atlas-bloomberg-a-menos-de-um-mes-da-posse-desaprovacao-de-lula-sobe-para-505/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
