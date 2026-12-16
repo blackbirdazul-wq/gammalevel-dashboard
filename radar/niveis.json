@@ -1,21 +1,21 @@
 {
-  "atualizado": "16/12/2026 14:50 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 15:51 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166205,
   "exterior": "Risk On",
-  "vix": "24,25 (-1,5%)",
+  "vix": "23,97 (-2,6%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 430 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 285 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 185060,
+      "valor": 184390,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 173495,
+      "valor": 172865,
       "tipo": "suporte"
     },
     {
@@ -36,40 +36,40 @@
   ],
   "confluencias": [
     {
-      "faixa": "167.030 - 167.260",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "IWM call, SPY call, SPX put"
+      "faixa": "166.185 - 166.550",
+      "tipo": "Pivo",
+      "ativos": "4 ativos",
+      "detalhe": "IWM call, SPY call, BOVA11 virada, SPX call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.947,37",
+      "preco": "6.988,82",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.536; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "693,92",
+      "preco": "697,95",
       "regime": "Negativo",
       "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "634,31",
+      "preco": "640,32",
       "regime": "Negativo",
-      "detalhe": "Virada 657,21; suporte 630"
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "257,69",
+      "preco": "259,02",
       "regime": "Negativo",
-      "detalhe": "Virada 275,63; suporte 255"
+      "detalhe": "Virada 275,64; suporte 255"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,67",
+      "preco": "28,80",
       "regime": "Negativo",
       "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
@@ -77,50 +77,50 @@
   "agenda": [
     {
       "hora": "10:30",
-      "evento": "EUA: Vendas no varejo (nov)",
+      "evento": "EUA: Vendas no varejo (nov, m/m)",
       "impacto": "Alto",
       "detalhe": "0,0% vs proj. 0,0% • anterior 0,3% (rev.)"
     },
     {
-      "hora": "11:00",
-      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
-      "impacto": "Medio",
-      "detalhe": "Inflação elevada e mais persistente do que esperava"
-    },
-    {
       "hora": "11:15",
-      "evento": "EUA: Produção industrial (nov)",
+      "evento": "EUA: Produção industrial (nov, m/m)",
       "impacto": "Medio",
       "detalhe": "-0,1% vs proj. +0,1% • anterior -0,4%"
     },
     {
-      "hora": "11:45",
-      "evento": "EUA: PMI composto S&P Global (prévia dez)",
+      "hora": "11:40",
+      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "51,3 • anterior 53,7"
+      "detalhe": "Inflação elevada e persistente; pronta p/ ajustar juros"
+    },
+    {
+      "hora": "11:45",
+      "evento": "EUA: PMI Composto S&P Global (dez, prévia)",
+      "impacto": "Medio",
+      "detalhe": "51,3 • anterior 53,7 (menor desde março)"
     },
     {
       "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo (DoE)",
-      "impacto": "Baixo",
-      "detalhe": "-2,074 mi barris vs proj. +2,1 mi"
+      "evento": "EUA: Estoques de petróleo EIA",
+      "impacto": "Medio",
+      "detalhe": "-2,074 mi vs proj. +2,1 mi • anterior +2,36 mi barris"
     },
     {
       "hora": "14:30",
       "evento": "BR: Fluxo cambial semanal (BC)",
       "impacto": "Baixo",
-      "detalhe": "Saldo semanal de entrada e saída de dólares"
+      "detalhe": "+US$ 208 mi em dez até dia 11; semana: -US$ 1,5 bi"
     }
   ],
   "noticias": [
     {
-      "titulo": "Varejo dos EUA e juros do Fed no radar do Ibovespa",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "Gestores na AL já esperam queda do PIB do Brasil em 2027",
+      "tema": "Juros - peso alto",
       "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/"
+      "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
     },
     {
-      "titulo": "Sancionada lei que eleva imposto sobre bancos e big techs",
+      "titulo": "Sancionada lei que eleva CSLL de bancos e taxa big techs",
       "tema": "Fiscal - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
@@ -132,16 +132,16 @@
       "url": "https://www.infomoney.com.br/mercados/citi-adota-postura-defensiva-em-acoes-brasileiras-apos-resgates-veja-o-que-mudou/"
     },
     {
-      "titulo": "Gestores já esperam queda do PIB do Brasil em 2027",
-      "tema": "Juros BR - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
+      "titulo": "Atlas/Bloomberg: desaprovação de Lula sobe para 50,5%",
+      "tema": "Política - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/politica/atlas-bloomberg-a-menos-de-um-mes-da-posse-desaprovacao-de-lula-sobe-para-505/"
     },
     {
-      "titulo": "Goldman mantém venda em BBAS3 e vê 2027 difícil",
-      "tema": "Bancos - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/"
+      "titulo": "Senado analisa projeto sobre atuação econômica das big techs",
+      "tema": "Política - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/senado-analisa-nesta-quarta-feira-projeto-sobre-atuacao-economica-das-big-techs/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
