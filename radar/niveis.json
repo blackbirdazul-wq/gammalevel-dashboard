@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026 18:55 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 19:57 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166205,
   "exterior": "Risk On",
@@ -47,7 +47,7 @@
       "ticker": "SPX",
       "preco": "6.974,08",
       "regime": "Negativo",
-      "detalhe": "Virada 8.408; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.406; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -59,7 +59,7 @@
       "ticker": "QQQ",
       "preco": "638,94",
       "regime": "Negativo",
-      "detalhe": "Virada 656,66; suporte 630"
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
@@ -77,71 +77,71 @@
   "agenda": [
     {
       "hora": "10:30",
-      "evento": "EUA: Vendas no varejo (nov)",
+      "evento": "EUA: Vendas no varejo (nov, m/m)",
       "impacto": "Alto",
-      "detalhe": "0,0% vs proj. 0,0% • núcleo 0,0% vs proj. -0,1%"
-    },
-    {
-      "hora": "11:00",
-      "evento": "EUA: Michelle Bowman (Fed) fala em Yale",
-      "impacto": "Medio",
-      "detalhe": "Altas de juros apertam condições; mercado de trabalho sem dinamismo"
+      "detalhe": "0,0% vs proj. 0,0% • anterior 0,3% (rev.)"
     },
     {
       "hora": "11:15",
-      "evento": "EUA: Produção industrial (nov)",
+      "evento": "EUA: Produção industrial (nov, m/m)",
       "impacto": "Medio",
-      "detalhe": "-0,1% vs proj. +0,1%"
+      "detalhe": "-0,1% vs proj. +0,1% • anterior -0,4%"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMIs S&P Global (prévia dez)",
+      "evento": "EUA: PMI Composto S&P Global (dez, prévia)",
       "impacto": "Medio",
-      "detalhe": "Atividade desacelera, com contração da produção fabril"
+      "detalhe": "51,3 • anterior 53,7; menor desde março"
+    },
+    {
+      "hora": "11:48",
+      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Inflação elevada e mais persistente que o esperado"
     },
     {
       "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo (DoE)",
+      "evento": "EUA: Estoques de petróleo EIA",
       "impacto": "Baixo",
-      "detalhe": "-2,07 mi barris; gasolina +3,11 mi"
+      "detalhe": "-2,07 mi barris vs proj. +2,1 mi • anterior +2,36 mi"
     },
     {
-      "hora": "14:30",
-      "evento": "BR: BC: fluxo cambial semanal",
-      "impacto": "Baixo",
-      "detalhe": "+US$ 208 mi em dezembro até dia 11"
+      "hora": "16:37",
+      "evento": "EUA: Discurso de Scott Bessent (Tesouro)",
+      "impacto": "Medio",
+      "detalhe": "Espera que o Fed não tenha apertado demais"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa sobe 0,70% com NY e bancos; dólar a R$ 5,776",
-      "tema": "Exterior - peso alto",
+      "titulo": "Produção industrial dos EUA cai 0,1% e alivia juros",
+      "tema": "Juros EUA - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
+      "url": "https://www.infomoney.com.br/economia/producao-industrial-dos-eua-cai-01-em-novembro-ante-expectativa-de-avanco/"
     },
     {
-      "titulo": "Incertezas fiscais e Orçamento 2027 ampliam cautela",
-      "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/16/manha-no-mercado-incertezas-fiscais-e-baixa-liquidez-ampliam-cautela-no-brasil-em-dia-de-dados-de-atividade-nos-eua.ghtml"
-    },
-    {
-      "titulo": "Dados dos EUA testam apostas de alta do Fed",
-      "tema": "Juros EUA - peso médio",
+      "titulo": "DIs têm variações modestas, com leves baixas na curva",
+      "tema": "Juros BR - peso médio",
       "vies": "Neutro",
-      "url": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-dados-dos-eua-testam-apostas-de-alta-do-fed-2155179"
+      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario/"
     },
     {
-      "titulo": "Ibovespa ensaia recuperação com avanço do petróleo",
-      "tema": "Petróleo - peso médio",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/ibovespa-5-coisas-16-12-26-lils/"
-    },
-    {
-      "titulo": "Estrangeiros retiram R$ 14,68 bi da B3 em dezembro",
+      "titulo": "Citi adota postura defensiva em ações brasileiras",
       "tema": "Fluxo - peso médio",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/estrangeiros-retiram-quase-r-15-bilhoes-da-bolsa-em-dezembro-e-comprometem-saldo-positivo-do-ano/"
+      "url": "https://www.infomoney.com.br/mercados/citi-adota-postura-defensiva-em-acoes-brasileiras-apos-resgates-veja-o-que-mudou/"
+    },
+    {
+      "titulo": "Vale cai 1,1% mesmo com JPMorgan vendo alta de 100%",
+      "tema": "Vale - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/"
+    },
+    {
+      "titulo": "Dólar anda de lado e fecha em alta de 0,08%, a R$ 5,776",
+      "tema": "Câmbio - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
