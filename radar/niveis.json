@@ -1,22 +1,27 @@
 {
-  "atualizado": "16/12/2026 08:42 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 09:43 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166665,
   "exterior": "Risk On",
-  "vix": "24,58 (-3,2%)",
+  "vix": "24,41 (-3,9%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 3.935 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 1.085 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 184555,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 173020,
+      "tipo": "suporte"
+    },
     {
       "nome": "Virada BOVA11",
       "valor": 166665,
       "tipo": "virada"
-    },
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 164375,
-      "tipo": "resistencia"
     },
     {
       "nome": "Resist. BOVA11 call wall",
@@ -27,20 +32,22 @@
       "nome": "Suporte BOVA11 put",
       "valor": 162420,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 79355,
-      "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "163.335 - 163.855",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "QQQ put, SPY put, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "6.893,46",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.576; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -64,33 +71,33 @@
       "ticker": "EWZ",
       "preco": "28,71",
       "regime": "Negativo",
-      "detalhe": "Virada 31,23; suporte 14; resistência 29"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Café da manhã do ministro Durigan (Fazenda) com jornalistas",
+      "evento": "BR: Café da manhã do ministro da Fazenda Durigan com jornalistas",
       "impacto": "Medio",
-      "detalhe": "Possíveis falas sobre ajuste fiscal e Orçamento 2027"
+      "detalhe": "Sinais sobre fiscal e Orçamento 2027"
     },
     {
       "hora": "09:00",
-      "evento": "BR: Questionário Pré-Copom (BC)",
-      "impacto": "Baixo",
-      "detalhe": "Resultado do questionário do BC"
+      "evento": "BR: BC: resultados do Questionário Pré-Copom",
+      "impacto": "Medio",
+      "detalhe": "Expectativas de mercado para a Selic"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Vendas no varejo (nov)",
       "impacto": "Alto",
-      "detalhe": "Proj. 0,0% • anterior 0,2%"
+      "detalhe": "Proj. 0,0% • anterior 0,2%; grupo de controle proj. 0,4%"
     },
     {
       "hora": "11:00",
       "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Primeira fala após alta do Fed para 4%-4,25%"
+      "detalhe": "Fala de diretora do Fed após alta de juros"
     },
     {
       "hora": "11:15",
@@ -100,41 +107,41 @@
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMIs S&P Global prévia (dez)",
+      "evento": "EUA: PMIs S&P Global de dezembro (prévia)",
       "impacto": "Medio",
-      "detalhe": "Proj. serviços 54,4 / ind. 54,0 • ant. 53,8 / 53,8"
+      "detalhe": "Industrial, serviços e composto"
     }
   ],
   "noticias": [
     {
-      "titulo": "Varejo dos EUA e Fed guiam juros e bolsa",
+      "titulo": "Dados dos EUA testam apostas de alta do Fed; DXY sobe",
       "tema": "Juros EUA - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/"
+      "vies": "Baixa",
+      "url": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-dados-dos-eua-testam-apostas-de-alta-do-fed-2155179"
     },
     {
-      "titulo": "CMO vota Orçamento 2027 com pacote fiscal",
-      "tema": "Fiscal - peso alto",
+      "titulo": "Sancionada lei que eleva CSLL de bancos para 25%",
+      "tema": "Bancos - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.estadao.com.br/economia/alckmin-sanciona-lei-taxa-big-techs-bancos-titulos-isentos"
+    },
+    {
+      "titulo": "Juros globais e fiscal travam liquidez no fim de ano",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.bomdiamercado.com.br/morning-call/agenda-dos-eua-domina-com-baixa-liquidez-no-brasil/"
+    },
+    {
+      "titulo": "Ibovespa acompanha varejo dos EUA e Orçamento 2027",
+      "tema": "Fiscal - peso médio",
       "vies": "Neutro",
       "url": "https://exame.com/invest/mercados/ibovespa-hoje-16-12-2026/"
     },
     {
-      "titulo": "Futuros de NY sobem com impulso de tecnologia",
-      "tema": "Exterior - peso médio",
+      "titulo": "JPMorgan vê alta de mais de 100% para Vale; minério sobe",
+      "tema": "Minério/Vale - peso médio",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-sobem-apos-dois-dias-de-perdas-com-impulso-de-acoes-de-tecnologia/"
-    },
-    {
-      "titulo": "Petróleo e minério sobem antes da abertura",
-      "tema": "Commodities - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
-    },
-    {
-      "titulo": "Greer: acordo Brasil-Canadá-México não afeta EUA",
-      "tema": "Comércio - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mundo/greer-afirma-que-acordo-entre-brasil-canada-e-mexico-nao-influenciara-os-eua/"
+      "url": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
