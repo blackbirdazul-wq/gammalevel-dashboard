@@ -1,8 +1,8 @@
 {
-  "atualizado": "15/12/2026 23:37 (OI do pregao 11/12)",
+  "atualizado": "16/12/2026 00:39 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
-  "exterior": "Risk Off",
+  "exterior": "Neutro",
   "vix": "25,40 (+3,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
@@ -10,120 +10,133 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164370,
+      "valor": 181370,
       "tipo": "resistencia"
     },
     {
+      "nome": "Suporte EWZ put",
+      "valor": 170035,
+      "tipo": "suporte"
+    },
+    {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 147200,
+      "valor": 147195,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 147200,
-      "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 79350,
+      "valor": 147195,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "160.520 - 161.030",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "QQQ put, SPY put, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "6.893,46",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.576; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "688,57",
       "regime": "Negativo",
-      "detalhe": "Virada 728,56; suporte 680"
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
       "preco": "626,53",
       "regime": "Negativo",
-      "detalhe": "Virada 678,82; suporte 620"
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
       "preco": "256,57",
       "regime": "Negativo",
-      "detalhe": "Virada 283,84; suporte 250"
+      "detalhe": "Virada 283,90; suporte 250"
     },
     {
       "ticker": "EWZ",
       "preco": "28,71",
       "regime": "Negativo",
-      "detalhe": "Virada 31,23; suporte 14; resistência 29"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
     {
-      "hora": "08:00",
-      "evento": "BR: Ata do Copom (Selic mantida em 13,75%)",
+      "hora": "10:30",
+      "evento": "EUA: Vendas no varejo (nov)",
       "impacto": "Alto",
-      "detalhe": "Tom duro: afasta corte em janeiro; foco na desancoragem"
+      "detalhe": "Proj. 0,0% • anterior 0,2%"
     },
     {
-      "hora": "08:00",
-      "evento": "BR: IGP-10 de dezembro (FGV)",
+      "hora": "10:30",
+      "evento": "EUA: Núcleo das vendas no varejo (nov)",
+      "impacto": "Medio",
+      "detalhe": "Proj. -0,1% • anterior 0,6%"
+    },
+    {
+      "hora": "11:00",
+      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Sinais sobre os juros após PPI e fala de Williams"
+    },
+    {
+      "hora": "11:15",
+      "evento": "EUA: Produção industrial (nov)",
       "impacto": "Baixo",
-      "detalhe": "0,65% • anterior 0,76% • 6,27% em 12 meses"
+      "detalhe": "Proj. 0,1% • anterior -0,4%"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: PPI de novembro (m/m)",
-      "impacto": "Alto",
-      "detalhe": "-0,1% vs proj. -0,1% • anterior 0,1% (revisado)"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Núcleo do PPI de novembro (m/m)",
+      "hora": "11:45",
+      "evento": "EUA: PMI S&P Global prévia (dez)",
       "impacto": "Medio",
-      "detalhe": "0,4% vs proj. 0,2% • anterior 0,0% (revisado)"
+      "detalhe": "Serviços proj. 54,4 • ant. 53,8; Industrial proj. 54,0"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: PPI de novembro (a/a)",
-      "impacto": "Medio",
-      "detalhe": "5,7% vs proj. 5,9% • anterior 6,3% (revisado)"
+      "hora": "14:30",
+      "evento": "BR: Fluxo cambial semanal (BC)",
+      "impacto": "Baixo",
+      "detalhe": "Divulgação semanal do Banco Central"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ata do Copom adia corte da Selic para meio de 2027",
-      "tema": "Juros BR - peso alto",
+      "titulo": "Wall Street cai com Nvidia; PPI eleva temor de juros",
+      "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/"
+      "url": "https://br.advfn.com/jornal/2026/12/bolsas-de-wall-street-ampliam-perdas-com-queda-da-nvidia-inflacao-no-atacado-aumenta-temor-de-juros-mais-altos"
     },
     {
-      "titulo": "Minério de ferro na mínima de 4 anos pesa sobre a Vale",
-      "tema": "Minério / Vale - peso alto",
+      "titulo": "Ata do Copom dura: Selic de 13,75% por mais tempo",
+      "tema": "Juros Brasil - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/"
+      "url": "https://br.advfn.com/jornal/2026/12/ata-copom-adota-tom-mais-duro-e-sinaliza-selic-elevada-por-mais-tempo-desaceleracao-da-economia-nao-garante-corte-de-juros"
     },
     {
-      "titulo": "Núcleo do PPI dos EUA acima do esperado; NY fecha em baixa",
-      "tema": "Exterior - peso médio",
+      "titulo": "Petróleo cai quase 2% e vai à mínima em quatro meses",
+      "tema": "Petróleo - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/ppi-inflacao-ao-produtor-nos-eua-novembro/"
+      "url": "https://br.advfn.com/jornal/2026/12/petroleo-cai-quase-2-e-atinge-menor-nivel-em-quatro-meses-preocupacoes-com-demanda-superam-tensoes-no-oriente-medio"
     },
     {
-      "titulo": "BBI: Brasil é o mais barato, mas estrangeiro olha o fiscal",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/brasil-e-o-mercado-mais-barato-da-regiao-mas-estrangeiro-olha-para-o-fiscal-diz-bbi/"
+      "titulo": "Williams, do Fed, sinaliza novas altas de juros em 2027",
+      "tema": "Juros EUA - peso médio",
+      "vies": "Baixa",
+      "url": "https://br.advfn.com/jornal/2026/12/john-williams-do-fed-sinaliza-novos-aumentos-de-juros-em-2027"
     },
     {
-      "titulo": "DIs caem na ponta longa com ata e recuo dos Treasuries",
-      "tema": "Juros - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries/"
+      "titulo": "STF mantém fim da escala 6x1 a partir desta quarta",
+      "tema": "Custos/Inflação - peso médio",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/15/mendonca-vota-por-adiamento-mas-maioria-no-stf-decide-que-fim-da-escala-6x1-comeca-a-valer-nesta-quarta-feira.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
