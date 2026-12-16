@@ -1,5 +1,5 @@
 {
-  "atualizado": "15/12/2026 22:38 (OI do pregao 11/12)",
+  "atualizado": "15/12/2026 23:37 (OI do pregao 11/12)",
   "pregao": "11/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
@@ -10,22 +10,22 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164375,
+      "valor": 164370,
       "tipo": "resistencia"
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 147195,
+      "valor": 147200,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 147195,
+      "valor": 147200,
       "tipo": "suporte"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 79355,
+      "valor": 79350,
       "tipo": "suporte"
     }
   ],
