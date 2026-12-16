@@ -1,21 +1,21 @@
 {
-  "atualizado": "16/12/2026 13:49 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 14:50 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166205,
-  "exterior": "Neutro",
-  "vix": "25,06 (+1,8%)",
+  "exterior": "Risk On",
+  "vix": "24,25 (-1,5%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 75 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 430 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 185170,
+      "valor": 185060,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 173595,
+      "valor": 173495,
       "tipo": "suporte"
     },
     {
@@ -36,51 +36,45 @@
   ],
   "confluencias": [
     {
-      "faixa": "167.715 - 167.925",
+      "faixa": "167.030 - 167.260",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPY call, IWM put, SPX call"
+      "detalhe": "IWM call, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.933,89",
+      "preco": "6.947,37",
       "regime": "Negativo",
-      "detalhe": "Virada 8.597; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "692,52",
+      "preco": "693,92",
       "regime": "Negativo",
       "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "633,47",
+      "preco": "634,31",
       "regime": "Negativo",
-      "detalhe": "Virada 657,62; suporte 630"
+      "detalhe": "Virada 657,21; suporte 630"
     },
     {
       "ticker": "IWM",
-      "preco": "257,33",
+      "preco": "257,69",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 275,63; suporte 255"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,71",
+      "preco": "28,67",
       "regime": "Negativo",
       "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
-    {
-      "hora": "08:30",
-      "evento": "BR: Café da manhã do ministro Durigan (Fazenda) com jornalistas",
-      "impacto": "Medio",
-      "detalhe": "Fala sobre fiscal/transição na Fazenda"
-    },
     {
       "hora": "10:30",
       "evento": "EUA: Vendas no varejo (nov)",
@@ -91,57 +85,63 @@
       "hora": "11:00",
       "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Inflação 'elevada e persistente'; alta de juros aperta condições"
+      "detalhe": "Inflação elevada e mais persistente do que esperava"
     },
     {
       "hora": "11:15",
       "evento": "EUA: Produção industrial (nov)",
       "impacto": "Medio",
-      "detalhe": "-0,1% vs proj. +0,1%"
+      "detalhe": "-0,1% vs proj. +0,1% • anterior -0,4%"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMI composto S&P Global (dez, prévia)",
+      "evento": "EUA: PMI composto S&P Global (prévia dez)",
       "impacto": "Medio",
       "detalhe": "51,3 • anterior 53,7"
+    },
+    {
+      "hora": "12:30",
+      "evento": "EUA: Estoques de petróleo (DoE)",
+      "impacto": "Baixo",
+      "detalhe": "-2,074 mi barris vs proj. +2,1 mi"
     },
     {
       "hora": "14:30",
       "evento": "BR: Fluxo cambial semanal (BC)",
       "impacto": "Baixo",
-      "detalhe": "Anterior US$ 1,771 bi"
+      "detalhe": "Saldo semanal de entrada e saída de dólares"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fed duro: Bowman vê inflação persistente; 80% de alta em jan",
+      "titulo": "Varejo dos EUA e juros do Fed no radar do Ibovespa",
       "tema": "Juros EUA - peso alto",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/"
     },
     {
-      "titulo": "CMO vota relatório final do Orçamento de 2027",
-      "tema": "Fiscal - peso alto",
-      "vies": "Neutro",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-16-12-2026/"
-    },
-    {
       "titulo": "Sancionada lei que eleva imposto sobre bancos e big techs",
-      "tema": "Bancos - peso médio",
+      "tema": "Fiscal - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
     },
     {
-      "titulo": "Dólar recua a R$ 5,76 com Ibovespa perto dos 163 mil",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/"
+      "titulo": "Citi adota postura defensiva em ações brasileiras",
+      "tema": "Fluxo - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/citi-adota-postura-defensiva-em-acoes-brasileiras-apos-resgates-veja-o-que-mudou/"
     },
     {
-      "titulo": "Gestores na América Latina já esperam queda do PIB em 2027",
-      "tema": "Atividade - peso médio",
-      "vies": "Baixa",
+      "titulo": "Gestores já esperam queda do PIB do Brasil em 2027",
+      "tema": "Juros BR - peso médio",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
+    },
+    {
+      "titulo": "Goldman mantém venda em BBAS3 e vê 2027 difícil",
+      "tema": "Bancos - peso baixo",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
