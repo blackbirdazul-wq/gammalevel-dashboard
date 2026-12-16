@@ -1,22 +1,17 @@
 {
-  "atualizado": "16/12/2026 17:54 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 18:55 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166205,
   "exterior": "Risk On",
-  "vix": "23,37 (-5,0%)",
+  "vix": "23,77 (-3,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 895 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 485 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 185440,
+      "valor": 172770,
       "tipo": "resistencia"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 173850,
-      "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
@@ -32,110 +27,121 @@
       "nome": "Suporte BOVA11 put",
       "valor": 162420,
       "tipo": "suporte"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 161190,
+      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "167.470 - 167.935",
+      "faixa": "167.310 - 167.630",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "IWM call, SPY call, SPX call"
+      "detalhe": "IWM put, SPY call, SPX call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.984,54",
+      "preco": "6.974,08",
       "regime": "Negativo",
-      "detalhe": "Virada 8.385; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.408; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "697,61",
+      "preco": "696,15",
       "regime": "Negativo",
-      "detalhe": "Virada 721,40; suporte 695"
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "641,23",
+      "preco": "638,94",
       "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "detalhe": "Virada 656,66; suporte 630"
     },
     {
       "ticker": "IWM",
-      "preco": "258,71",
+      "preco": "258,54",
       "regime": "Negativo",
-      "detalhe": "Virada 275,49; suporte 255"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,84",
+      "preco": "28,78",
       "regime": "Negativo",
-      "detalhe": "Virada 31,20; suporte 30; resistência 32"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "10:30",
-      "evento": "EUA: Vendas no varejo (nov, m/m)",
+      "evento": "EUA: Vendas no varejo (nov)",
       "impacto": "Alto",
-      "detalhe": "0,0% vs proj. 0,0% • anterior 0,3%"
+      "detalhe": "0,0% vs proj. 0,0% • núcleo 0,0% vs proj. -0,1%"
+    },
+    {
+      "hora": "11:00",
+      "evento": "EUA: Michelle Bowman (Fed) fala em Yale",
+      "impacto": "Medio",
+      "detalhe": "Altas de juros apertam condições; mercado de trabalho sem dinamismo"
     },
     {
       "hora": "11:15",
-      "evento": "EUA: Produção industrial (nov, m/m)",
+      "evento": "EUA: Produção industrial (nov)",
       "impacto": "Medio",
-      "detalhe": "-0,1% vs proj. +0,1% • anterior -0,4%"
-    },
-    {
-      "hora": "11:40",
-      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
-      "impacto": "Medio",
-      "detalhe": "Inflação persistente; pronta a ajustar juros conforme dados"
+      "detalhe": "-0,1% vs proj. +0,1%"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMI Composto S&P Global (dez, prévia)",
+      "evento": "EUA: PMIs S&P Global (prévia dez)",
       "impacto": "Medio",
-      "detalhe": "51,3 • anterior 53,7 (menor desde março)"
+      "detalhe": "Atividade desacelera, com contração da produção fabril"
     },
     {
       "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo EIA",
-      "impacto": "Medio",
-      "detalhe": "-2,07 mi barris vs proj. +2,1 mi • anterior +2,36 mi"
+      "evento": "EUA: Estoques de petróleo (DoE)",
+      "impacto": "Baixo",
+      "detalhe": "-2,07 mi barris; gasolina +3,11 mi"
+    },
+    {
+      "hora": "14:30",
+      "evento": "BR: BC: fluxo cambial semanal",
+      "impacto": "Baixo",
+      "detalhe": "+US$ 208 mi em dezembro até dia 11"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa interrompe 4 quedas com apoio de bancos",
-      "tema": "Bolsa - peso alto",
+      "titulo": "Ibovespa sobe 0,70% com NY e bancos; dólar a R$ 5,776",
+      "tema": "Exterior - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-tregua-com-apoio-de-bancos/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
     },
     {
-      "titulo": "Petróleo sobe mais de 3% com tensões em Ormuz",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/16/petroleo-recupera-parte-das-perdas-recentes-em-meio-a-tensoes-no-oriente-medio.ghtml"
+      "titulo": "Incertezas fiscais e Orçamento 2027 ampliam cautela",
+      "tema": "Fiscal - peso alto",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/16/manha-no-mercado-incertezas-fiscais-e-baixa-liquidez-ampliam-cautela-no-brasil-em-dia-de-dados-de-atividade-nos-eua.ghtml"
     },
     {
-      "titulo": "Sancionada lei que eleva CSLL de bancos e taxa big techs",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Dados dos EUA testam apostas de alta do Fed",
+      "tema": "Juros EUA - peso médio",
       "vies": "Neutro",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml"
+      "url": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-dados-dos-eua-testam-apostas-de-alta-do-fed-2155179"
     },
     {
-      "titulo": "Brasil avalia retaliação aos EUA com big techs e minerais",
-      "tema": "Comércio - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mundo/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos-diz-site/"
+      "titulo": "Ibovespa ensaia recuperação com avanço do petróleo",
+      "tema": "Petróleo - peso médio",
+      "vies": "Alta",
+      "url": "https://www.moneytimes.com.br/ibovespa-5-coisas-16-12-26-lils/"
     },
     {
-      "titulo": "Maioria dos gestores espera queda do PIB do Brasil em 2027",
-      "tema": "Atividade - peso médio",
+      "titulo": "Estrangeiros retiram R$ 14,68 bi da B3 em dezembro",
+      "tema": "Fluxo - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/estrangeiros-retiram-quase-r-15-bilhoes-da-bolsa-em-dezembro-e-comprometem-saldo-positivo-do-ano/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
