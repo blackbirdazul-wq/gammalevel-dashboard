@@ -1,9 +1,9 @@
 {
-  "atualizado": "16/12/2026 06:40 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 07:41 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166665,
   "exterior": "Risk On",
-  "vix": "24,22 (-4,6%)",
+  "vix": "24,53 (-3,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "Gamma negativo, abaixo da virada, faltam 3.940 pts",
@@ -76,72 +76,72 @@
   ],
   "agenda": [
     {
-      "hora": "08:00",
-      "evento": "BR: IPC-S FGV (2ª quadrissemana de dezembro)",
-      "impacto": "Baixo",
-      "detalhe": "Inflação semanal ao consumidor; agenda local esvaziada"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Vencimento do Ibovespa futuro (dez) / rolagem",
-      "impacto": "Alto",
-      "detalhe": "Vencimento e rolagem podem ampliar oscilações na abertura e fechamento"
+      "hora": "08:30",
+      "evento": "BR: Café da manhã do ministro da Fazenda Durigan com jornalistas",
+      "impacto": "Medio",
+      "detalhe": "Possíveis sinais sobre o ajuste fiscal"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Vendas no varejo (nov)",
       "impacto": "Alto",
-      "detalhe": "Proj. 0,0% • anterior 0,2% • núcleo proj. -0,1% (ant. 0,6%)"
+      "detalhe": "Proj. 0,0% • anterior 0,2%"
     },
     {
       "hora": "11:00",
       "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Fala de dirigente do Fed em meio a apostas de alta em janeiro"
+      "detalhe": "Uma semana após o Fed subir juros para 4%-4,25%"
     },
     {
       "hora": "11:15",
       "evento": "EUA: Produção industrial (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. 0,1% • anterior -0,4%"
+      "detalhe": "Dado de novembro"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMIs preliminares S&P Global (dez)",
+      "evento": "EUA: PMIs S&P Global, prévia de dezembro",
       "impacto": "Medio",
-      "detalhe": "Industrial proj. 54,0 • ant. 54,5; serviços proj. 54,4 • ant. 54,7"
+      "detalhe": "Serviços: proj. 54,4 • anterior 53,8"
+    },
+    {
+      "hora": "12:30",
+      "evento": "EUA: Estoques de petróleo (DOE)",
+      "impacto": "Medio",
+      "detalhe": "Semanal; afeta petróleo e Petrobras"
     }
   ],
   "noticias": [
     {
-      "titulo": "PPI firme e Fed: varejo dos EUA pode mexer com juros",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/"
+      "titulo": "CMO vota relatório final do Orçamento de 2027",
+      "tema": "Fiscal - peso alto",
+      "vies": "Neutro",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-16-12-2026/"
     },
     {
-      "titulo": "Ata do Copom: Selic restritiva por mais tempo",
-      "tema": "Juros BR - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-ata-do-copom-e-duvidas-sobre-ia-no-exterior/"
+      "titulo": "Futuros de NY sobem; ADR da Petrobras ganha 1,25% no pré",
+      "tema": "Exterior - peso alto",
+      "vies": "Alta",
+      "url": "https://www.moneytimes.com.br/tempo-real-16-12-26-lils/"
     },
     {
-      "titulo": "Ibovespa perde 163 mil com Petrobras e bancos",
-      "tema": "Petrobras/bancos - peso médio",
+      "titulo": "Ibovespa perde os 163 mil pontos na 4ª queda seguida",
+      "tema": "Fluxo - peso médio",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/15/ibovespa-perde-os-163-mil-pontos-e-apaga-ganhos-recentes-do-efeito-trabuco.ghtml"
     },
     {
-      "titulo": "Futuros de NY sobem na madrugada após duas quedas",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-apontam-recuperacao-apos-dias-de-queda-a-espera-de-dados/"
+      "titulo": "Ata do Copom: economia esfria, mas inflação não dá trégua",
+      "tema": "Juros BR - peso médio",
+      "vies": "Baixa",
+      "url": "https://moneytimes.com.br/economia-esfria-mas-inflacao-nao-da-tregua-o-recado-do-copom-na-ata-jcav/"
     },
     {
-      "titulo": "Baixa liquidez e cautela fiscal travam a bolsa",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Mini-índice WINZ26 vence hoje; liquidez migra para WING27",
+      "tema": "Vencimento - peso médio",
       "vies": "Neutro",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/15/ibovespa-oscila-perto-da-estabilidade-em-sessao-de-baixa-liquidez-e-cautela-fiscal.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-16122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
