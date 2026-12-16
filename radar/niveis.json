@@ -1,12 +1,12 @@
 {
-  "atualizado": "16/12/2026 07:41 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 08:42 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166665,
   "exterior": "Risk On",
-  "vix": "24,53 (-3,4%)",
+  "vix": "24,58 (-3,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 3.940 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 3.935 pts",
   "niveis": [
     {
       "nome": "Virada BOVA11",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164370,
+      "valor": 164375,
       "tipo": "resistencia"
     },
     {
@@ -30,24 +30,17 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 79350,
+      "valor": 79355,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "160.520 - 161.030",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ put, SPY put, SPX put"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "6.893,46",
       "regime": "Negativo",
-      "detalhe": "Virada 8.576; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -77,9 +70,15 @@
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Café da manhã do ministro da Fazenda Durigan com jornalistas",
+      "evento": "BR: Café da manhã do ministro Durigan (Fazenda) com jornalistas",
       "impacto": "Medio",
-      "detalhe": "Possíveis sinais sobre o ajuste fiscal"
+      "detalhe": "Possíveis falas sobre ajuste fiscal e Orçamento 2027"
+    },
+    {
+      "hora": "09:00",
+      "evento": "BR: Questionário Pré-Copom (BC)",
+      "impacto": "Baixo",
+      "detalhe": "Resultado do questionário do BC"
     },
     {
       "hora": "10:30",
@@ -91,57 +90,51 @@
       "hora": "11:00",
       "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Uma semana após o Fed subir juros para 4%-4,25%"
+      "detalhe": "Primeira fala após alta do Fed para 4%-4,25%"
     },
     {
       "hora": "11:15",
       "evento": "EUA: Produção industrial (nov)",
       "impacto": "Medio",
-      "detalhe": "Dado de novembro"
+      "detalhe": "Proj. +0,1% a +0,2%"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMIs S&P Global, prévia de dezembro",
+      "evento": "EUA: PMIs S&P Global prévia (dez)",
       "impacto": "Medio",
-      "detalhe": "Serviços: proj. 54,4 • anterior 53,8"
-    },
-    {
-      "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo (DOE)",
-      "impacto": "Medio",
-      "detalhe": "Semanal; afeta petróleo e Petrobras"
+      "detalhe": "Proj. serviços 54,4 / ind. 54,0 • ant. 53,8 / 53,8"
     }
   ],
   "noticias": [
     {
-      "titulo": "CMO vota relatório final do Orçamento de 2027",
+      "titulo": "Varejo dos EUA e Fed guiam juros e bolsa",
+      "tema": "Juros EUA - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/"
+    },
+    {
+      "titulo": "CMO vota Orçamento 2027 com pacote fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Neutro",
       "url": "https://exame.com/invest/mercados/ibovespa-hoje-16-12-2026/"
     },
     {
-      "titulo": "Futuros de NY sobem; ADR da Petrobras ganha 1,25% no pré",
-      "tema": "Exterior - peso alto",
+      "titulo": "Futuros de NY sobem com impulso de tecnologia",
+      "tema": "Exterior - peso médio",
       "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/tempo-real-16-12-26-lils/"
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-sobem-apos-dois-dias-de-perdas-com-impulso-de-acoes-de-tecnologia/"
     },
     {
-      "titulo": "Ibovespa perde os 163 mil pontos na 4ª queda seguida",
-      "tema": "Fluxo - peso médio",
-      "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/15/ibovespa-perde-os-163-mil-pontos-e-apaga-ganhos-recentes-do-efeito-trabuco.ghtml"
+      "titulo": "Petróleo e minério sobem antes da abertura",
+      "tema": "Commodities - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
     },
     {
-      "titulo": "Ata do Copom: economia esfria, mas inflação não dá trégua",
-      "tema": "Juros BR - peso médio",
-      "vies": "Baixa",
-      "url": "https://moneytimes.com.br/economia-esfria-mas-inflacao-nao-da-tregua-o-recado-do-copom-na-ata-jcav/"
-    },
-    {
-      "titulo": "Mini-índice WINZ26 vence hoje; liquidez migra para WING27",
-      "tema": "Vencimento - peso médio",
+      "titulo": "Greer: acordo Brasil-Canadá-México não afeta EUA",
+      "tema": "Comércio - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-16122026/"
+      "url": "https://www.infomoney.com.br/mundo/greer-afirma-que-acordo-entre-brasil-canada-e-mexico-nao-influenciara-os-eua/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
