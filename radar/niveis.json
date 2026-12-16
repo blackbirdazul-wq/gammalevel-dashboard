@@ -1,17 +1,22 @@
 {
-  "atualizado": "16/12/2026 16:52 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 17:54 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 166205,
   "exterior": "Risk On",
-  "vix": "23,53 (-4,4%)",
+  "vix": "23,37 (-5,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 175 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 895 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 173020,
+      "valor": 185440,
       "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 173850,
+      "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
@@ -27,51 +32,46 @@
       "nome": "Suporte BOVA11 put",
       "valor": 162420,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 161420,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "166.995 - 167.200",
+      "faixa": "167.470 - 167.935",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPY call, IWM put, SPX call"
+      "detalhe": "IWM call, SPY call, SPX call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.974,26",
+      "preco": "6.984,54",
       "regime": "Negativo",
-      "detalhe": "Virada 8.391; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.385; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "696,57",
+      "preco": "697,61",
       "regime": "Negativo",
-      "detalhe": "Virada 721,77; suporte 695"
+      "detalhe": "Virada 721,40; suporte 695"
     },
     {
       "ticker": "QQQ",
-      "preco": "639,15",
+      "preco": "641,23",
       "regime": "Negativo",
-      "detalhe": "Virada 656,50; suporte 630"
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "258,76",
+      "preco": "258,71",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 275,49; suporte 255"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,69",
+      "preco": "28,84",
       "regime": "Negativo",
-      "detalhe": "Virada 31,06; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
@@ -91,7 +91,7 @@
       "hora": "11:40",
       "evento": "EUA: Discurso de Michelle Bowman (Fed)",
       "impacto": "Medio",
-      "detalhe": "Inflação elevada e mais persistente; sem curso pré-definido"
+      "detalhe": "Inflação persistente; pronta a ajustar juros conforme dados"
     },
     {
       "hora": "11:45",
@@ -102,46 +102,40 @@
     {
       "hora": "12:30",
       "evento": "EUA: Estoques de petróleo EIA",
-      "impacto": "Baixo",
-      "detalhe": "-2,074 mi vs proj. +2,1 mi • anterior +2,36 mi"
-    },
-    {
-      "hora": "14:30",
-      "evento": "BR: Fluxo cambial (dez até dia 11)",
-      "impacto": "Baixo",
-      "detalhe": "+US$ 208 mi • semana: -US$ 1,515 bi"
+      "impacto": "Medio",
+      "detalhe": "-2,07 mi barris vs proj. +2,1 mi • anterior +2,36 mi"
     }
   ],
   "noticias": [
     {
+      "titulo": "Ibovespa interrompe 4 quedas com apoio de bancos",
+      "tema": "Bolsa - peso alto",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-tregua-com-apoio-de-bancos/"
+    },
+    {
+      "titulo": "Petróleo sobe mais de 3% com tensões em Ormuz",
+      "tema": "Petróleo - peso alto",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/16/petroleo-recupera-parte-das-perdas-recentes-em-meio-a-tensoes-no-oriente-medio.ghtml"
+    },
+    {
       "titulo": "Sancionada lei que eleva CSLL de bancos e taxa big techs",
-      "tema": "Fiscal - peso alto",
+      "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
+      "url": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml"
     },
     {
-      "titulo": "Gestores veem queda do PIB em 2027 e corte da Selic",
-      "tema": "Juros BR - peso médio",
-      "vies": "Alta",
+      "titulo": "Brasil avalia retaliação aos EUA com big techs e minerais",
+      "tema": "Comércio - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mundo/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos-diz-site/"
+    },
+    {
+      "titulo": "Maioria dos gestores espera queda do PIB do Brasil em 2027",
+      "tema": "Atividade - peso médio",
+      "vies": "Baixa",
       "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
-    },
-    {
-      "titulo": "Ibovespa sobe com exterior, petróleo forte, PETR4 e bancos",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
-    },
-    {
-      "titulo": "Dólar anda de lado perto de R$ 5,77 com DXY em alta",
-      "tema": "Câmbio - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/"
-    },
-    {
-      "titulo": "Senado analisa projeto sobre atuação das big techs",
-      "tema": "Política - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/senado-analisa-nesta-quarta-feira-projeto-sobre-atuacao-economica-das-big-techs/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
