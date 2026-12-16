@@ -1,26 +1,26 @@
 {
-  "atualizado": "16/12/2026 10:44 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 11:46 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
-  "virada": 166665,
+  "virada": 166460,
   "exterior": "Risk On",
-  "vix": "24,29 (-4,4%)",
+  "vix": "24,65 (-3,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 865 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 80 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 184800,
+      "valor": 185350,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 173250,
+      "valor": 173765,
       "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 166665,
+      "valor": 166460,
       "tipo": "virada"
     },
     {
@@ -38,103 +38,103 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.893,46",
+      "preco": "6.919,82",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.576; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "688,57",
+      "preco": "691,26",
       "regime": "Negativo",
       "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "626,53",
+      "preco": "633,73",
       "regime": "Negativo",
       "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "256,57",
+      "preco": "256,81",
       "regime": "Negativo",
       "detalhe": "Virada 283,90; suporte 250"
     },
     {
       "ticker": "EWZ",
-      "preco": "28,71",
+      "preco": "28,73",
       "regime": "Negativo",
       "detalhe": "Virada 31,20; suporte 30; resistência 32"
     }
   ],
   "agenda": [
     {
-      "hora": "08:30",
-      "evento": "BR: Café da manhã do ministro Durigan (Fazenda) com jornalistas",
+      "hora": "09:00",
+      "evento": "BR: BC: Questionário Pré-Copom",
       "impacto": "Medio",
-      "detalhe": "Sinais sobre ajuste fiscal e equipe econômica"
+      "detalhe": "Pesquisa de expectativas do BC antes do Copom"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Vendas no varejo (nov)",
       "impacto": "Alto",
-      "detalhe": "0,0% vs proj. 0,0% • anterior 0,3% (rev.); núcleo 0,0% vs -0,1%"
-    },
-    {
-      "hora": "11:00",
-      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
-      "impacto": "Medio",
-      "detalhe": "Após Fed elevar juros a 4%-4,25%"
+      "detalhe": "0,0% vs proj. 0,0% • anterior 0,2%; núcleo 0,0% vs -0,1%"
     },
     {
       "hora": "11:15",
       "evento": "EUA: Produção industrial (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. +0,1% a +0,2%"
+      "detalhe": "-0,1% vs proj. 0,0% • anterior -0,4%"
+    },
+    {
+      "hora": "11:40",
+      "evento": "EUA: Discurso Michelle Bowman (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Altas do Fed apertam condições; emprego sem dinamismo"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMIs S&P Global prévia (dez)",
+      "evento": "EUA: PMI S&P Global prévia (dez)",
       "impacto": "Medio",
-      "detalhe": "Indústria e serviços"
+      "detalhe": "Proj. serviços 54,4 e ind. 54,0 • anterior 53,8 e 53,8"
     },
     {
-      "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo (DoE)",
-      "impacto": "Baixo",
-      "detalhe": "Peso em Petrobras e petroleiras"
+      "hora": "17:00",
+      "evento": "BR: Durigan (Fazenda) reúne-se com Marinho (Trabalho)",
+      "impacto": "Medio",
+      "detalhe": "Pauta: escala 5x2 / nova jornada; CMO vota Orçamento 2027"
     }
   ],
   "noticias": [
     {
-      "titulo": "Sancionada lei que eleva CSLL de bancos e taxa big techs",
-      "tema": "Fiscal/Bancos - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
+      "titulo": "CMO vota Orçamento 2027 com medidas do pacote fiscal",
+      "tema": "Fiscal - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/varejo-e-industria-nos-eua-orcamento-2027-e-mais-destaques-desta-quarta-feira/"
     },
     {
-      "titulo": "Varejo dos EUA estável; Fed e juros globais no radar",
+      "titulo": "Produção industrial dos EUA cai 0,1% em novembro",
       "tema": "Juros EUA - peso alto",
       "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/"
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/16/producao-industrial-nos-eua-recua-01percent-em-novembro-ante-outubro-informa-fed.ghtml"
     },
     {
-      "titulo": "CMO vota Orçamento 2027; Lula pode anunciar ministros",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-16-12-2026/"
-    },
-    {
-      "titulo": "Greer: acordo Brasil-Canadá-México não influencia EUA",
+      "titulo": "Greer: acordo Brasil-Canadá-México não afeta os EUA",
       "tema": "Exterior - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mundo/greer-afirma-que-acordo-entre-brasil-canada-e-mexico-nao-influenciara-os-eua/"
     },
     {
-      "titulo": "JPMorgan vê alta de mais de 100% para Vale; minério sobe",
-      "tema": "Vale/Minério - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/"
+      "titulo": "Lei que eleva imposto sobre bancos é sancionada",
+      "tema": "Bancos - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
+    },
+    {
+      "titulo": "Gestores LatAm já esperam queda do PIB do Brasil em 2027",
+      "tema": "Juros BR - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
