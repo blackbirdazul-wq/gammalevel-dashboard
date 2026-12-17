@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026 21:58 (OI do pregao 15/12)",
+  "atualizado": "16/12/2026 22:58 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -29,11 +29,18 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "167.310 - 167.630",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "IWM call, SPY call, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "6.893,46",
+      "preco": "6.974,08",
       "regime": "Negativo",
       "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
