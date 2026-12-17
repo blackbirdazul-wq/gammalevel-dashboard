@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 19:23 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 20:24 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
-  "exterior": "Risk On",
+  "exterior": "Neutro",
   "vix": "20,38 (-14,3%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 965 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 955 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169430,
+      "valor": 169440,
       "tipo": "resistencia"
     },
     {
@@ -30,22 +30,16 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158070,
+      "valor": 163760,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.175 - 168.345",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ virada, SPX call, IWM call"
-    },
-    {
-      "faixa": "163.530 - 163.745",
+      "faixa": "163.540 - 163.760",
       "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ call, SPY call, SPX put"
+      "ativos": "4 ativos",
+      "detalhe": "EWZ put, QQQ put, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
@@ -64,8 +58,8 @@
     {
       "ticker": "QQQ",
       "preco": "667,39",
-      "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "regime": "Positivo",
+      "detalhe": "Virada 652,38; suporte 650"
     },
     {
       "ticker": "IWM",
@@ -77,7 +71,7 @@
       "ticker": "EWZ",
       "preco": "29,60",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 30,77; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -85,13 +79,7 @@
       "hora": "08:00",
       "evento": "BR: BC – Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "IPCA 2027 5,1% (ant. 3,9%) • PIB 2027 0,7% (ant. 1,4%)"
-    },
-    {
-      "hora": "09:30",
-      "evento": "BR: Galípolo (BC) – café com jornalistas",
-      "impacto": "Alto",
-      "detalhe": "Pacote fiscal melhora contas, mas ajuste segue difícil"
+      "detalhe": "IPCA 12m a 6,05% em fev; Selic 13,75% até ago/27; PIB 27 0,7%"
     },
     {
       "hora": "10:30",
@@ -101,53 +89,59 @@
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Construção de moradias iniciadas (nov)",
-      "impacto": "Baixo",
-      "detalhe": "1,191 mi vs proj. 1,26 mi • anterior 1,282 mi"
+      "evento": "EUA: Índice de atividade Fed Filadélfia (dez)",
+      "impacto": "Medio",
+      "detalhe": "2,3 vs proj. 12,3 • anterior 6,3"
     },
     {
-      "hora": "12:00",
-      "evento": "BR: Votação do Orçamento 2027 no Congresso",
-      "impacto": "Medio",
-      "detalhe": "CMO aprovou: superávit R$ 108,5 bi p/ meta; R$ 68,7 bi emendas"
+      "hora": "11:00",
+      "evento": "BR: Coletiva de Galípolo sobre o RPM",
+      "impacto": "Alto",
+      "detalhe": "Pacote fiscal na direção certa, mas ajuste é muito difícil"
     },
     {
-      "hora": "18:00",
-      "evento": "EUA: Micron – balanço (após fechamento)",
+      "hora": "16:41",
+      "evento": "BR: Comissão vota Orçamento 2027",
       "impacto": "Medio",
-      "detalhe": "LPA US$ 39,93 vs proj. 38,44; ação cai ~5% no after hours"
+      "detalhe": "Aprovado: superávit R$ 43,8 bi e R$ 68,7 bi em emendas"
+    },
+    {
+      "hora": "18:05",
+      "evento": "EUA: Micron – balanço 1º tri fiscal (após fechamento)",
+      "impacto": "Medio",
+      "detalhe": "LPA US$ 39,93 vs proj. 38,34; ação cai ~6% no after"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa sobe 0,87% com Wall St forte e Petrobras +3%",
+      "titulo": "S&P 500 e Nasdaq sobem 2% com chips e Lutnick no foco",
       "tema": "Exterior - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/"
+    },
+    {
+      "titulo": "BC vê Selic em 13,75% pelo menos até agosto de 2027",
+      "tema": "Juros BR - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/economia/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/"
+    },
+    {
+      "titulo": "Ibovespa sobe 0,87% com Petrobras e petróleo em alta de 4%",
+      "tema": "Petróleo - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
     },
     {
-      "titulo": "BC corta PIB 2027 a 0,7% e eleva IPCA 2027 a 5,1%",
-      "tema": "Juros BR - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
+      "titulo": "Dólar cai 1,72%, a R$ 5,677",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
     },
     {
-      "titulo": "Micron tem recorde, mas ações caem no after hours",
-      "tema": "Exterior/Tech - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/micron-tem-receita-e-lucro-recordes-mas-acoes-caem-fote-no-after-hours-de-ny/"
-    },
-    {
-      "titulo": "CMO aprova Orçamento 2027 com R$ 68,7 bi em emendas",
+      "titulo": "Comissão aprova Orçamento 2027 com superávit de R$ 43,8 bi",
       "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
-    },
-    {
-      "titulo": "Pedidos de auxílio-desemprego nos EUA na mínima em 57 anos",
-      "tema": "Juros EUA - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
+      "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
