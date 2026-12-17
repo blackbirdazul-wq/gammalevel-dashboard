@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 15:14 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 16:16 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "20,63 (-13,2%)",
-  "eua_gamma": "",
+  "vix": "20,50 (-13,8%)",
+  "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 1.105 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 810 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169920,
+      "valor": 169475,
       "tipo": "resistencia"
     },
     {
@@ -30,40 +30,58 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158530,
+      "valor": 158110,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.665 - 169.090",
+      "faixa": "169.075 - 169.475",
       "tipo": "Pivo",
       "ativos": "3 ativos",
-      "detalhe": "BOVA11 virada, QQQ virada, SPY call"
+      "detalhe": "EWZ call, BOVA11 virada, SPY call"
+    },
+    {
+      "faixa": "165.265 - 165.605",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "BOVA11 call, BOVA11 put, IWM put, QQQ virada"
+    },
+    {
+      "faixa": "164.190 - 164.690",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "QQQ put, SPY put, SPX put"
     }
   ],
   "exterior_lista": [
     {
-      "ticker": "SPY",
-      "preco": "717,10",
+      "ticker": "SPX",
+      "preco": "7.174,36",
       "regime": "Negativo",
-      "detalhe": "Virada 718,14; suporte 700"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+    },
+    {
+      "ticker": "SPY",
+      "preco": "716,61",
+      "regime": "Negativo",
+      "detalhe": "Virada 718,39; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "664,59",
-      "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "preco": "664,18",
+      "regime": "Positivo",
+      "detalhe": "Virada 652,27; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "264,37",
+      "preco": "264,28",
       "regime": "Negativo",
       "detalhe": "Virada 272,96; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,49",
+      "preco": "29,62",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
@@ -71,71 +89,65 @@
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
+      "evento": "BR: Relatório de Política Monetária (BC)",
       "impacto": "Alto",
-      "detalhe": "PIB 2027 cortado de 1,4% p/ 0,7%; 2026 de 1,8% p/ 1,7%"
-    },
-    {
-      "hora": "09:00",
-      "evento": "BR: Durigan (Fazenda): café com jornalistas",
-      "impacto": "Medio",
-      "detalhe": "Vê déficit de 0,4% do PIB em 2026; BRB sem garantia do Tesouro"
+      "detalhe": "PIB 2026 1,7% (ant. 1,8%); 2027 0,7% (ant. 1,4%)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
+      "evento": "EUA: Pedidos de auxílio-desemprego",
       "impacto": "Medio",
       "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de atividade Fed Filadélfia (dez)",
+      "evento": "EUA: Índice Fed Filadélfia (dez)",
       "impacto": "Medio",
       "detalhe": "2,3 vs proj. 12 • anterior 6,3"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Construções de moradias iniciadas (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Queda de 7,1% ante outubro"
+      "hora": "11:00",
+      "evento": "BR: Coletiva Galípolo e Picchetti (RPM)",
+      "impacto": "Alto",
+      "detalhe": "Fiscal na direção correta; câmbio e La Niña são riscos"
     },
     {
-      "hora": "11:00",
-      "evento": "BR: Coletiva Galípolo e Picchetti sobre o RPM",
+      "hora": "12:00",
+      "evento": "BR: Congresso: Orçamento 2027, LDO e vetos",
       "impacto": "Alto",
-      "detalhe": "Medidas fiscais na direção certa; câmbio e La Niña são riscos"
+      "detalhe": "CMO aprovou LOA; vetos com impacto fiscal em pauta"
     }
   ],
   "noticias": [
     {
-      "titulo": "Bolsas dos EUA disparam; seguro-desemprego na mínima",
-      "tema": "Exterior - peso alto",
+      "titulo": "Petróleo sobe 3,5% e Petrobras renova máxima (+3%)",
+      "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
+      "url": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/"
     },
     {
-      "titulo": "Galípolo: medidas fiscais estão na direção correta",
+      "titulo": "Dólar cai mais de 1%, a R$ 5,68; Ibovespa sobe 1%",
+      "tema": "Câmbio - peso alto",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+    },
+    {
+      "titulo": "Congresso analisa vetos de Lula com impacto fiscal",
       "tema": "Fiscal - peso alto",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/economia/galipolo-medidas-estao-na-direcao-correta-mas-mercado-segue-olhando-dificuldades/"
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/politica/congresso-analisa-vetos-de-lula-com-impacto-nas-contas-publicas-antes-do-recesso/"
     },
     {
-      "titulo": "Dólar cai 1,2% e vai a R$ 5,71",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
-    },
-    {
-      "titulo": "RPM: BC corta PIB 2027 e vê risco de estouro da meta",
-      "tema": "Juros BR - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/"
-    },
-    {
-      "titulo": "Orçamento 2027: parecer apresentado, votação hoje",
+      "titulo": "CMO aprova Orçamento 2027 com R$ 68,7 bi em emendas",
       "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17/"
+      "url": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
+    },
+    {
+      "titulo": "Auxílio-desemprego nos EUA na mínima em 57 anos",
+      "tema": "Juros EUA - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
