@@ -1,22 +1,27 @@
 {
-  "atualizado": "17/12/2026 10:08 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 11:09 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
-  "virada": 169090,
+  "virada": 169815,
   "exterior": "Risk On",
-  "vix": "21,92 (-7,8%)",
+  "vix": "22,23 (-6,5%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 1.600 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 1.415 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 173600,
+      "valor": 174545,
       "tipo": "resistencia"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 169090,
+      "valor": 169815,
       "tipo": "virada"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 168695,
+      "tipo": "suporte"
     },
     {
       "nome": "Resist. BOVA11 call wall",
@@ -27,25 +32,20 @@
       "nome": "Suporte BOVA11 put",
       "valor": 165605,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 161960,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.110 - 168.435",
-      "tipo": "Resistencia",
+      "faixa": "169.330 - 169.815",
+      "tipo": "Pivo",
       "ativos": "3 ativos",
-      "detalhe": "IWM call, SPY call, SPX call"
+      "detalhe": "BOVA11 virada, IWM put, SPY call"
     },
     {
-      "faixa": "165.145 - 165.710",
-      "tipo": "Suporte",
-      "ativos": "4 ativos",
-      "detalhe": "SPX put, BOVA11 call, BOVA11 put, IWM put, QQQ put"
+      "faixa": "168.680 - 169.025",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "SPX call, EWZ put, QQQ put"
     }
   ],
   "exterior_lista": [
@@ -59,25 +59,25 @@
       "ticker": "SPY",
       "preco": "696,15",
       "regime": "Negativo",
-      "detalhe": "Virada 728,14; suporte 695"
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
       "preco": "638,94",
       "regime": "Negativo",
-      "detalhe": "Virada 659,50; suporte 630"
+      "detalhe": "Virada 659,50; suporte 640"
     },
     {
       "ticker": "IWM",
       "preco": "258,54",
       "regime": "Negativo",
-      "detalhe": "Virada 275,86; suporte 255"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "28,78",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,07; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -85,54 +85,54 @@
       "hora": "08:00",
       "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "PIB 2027: 0,7% (antes 1,4%); cenário Selic 13,75% até ago/27"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: CMO vota relatório do Orçamento 2027",
-      "impacto": "Medio",
-      "detalhe": "Relator Eduardo Braga; se aprovado, segue ao plenário do Congresso"
+      "detalhe": "PIB 2027: 0,7% (antes 1,4%); PIB 2026: 1,7% (antes 1,8%)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
+      "evento": "EUA: Pedidos de auxílio-desemprego",
       "impacto": "Medio",
-      "detalhe": "Projeção não informada nas fontes consultadas"
+      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil (revisado)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de atividade do Fed Filadélfia (Dez)",
+      "evento": "EUA: Índice de atividade Fed Filadélfia (dez)",
       "impacto": "Medio",
-      "detalhe": "Projeção não informada nas fontes consultadas"
+      "detalhe": "2,3 vs proj. 12 • anterior 6,3"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Construções de moradias iniciadas (nov)",
+      "impacto": "Baixo",
+      "detalhe": "1,191 mi vs proj. 1,26 mi • anterior 1,309 mi"
     },
     {
       "hora": "11:00",
-      "evento": "BR: Coletiva de Galípolo e Picchetti sobre o RPM",
+      "evento": "BR: Coletiva Galípolo e Picchetti sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Sinais sobre o início de cortes da Selic em 2027"
+      "detalhe": "Em andamento; RPM vê Selic em 13,75% até ao menos ago/27"
     },
     {
       "hora": "12:00",
-      "evento": "BR: Sessão do Congresso: votação do Orçamento 2027",
-      "impacto": "Medio",
-      "detalhe": "Depende da aprovação na CMO; risco fiscal no radar"
+      "evento": "EUA: NAR: vendas pendentes de imóveis (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. +0,2% • anterior -4,7%"
     }
   ],
   "noticias": [
     {
-      "titulo": "BC vê Selic em 13,75% até agosto de 2027 e corta PIB",
-      "tema": "Juros BR - peso alto",
+      "titulo": "BC vê Selic em 13,75% até ao menos agosto de 2027",
+      "tema": "Juros - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/"
     },
     {
-      "titulo": "Futuros dos EUA sobem com acordos bilionários em IA",
+      "titulo": "Futuros dos EUA sobem com acordos bilionários de IA",
       "tema": "Exterior - peso alto",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/"
     },
     {
-      "titulo": "Dólar recua a R$ 5,73 com DXY em queda",
+      "titulo": "Dólar recua para a casa de R$ 5,71",
       "tema": "Câmbio - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
@@ -144,8 +144,8 @@
       "url": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/"
     },
     {
-      "titulo": "Governo mantém imposto de 12% sobre exportação de óleo",
-      "tema": "Petrobras - peso baixo",
+      "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo",
+      "tema": "Fiscal - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/governo-mantem-imposto-de-12-sobre-exportacao-de-petroleo-por-ate-60-dias/"
     }
