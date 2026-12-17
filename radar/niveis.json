@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 18:21 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 19:23 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "20,26 (-14,8%)",
-  "eua_gamma": "Negativo",
+  "vix": "20,38 (-14,3%)",
+  "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 940 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 965 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169455,
+      "valor": 169430,
       "tipo": "resistencia"
     },
     {
@@ -30,30 +30,36 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163775,
+      "valor": 158070,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "163.555 - 163.775",
+      "faixa": "168.175 - 168.345",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "QQQ virada, SPX call, IWM call"
+    },
+    {
+      "faixa": "163.530 - 163.745",
       "tipo": "Suporte",
-      "ativos": "4 ativos",
-      "detalhe": "EWZ put, QQQ call, SPY put, SPX put"
+      "ativos": "3 ativos",
+      "detalhe": "QQQ call, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.196,60",
-      "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "regime": "Positivo",
+      "detalhe": "Virada 7.175; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "719,05",
+      "preco": "719,14",
       "regime": "Negativo",
-      "detalhe": "Virada 719,37; suporte 700"
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
@@ -63,15 +69,15 @@
     },
     {
       "ticker": "IWM",
-      "preco": "264,86",
+      "preco": "264,92",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 273,01; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "29,60",
       "regime": "Negativo",
-      "detalhe": "Virada 30,77; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -79,57 +85,57 @@
       "hora": "08:00",
       "evento": "BR: BC – Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "PIB 2027: 0,7% (ant. 1,4%) • IPCA 2027: 5,1% (ant. 3,9%)"
+      "detalhe": "IPCA 2027 5,1% (ant. 3,9%) • PIB 2027 0,7% (ant. 1,4%)"
+    },
+    {
+      "hora": "09:30",
+      "evento": "BR: Galípolo (BC) – café com jornalistas",
+      "impacto": "Alto",
+      "detalhe": "Pacote fiscal melhora contas, mas ajuste segue difícil"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego (semana 12/12)",
+      "evento": "EUA: Pedidos de auxílio-desemprego",
       "impacto": "Medio",
       "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Construção de moradias iniciadas (Nov)",
+      "evento": "EUA: Construção de moradias iniciadas (nov)",
       "impacto": "Baixo",
-      "detalhe": "1,191 mi vs proj. 1,255 mi • anterior 1,282 mi"
-    },
-    {
-      "hora": "11:00",
-      "evento": "BR: Coletiva de Galípolo (BC) sobre o RPM",
-      "impacto": "Alto",
-      "detalhe": "Medidas fiscais na direção correta; mercado vê dificuldades"
+      "detalhe": "1,191 mi vs proj. 1,26 mi • anterior 1,282 mi"
     },
     {
       "hora": "12:00",
-      "evento": "BR: Congresso: votação do Orçamento 2027 e vetos",
+      "evento": "BR: Votação do Orçamento 2027 no Congresso",
       "impacto": "Medio",
-      "detalhe": "CMO aprovou relatório com R$ 68,7 bi em emendas"
+      "detalhe": "CMO aprovou: superávit R$ 108,5 bi p/ meta; R$ 68,7 bi emendas"
     },
     {
       "hora": "18:00",
-      "evento": "EUA: Micron divulga balanço (após o fechamento)",
+      "evento": "EUA: Micron – balanço (após fechamento)",
       "impacto": "Medio",
-      "detalhe": "LPA US$ 39,93 vs proj. 38,44; ação cai no after-hours"
+      "detalhe": "LPA US$ 39,93 vs proj. 38,44; ação cai ~5% no after hours"
     }
   ],
   "noticias": [
     {
-      "titulo": "Petróleo sobe 4% com ataques em Ormuz; Petrobras +3%",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Ibovespa sobe 0,87% com Wall St forte e Petrobras +3%",
+      "tema": "Exterior - peso alto",
       "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
     },
     {
-      "titulo": "BC corta PIB 2027 à metade e eleva projeção de inflação",
+      "titulo": "BC corta PIB 2027 a 0,7% e eleva IPCA 2027 a 5,1%",
       "tema": "Juros BR - peso alto",
       "vies": "Baixa",
-      "url": "https://br.advfn.com/jornal/2026/12/banco-central-reduz-projecao-do-pib-de-2027-pela-metade-risco-de-recessao-chega-no-radar"
+      "url": "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
     },
     {
-      "titulo": "Dólar cai 1,7%, a R$ 5,68, com apetite global por risco",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://br.advfn.com/jornal/2026/12/dolar-cai-frente-ao-real-com-maior-apetite-por-risco-nos-mercados-globais"
+      "titulo": "Micron tem recorde, mas ações caem no after hours",
+      "tema": "Exterior/Tech - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/micron-tem-receita-e-lucro-recordes-mas-acoes-caem-fote-no-after-hours-de-ny/"
     },
     {
       "titulo": "CMO aprova Orçamento 2027 com R$ 68,7 bi em emendas",
@@ -138,10 +144,10 @@
       "url": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
     },
     {
-      "titulo": "Pedidos de auxílio nos EUA no menor nível em 57 anos",
+      "titulo": "Pedidos de auxílio-desemprego nos EUA na mínima em 57 anos",
       "tema": "Juros EUA - peso baixo",
       "vies": "Neutro",
-      "url": "https://br.investing.com/news/economic-indicators/pedidos-semanais-de-auxiliodesemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos-2156610"
+      "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
