@@ -1,12 +1,12 @@
 {
-  "atualizado": "17/12/2026 01:00 (OI do pregao 15/12)",
+  "atualizado": "17/12/2026 05:02 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
-  "virada": 0,
-  "exterior": "Risk On",
-  "vix": "23,77 (-3,4%)",
+  "virada": 169090,
+  "exterior": "Neutro",
+  "vix": "23,77 (+0,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 2.400 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
@@ -14,18 +14,23 @@
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 161190,
-      "tipo": "suporte"
+      "nome": "Virada BOVA11",
+      "valor": 169090,
+      "tipo": "virada"
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 150080,
+      "valor": 165605,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 150080,
+      "valor": 165605,
+      "tipo": "suporte"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 161190,
       "tipo": "suporte"
     }
   ],
@@ -34,7 +39,7 @@
       "faixa": "167.310 - 167.630",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "IWM put, SPY call, SPX call"
+      "detalhe": "IWM put, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
@@ -42,13 +47,13 @@
       "ticker": "SPX",
       "preco": "6.974,08",
       "regime": "Negativo",
-      "detalhe": "Virada 8.406; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "696,15",
       "regime": "Negativo",
-      "detalhe": "Virada 728,14; suporte 695"
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
@@ -72,71 +77,71 @@
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: Relatório de Política Monetária (BC)",
+      "evento": "BR: Relatório de Política Monetária (BC) – 4º tri",
       "impacto": "Alto",
-      "detalhe": "Projeções de inflação e PIB do BC; Selic em 13,75%"
+      "detalhe": "Projeções de inflação/atividade; pistas sobre Selic 2027"
     },
     {
       "hora": "09:00",
-      "evento": "BR: Reunião do CMN",
+      "evento": "BR: Ministro Durigan – café com jornalistas",
       "impacto": "Baixo",
-      "detalhe": "Reunião mensal de diretrizes do sistema financeiro"
+      "detalhe": "Fala sobre contas públicas"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos iniciais de seguro-desemprego",
+      "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
       "impacto": "Medio",
       "detalhe": "Proj. 195 mil • anterior 193 mil"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Construção de novas casas (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Proj. 1,260 mi • anterior 1,309 mi"
+      "evento": "EUA: Índice Philly Fed (dez)",
+      "impacto": "Medio",
+      "detalhe": "Proj. 12,3 • anterior 6,3"
+    },
+    {
+      "hora": "11:00",
+      "evento": "BR: Coletiva Galípolo e Picchetti sobre o RPM",
+      "impacto": "Alto",
+      "detalhe": "Sinais sobre início dos cortes da Selic (13,75%)"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Vendas pendentes de moradias (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Proj. +0,2% • anterior -4,7%"
-    },
-    {
-      "hora": "18:30",
-      "evento": "EUA: Balanço patrimonial do Fed",
-      "impacto": "Baixo",
-      "detalhe": "Anterior US$ 6.743 bi"
+      "evento": "BR: Congresso vota Orçamento 2027 (PLOA/PLDO)",
+      "impacto": "Alto",
+      "detalhe": "Meta primária de R$ 73,2 bi (0,5% do PIB)"
     }
   ],
   "noticias": [
     {
-      "titulo": "Governo ameaça vetar teto do Simples sem compensação",
+      "titulo": "Congresso vota Orçamento 2027 com pacote fiscal",
       "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/simples-governo-ameaca-vetar-aumento-do-teto-para-r-7-mi-sem-compensacao-fiscal/"
-    },
-    {
-      "titulo": "Petróleo sobe 3% com ataques a petroleiros em Ormuz",
-      "tema": "Petróleo - peso médio",
-      "vies": "Alta",
-      "url": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-de-3-apos-queda-inesperada-de-estoques-nos-eua-e-ataques-a-petroleiros-2155828"
-    },
-    {
-      "titulo": "Ibovespa tem trégua com bancos; estrangeiro sacou R$ 14,7 bi",
-      "tema": "Fluxo - peso médio",
       "vies": "Neutro",
-      "url": "https://br.investing.com/news/stock-market-news/ibovespa-fecha-em-alta-com-tregua-apoiada-por-bancos-2155925"
+      "url": "https://www.infomoney.com.br/mercados/varejo-e-industria-nos-eua-orcamento-2027-e-mais-destaques-desta-quarta-feira/"
     },
     {
-      "titulo": "Wall Street sobe com tecnologia e dados fracos dos EUA",
-      "tema": "Exterior - peso médio",
+      "titulo": "RPM do BC pode dar pistas sobre cortes da Selic",
+      "tema": "Juros BR - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/"
+    },
+    {
+      "titulo": "Petróleo sobe com ataques a petroleiros em Ormuz",
+      "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/16/petrleo-sobe-com-tenses-em-ormuz-mas-segue-perto-das-mnimas-de-quatro-meses.ghtml"
     },
     {
-      "titulo": "Senado aprova Desenrola 3 com até R$ 15 bi da União",
-      "tema": "Fiscal - peso baixo",
+      "titulo": "Imposto de 12% sobre exportação de petróleo é estendido",
+      "tema": "Petrobras - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-fets/"
+    },
+    {
+      "titulo": "Gestores na América Latina já esperam queda do PIB em 2027",
+      "tema": "Atividade - peso baixo",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/"
+      "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
