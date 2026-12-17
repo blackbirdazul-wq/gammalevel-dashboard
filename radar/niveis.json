@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 14:13 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 15:14 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "20,85 (-12,3%)",
-  "eua_gamma": "Negativo",
+  "vix": "20,63 (-13,2%)",
+  "eua_gamma": "",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 1.000 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 1.105 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 170315,
+      "valor": 169920,
       "tipo": "resistencia"
     },
     {
@@ -30,124 +30,112 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 164605,
+      "valor": 158530,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.705 - 169.165",
+      "faixa": "168.665 - 169.090",
       "tipo": "Pivo",
       "ativos": "3 ativos",
-      "detalhe": "SPY call, BOVA11 virada, IWM call, SPY virada"
-    },
-    {
-      "faixa": "165.395 - 165.615",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "IWM put, BOVA11 call, BOVA11 put, QQQ virada"
-    },
-    {
-      "faixa": "164.275 - 164.790",
-      "tipo": "Suporte",
-      "ativos": "4 ativos",
-      "detalhe": "QQQ put, EWZ put, SPY put, SPX put"
+      "detalhe": "BOVA11 virada, QQQ virada, SPY call"
     }
   ],
   "exterior_lista": [
     {
-      "ticker": "SPX",
-      "preco": "7.162,66",
-      "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
-    },
-    {
       "ticker": "SPY",
-      "preco": "715,43",
+      "preco": "717,10",
       "regime": "Negativo",
-      "detalhe": "Virada 718,04; suporte 700"
+      "detalhe": "Virada 718,14; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "663,02",
-      "regime": "Positivo",
-      "detalhe": "Virada 652,39; suporte 650"
+      "preco": "664,59",
+      "regime": "Negativo",
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "263,88",
+      "preco": "264,37",
       "regime": "Negativo",
-      "detalhe": "Virada 273,06; suporte 260"
+      "detalhe": "Virada 272,96; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,44",
+      "preco": "29,49",
       "regime": "Negativo",
-      "detalhe": "Virada 30,78; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: BC – Relatório de Política Monetária (4º tri)",
+      "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "PIB 2027 0,7% (ant. 1,4%) • IPCA 2027 5,1% (ant. 3,9%)"
+      "detalhe": "PIB 2027 cortado de 1,4% p/ 0,7%; 2026 de 1,8% p/ 1,7%"
+    },
+    {
+      "hora": "09:00",
+      "evento": "BR: Durigan (Fazenda): café com jornalistas",
+      "impacto": "Medio",
+      "detalhe": "Vê déficit de 0,4% do PIB em 2026; BRB sem garantia do Tesouro"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
       "impacto": "Medio",
-      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil (rev.)"
+      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de atividade do Fed Filadélfia (dez)",
+      "evento": "EUA: Índice de atividade Fed Filadélfia (dez)",
       "impacto": "Medio",
-      "detalhe": "2,3 vs proj. 12,0 • anterior 6,3"
+      "detalhe": "2,3 vs proj. 12 • anterior 6,3"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Construções de moradias iniciadas (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Queda de 7,1% ante outubro"
     },
     {
       "hora": "11:00",
-      "evento": "BR: Coletiva de Galípolo e Picchetti sobre o RPM",
+      "evento": "BR: Coletiva Galípolo e Picchetti sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Medidas fiscais na direção correta; BC não comenta fiscal por si só"
-    },
-    {
-      "hora": "12:00",
-      "evento": "EUA: NAR – Vendas pendentes de imóveis (nov)",
-      "impacto": "Baixo",
-      "detalhe": "-0,6% vs proj. -0,1% • anterior -4,5% (rev.)"
+      "detalhe": "Medidas fiscais na direção certa; câmbio e La Niña são riscos"
     }
   ],
   "noticias": [
     {
-      "titulo": "BC corta PIB de 2027 pela metade e eleva IPCA a 5,1%",
-      "tema": "Juros BR - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
-    },
-    {
-      "titulo": "Petróleo sobe e Petrobras e Vale puxam alta do Ibovespa",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Bolsas dos EUA disparam; seguro-desemprego na mínima",
+      "tema": "Exterior - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/"
-    },
-    {
-      "titulo": "Durigan vê déficit primário de 0,4% do PIB em 2026",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/resultado-primario-de-2026-deve-ser-deficit-de-04-do-pib-calcula-durigan/"
+      "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
     },
     {
       "titulo": "Galípolo: medidas fiscais estão na direção correta",
-      "tema": "Fiscal - peso médio",
+      "tema": "Fiscal - peso alto",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/economia/galipolo-medidas-estao-na-direcao-correta-mas-mercado-segue-olhando-dificuldades/"
     },
     {
-      "titulo": "Auxílio-desemprego nos EUA cai ao menor nível em 57 anos",
-      "tema": "Juros EUA - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
+      "titulo": "Dólar cai 1,2% e vai a R$ 5,71",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+    },
+    {
+      "titulo": "RPM: BC corta PIB 2027 e vê risco de estouro da meta",
+      "tema": "Juros BR - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/"
+    },
+    {
+      "titulo": "Orçamento 2027: parecer apresentado, votação hoje",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
