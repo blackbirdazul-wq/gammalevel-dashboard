@@ -1,5 +1,5 @@
 {
-  "atualizado": "17/12/2026 07:04 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 08:05 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
@@ -40,6 +40,12 @@
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "IWM call, SPY call, SPX call"
+    },
+    {
+      "faixa": "164.360 - 164.920",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "SPX put, IWM put, QQQ put"
     }
   ],
   "exterior_lista": [
@@ -53,13 +59,13 @@
       "ticker": "SPY",
       "preco": "696,15",
       "regime": "Negativo",
-      "detalhe": "Virada 728,14; suporte 695"
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
       "preco": "638,94",
       "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "detalhe": "Virada 659,50; suporte 630"
     },
     {
       "ticker": "IWM",
@@ -79,69 +85,69 @@
       "hora": "08:00",
       "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "Projeções do BC; pistas para cortes da Selic (13,75%)"
-    },
-    {
-      "hora": "08:00",
-      "evento": "BR: FGV: IGP-M 2ª prévia de dezembro",
-      "impacto": "Baixo",
-      "detalhe": "Inflação no atacado"
+      "detalhe": "Anterior (set.): PIB 2026 1,8%, 2027 1,4%"
     },
     {
       "hora": "09:00",
-      "evento": "BR: Reunião do Conselho Monetário Nacional (CMN)",
+      "evento": "BR: Durigan (Fazenda): café com jornalistas",
       "impacto": "Medio",
-      "detalhe": "Pode mudar regras do sistema financeiro"
+      "detalhe": "Fala sobre fiscal/Orçamento 2027"
+    },
+    {
+      "hora": "09:30",
+      "evento": "BR: Galípolo (BC): café de fim de ano com jornalistas",
+      "impacto": "Medio",
+      "detalhe": "Sinais sobre a Selic (13,75%)"
+    },
+    {
+      "hora": "10:15",
+      "evento": "EUA: BCE decide juros (+ Lagarde 10h45); BoE às 9h",
+      "impacto": "Medio",
+      "detalhe": "Proj. BCE +25 pb p/ 2,75%; BoE +25 pb p/ 4,25%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
+      "evento": "EUA: Pedidos de auxílio-desemprego e Fed Filadélfia",
       "impacto": "Medio",
-      "detalhe": "Proj. 195 mil • anterior 193 mil"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de atividade do Fed Filadélfia (dez)",
-      "impacto": "Medio",
-      "detalhe": "Proj. 12,0 • anterior 6,3"
+      "detalhe": "Semanal / dezembro"
     },
     {
       "hora": "11:00",
-      "evento": "BR: Galípolo e Picchetti: coletiva sobre o RPM",
+      "evento": "BR: Coletiva Galípolo e Picchetti sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Presidente do BC comenta o relatório"
+      "detalhe": "Trajetória da Selic em 2027"
     }
   ],
   "noticias": [
     {
-      "titulo": "Petróleo sobe ~2% com ataques a petroleiros no Oriente Médio",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Futuros de NY sobem forte com anúncios bilionários de IA",
+      "tema": "Exterior - peso alto",
       "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/petroleo-amplia-ganhos-com-ataques-a-petroleiros-no-oriente-medio-e-preocupacoes-com-o-abastecimento-fets/"
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/"
     },
     {
-      "titulo": "RPM do BC pode dar pistas sobre a Selic em 2027",
+      "titulo": "RPM do BC dá pistas sobre a Selic em 2027",
       "tema": "Juros BR - peso alto",
       "vies": "Neutro",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/"
     },
     {
-      "titulo": "Bolsas de NY sobem; dólar global no maior nível desde 2025",
-      "tema": "Exterior - peso médio",
+      "titulo": "Petróleo sobe ~2% com ataques a petroleiros; EWZ em alta",
+      "tema": "Petróleo - peso médio",
       "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/17/bolsas-em-ny-sobem-e-dolar-la-fora-bate-maior-nivel-desde-2025.ghtml"
+      "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/"
     },
     {
-      "titulo": "Senado corta tributo de aéreas; renúncia de R$ 1,5 bi",
+      "titulo": "Congresso vota Orçamento 2027; fiscal no radar",
       "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/senado-aprova-reducao-de-40-nos-tributos-para-cias-aereas-renuncia-estimada-e-de-r-15-bilhao-fets/"
+      "vies": "Neutro",
+      "url": "https://economia.uol.com.br/colunas/por-dentro-da-bolsa/2026/12/17/relatorio-do-banco-central-e-orcamento-no-congresso-movem-mercado-hoje.htm"
     },
     {
-      "titulo": "Imposto de 12% sobre exportação de petróleo é estendido",
+      "titulo": "Imposto de exportação de petróleo prorrogado por 2 meses",
       "tema": "Petrobras - peso baixo",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-fets/"
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/17/imposto-do-petroleo-vai-durar-mais-2-meses.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
