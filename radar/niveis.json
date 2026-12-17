@@ -1,9 +1,9 @@
 {
-  "atualizado": "17/12/2026 06:02 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 07:04 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "22,39 (-5,8%)",
+  "vix": "21,92 (-7,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "Gamma negativo, abaixo da virada, faltam 2.400 pts",
@@ -39,7 +39,7 @@
       "faixa": "167.310 - 167.630",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "IWM put, SPY call, SPX put"
+      "detalhe": "IWM call, SPY call, SPX call"
     }
   ],
   "exterior_lista": [
@@ -47,25 +47,25 @@
       "ticker": "SPX",
       "preco": "6.974,08",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.406; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "696,15",
       "regime": "Negativo",
-      "detalhe": "Virada 737,29; suporte 680"
+      "detalhe": "Virada 728,14; suporte 695"
     },
     {
       "ticker": "QQQ",
       "preco": "638,94",
       "regime": "Negativo",
-      "detalhe": "Virada 659,50; suporte 630"
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
       "preco": "258,54",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 275,86; suporte 255"
     },
     {
       "ticker": "EWZ",
@@ -77,15 +77,21 @@
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: Relatório de Política Monetária (BC) – 4º tri",
+      "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "Projeções de inflação/atividade; pistas sobre Selic 2027"
+      "detalhe": "Projeções do BC; pistas para cortes da Selic (13,75%)"
+    },
+    {
+      "hora": "08:00",
+      "evento": "BR: FGV: IGP-M 2ª prévia de dezembro",
+      "impacto": "Baixo",
+      "detalhe": "Inflação no atacado"
     },
     {
       "hora": "09:00",
-      "evento": "BR: Ministro Durigan – café com jornalistas",
-      "impacto": "Baixo",
-      "detalhe": "Fala sobre contas públicas"
+      "evento": "BR: Reunião do Conselho Monetário Nacional (CMN)",
+      "impacto": "Medio",
+      "detalhe": "Pode mudar regras do sistema financeiro"
     },
     {
       "hora": "10:30",
@@ -95,53 +101,47 @@
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice Philly Fed (dez)",
+      "evento": "EUA: Índice de atividade do Fed Filadélfia (dez)",
       "impacto": "Medio",
-      "detalhe": "Proj. 12,3 • anterior 6,3"
+      "detalhe": "Proj. 12,0 • anterior 6,3"
     },
     {
       "hora": "11:00",
-      "evento": "BR: Coletiva Galípolo e Picchetti sobre o RPM",
+      "evento": "BR: Galípolo e Picchetti: coletiva sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Sinais sobre início dos cortes da Selic (13,75%)"
-    },
-    {
-      "hora": "12:00",
-      "evento": "BR: Congresso vota Orçamento 2027 (PLOA/PLDO)",
-      "impacto": "Alto",
-      "detalhe": "Meta primária de R$ 73,2 bi (0,5% do PIB)"
+      "detalhe": "Presidente do BC comenta o relatório"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso vota Orçamento 2027 com pacote fiscal",
-      "tema": "Fiscal - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/varejo-e-industria-nos-eua-orcamento-2027-e-mais-destaques-desta-quarta-feira/"
+      "titulo": "Petróleo sobe ~2% com ataques a petroleiros no Oriente Médio",
+      "tema": "Petróleo - peso alto",
+      "vies": "Alta",
+      "url": "https://www.moneytimes.com.br/petroleo-amplia-ganhos-com-ataques-a-petroleiros-no-oriente-medio-e-preocupacoes-com-o-abastecimento-fets/"
     },
     {
-      "titulo": "RPM do BC pode dar pistas sobre cortes da Selic",
+      "titulo": "RPM do BC pode dar pistas sobre a Selic em 2027",
       "tema": "Juros BR - peso alto",
       "vies": "Neutro",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/"
     },
     {
-      "titulo": "Petróleo sobe com ataques a petroleiros em Ormuz",
-      "tema": "Petróleo - peso alto",
+      "titulo": "Bolsas de NY sobem; dólar global no maior nível desde 2025",
+      "tema": "Exterior - peso médio",
       "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/16/petrleo-sobe-com-tenses-em-ormuz-mas-segue-perto-das-mnimas-de-quatro-meses.ghtml"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/17/bolsas-em-ny-sobem-e-dolar-la-fora-bate-maior-nivel-desde-2025.ghtml"
+    },
+    {
+      "titulo": "Senado corta tributo de aéreas; renúncia de R$ 1,5 bi",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.moneytimes.com.br/senado-aprova-reducao-de-40-nos-tributos-para-cias-aereas-renuncia-estimada-e-de-r-15-bilhao-fets/"
     },
     {
       "titulo": "Imposto de 12% sobre exportação de petróleo é estendido",
-      "tema": "Petrobras - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-fets/"
-    },
-    {
-      "titulo": "Gestores na América Latina já esperam queda do PIB em 2027",
-      "tema": "Atividade - peso baixo",
+      "tema": "Petrobras - peso baixo",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/onde-investir/maioria-dos-gestores-na-america-latina-ja-espera-queda-do-pib-do-brasil-em-2027/"
+      "url": "https://www.moneytimes.com.br/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-fets/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
