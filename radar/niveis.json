@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026 22:58 (OI do pregao 15/12)",
+  "atualizado": "17/12/2026 01:00 (OI do pregao 15/12)",
   "pregao": "15/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -34,7 +34,7 @@
       "faixa": "167.310 - 167.630",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "IWM call, SPY call, SPX put"
+      "detalhe": "IWM put, SPY call, SPX call"
     }
   ],
   "exterior_lista": [
@@ -42,25 +42,25 @@
       "ticker": "SPX",
       "preco": "6.974,08",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.406; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "696,15",
       "regime": "Negativo",
-      "detalhe": "Virada 737,29; suporte 680"
+      "detalhe": "Virada 728,14; suporte 695"
     },
     {
       "ticker": "QQQ",
       "preco": "638,94",
       "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "detalhe": "Virada 659,50; suporte 630"
     },
     {
       "ticker": "IWM",
       "preco": "258,54",
       "regime": "Negativo",
-      "detalhe": "Virada 275,62; suporte 255"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -71,66 +71,72 @@
   ],
   "agenda": [
     {
-      "hora": "10:30",
-      "evento": "EUA: Vendas no varejo (nov, m/m)",
+      "hora": "08:00",
+      "evento": "BR: Relatório de Política Monetária (BC)",
       "impacto": "Alto",
-      "detalhe": "Estável vs proj. estável; núcleo estável vs proj. -0,1%"
+      "detalhe": "Projeções de inflação e PIB do BC; Selic em 13,75%"
     },
     {
-      "hora": "11:15",
-      "evento": "EUA: Produção industrial (nov, m/m)",
-      "impacto": "Medio",
-      "detalhe": "-0,1% vs proj. +0,1%"
-    },
-    {
-      "hora": "11:40",
-      "evento": "EUA: Discurso de Michelle Bowman (Fed)",
-      "impacto": "Medio",
-      "detalhe": "Altas de juros apertam condições; mercado de trabalho sem dinamismo"
-    },
-    {
-      "hora": "11:45",
-      "evento": "EUA: PMI Composto S&P Global (prévia dez)",
-      "impacto": "Medio",
-      "detalhe": "51,3 • anterior 53,7 (menor desde março)"
-    },
-    {
-      "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo EIA (semanal)",
+      "hora": "09:00",
+      "evento": "BR: Reunião do CMN",
       "impacto": "Baixo",
-      "detalhe": "-2,074 mi barris; gasolina +3,109 mi"
+      "detalhe": "Reunião mensal de diretrizes do sistema financeiro"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Pedidos iniciais de seguro-desemprego",
+      "impacto": "Medio",
+      "detalhe": "Proj. 195 mil • anterior 193 mil"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Construção de novas casas (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. 1,260 mi • anterior 1,309 mi"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Vendas pendentes de moradias (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. +0,2% • anterior -4,7%"
+    },
+    {
+      "hora": "18:30",
+      "evento": "EUA: Balanço patrimonial do Fed",
+      "impacto": "Baixo",
+      "detalhe": "Anterior US$ 6.743 bi"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa sobe 0,70% com bancos; WING27 fecha a 166.600",
-      "tema": "Bolsa - peso alto",
+      "titulo": "Governo ameaça vetar teto do Simples sem compensação",
+      "tema": "Fiscal - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/politica/simples-governo-ameaca-vetar-aumento-do-teto-para-r-7-mi-sem-compensacao-fiscal/"
+    },
+    {
+      "titulo": "Petróleo sobe 3% com ataques a petroleiros em Ormuz",
+      "tema": "Petróleo - peso médio",
+      "vies": "Alta",
+      "url": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-de-3-apos-queda-inesperada-de-estoques-nos-eua-e-ataques-a-petroleiros-2155828"
+    },
+    {
+      "titulo": "Ibovespa tem trégua com bancos; estrangeiro sacou R$ 14,7 bi",
+      "tema": "Fluxo - peso médio",
+      "vies": "Neutro",
+      "url": "https://br.investing.com/news/stock-market-news/ibovespa-fecha-em-alta-com-tregua-apoiada-por-bancos-2155925"
+    },
+    {
+      "titulo": "Wall Street sobe com tecnologia e dados fracos dos EUA",
+      "tema": "Exterior - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
     },
     {
-      "titulo": "Produção industrial dos EUA cai 0,1% e alivia aposta no Fed",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/economia/producao-industrial-dos-eua-cai-01-em-novembro-ante-expectativa-de-avanco/"
-    },
-    {
-      "titulo": "Citi adota postura defensiva em ações brasileiras",
-      "tema": "Fluxo - peso médio",
+      "titulo": "Senado aprova Desenrola 3 com até R$ 15 bi da União",
+      "tema": "Fiscal - peso baixo",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/citi-adota-postura-defensiva-em-acoes-brasileiras-apos-resgates-veja-o-que-mudou/"
-    },
-    {
-      "titulo": "Vale cai 1,1% mesmo com JPMorgan vendo alta de 100%",
-      "tema": "Vale - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/"
-    },
-    {
-      "titulo": "DIs têm variações modestas em dia sem gatilhos",
-      "tema": "Juros - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario/"
+      "url": "https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
