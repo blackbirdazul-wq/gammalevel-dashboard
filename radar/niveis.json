@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 12:11 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 13:12 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "21,39 (-10,0%)",
+  "vix": "21,20 (-10,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 1.115 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 355 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 170430,
+      "valor": 171175,
       "tipo": "resistencia"
     },
     {
@@ -30,54 +30,48 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 164720,
+      "valor": 159695,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "165.605 - 165.965",
+      "faixa": "165.445 - 165.640",
       "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "IWM put, QQQ call, BOVA11 call, BOVA11 put"
-    },
-    {
-      "faixa": "164.720 - 165.095",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "SPY put, SPX put, EWZ put"
+      "detalhe": "SPY put, BOVA11 call, BOVA11 put, SPX put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.131,57",
+      "preco": "7.139,20",
       "regime": "Negativo",
-      "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.170; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "712,21",
+      "preco": "713,07",
       "regime": "Negativo",
-      "detalhe": "Virada 717,65; suporte 700"
+      "detalhe": "Virada 718,16; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "659,25",
+      "preco": "660,10",
       "regime": "Negativo",
       "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "263,15",
+      "preco": "263,47",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 273,23; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,40",
+      "preco": "29,41",
       "regime": "Negativo",
-      "detalhe": "Virada 30,78; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -85,69 +79,63 @@
       "hora": "08:00",
       "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "PIB 2027 0,7% (antes 1,4%); 2026 1,7% (antes 1,8%)"
+      "detalhe": "PIB 2026 1,7% (ant. 1,8%); PIB 2027 0,7% (ant. 1,4%)"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
       "impacto": "Medio",
-      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil (rev.)"
+      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Construções de moradias iniciadas (nov)",
+      "impacto": "Medio",
+      "detalhe": "1,191 mi vs proj. 1,253 mi • anterior 1,309 mi"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Índice de atividade do Fed Filadélfia (dez)",
       "impacto": "Medio",
-      "detalhe": "2,3 vs proj. 12,3 • anterior 6,3"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Construção de moradias iniciadas (nov)",
-      "impacto": "Baixo",
-      "detalhe": "1,191 mi vs proj. 1,260 mi • anterior 1,282 mi (rev.)"
+      "detalhe": "2,3 vs proj. 12,0 • anterior 6,3"
     },
     {
       "hora": "11:00",
-      "evento": "BR: Coletiva de Galípolo e Picchetti sobre o RPM",
+      "evento": "BR: Coletiva de Galípolo sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Galípolo: medidas fiscais na direção correta; desafio segue difícil"
-    },
-    {
-      "hora": "12:00",
-      "evento": "BR: Congresso: sessão para votar LDO e Orçamento 2027",
-      "impacto": "Alto",
-      "detalhe": "Meta de superávit de R$ 73,2 bi (0,5% do PIB) no texto"
+      "detalhe": "Medidas fiscais na direção certa; inflação segue como foco"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso vota hoje parecer do Orçamento 2027",
+      "titulo": "Petróleo sobe e ações da Petrobras renovam máximas",
+      "tema": "Petróleo - peso alto",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/"
+    },
+    {
+      "titulo": "Galípolo: medidas fiscais vão na direção correta",
       "tema": "Fiscal - peso alto",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17/"
-    },
-    {
-      "titulo": "BC corta PIB de 2027 para 0,7% e eleva projeção de inflação",
-      "tema": "Juros - peso alto",
-      "vies": "Neutro",
-      "url": "https://exame.com/economia/bc-corta-pela-metade-projecao-do-pib-de-2027-para-07-e-eleva-previsao-de-inflacao-a-51/"
-    },
-    {
-      "titulo": "Galípolo: medidas fiscais estão na direção correta",
-      "tema": "Fiscal - peso médio",
-      "vies": "Alta",
       "url": "https://www.infomoney.com.br/economia/galipolo-medidas-estao-na-direcao-correta-mas-mercado-segue-olhando-dificuldades/"
     },
     {
-      "titulo": "Auxílio-desemprego nos EUA no menor nível em 57 anos",
+      "titulo": "Dólar cai a R$ 5,71 com apetite por risco",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+    },
+    {
+      "titulo": "Pedidos de auxílio-desemprego nos EUA na mínima em 57 anos",
       "tema": "Juros EUA - peso médio",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/"
     },
     {
-      "titulo": "Petróleo reage após mínimas; Petrobras pode acompanhar?",
-      "tema": "Petróleo - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/"
+      "titulo": "Parecer do Orçamento 2027 deve ser votado nesta quinta",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
