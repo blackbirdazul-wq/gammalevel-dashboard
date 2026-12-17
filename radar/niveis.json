@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 09:07 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 10:08 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "22,07 (-7,2%)",
+  "vix": "21,92 (-7,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 2.404 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 1.600 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 172765,
+      "valor": 173600,
       "tipo": "resistencia"
     },
     {
@@ -30,16 +30,22 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 161185,
+      "valor": 161960,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "167.305 - 167.625",
+      "faixa": "168.110 - 168.435",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "IWM put, SPY call, SPX call"
+      "detalhe": "IWM call, SPY call, SPX call"
+    },
+    {
+      "faixa": "165.145 - 165.710",
+      "tipo": "Suporte",
+      "ativos": "4 ativos",
+      "detalhe": "SPX put, BOVA11 call, BOVA11 put, IWM put, QQQ put"
     }
   ],
   "exterior_lista": [
@@ -65,7 +71,7 @@
       "ticker": "IWM",
       "preco": "258,54",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 275,86; suporte 255"
     },
     {
       "ticker": "EWZ",
@@ -79,69 +85,69 @@
       "hora": "08:00",
       "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "PIB 2026 1,7% (ant. 1,8%) • PIB 2027 0,7% (ant. 1,4%)"
-    },
-    {
-      "hora": "09:00",
-      "evento": "BR: Durigan (Fazenda) em café com jornalistas",
-      "impacto": "Medio",
-      "detalhe": "Falas sobre fiscal e Orçamento no radar"
+      "detalhe": "PIB 2027: 0,7% (antes 1,4%); cenário Selic 13,75% até ago/27"
     },
     {
       "hora": "10:00",
       "evento": "BR: CMO vota relatório do Orçamento 2027",
       "impacto": "Medio",
-      "detalhe": "Se aprovado, segue à sessão do Congresso às 12h"
+      "detalhe": "Relator Eduardo Braga; se aprovado, segue ao plenário do Congresso"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego",
+      "evento": "EUA: Pedidos de auxílio-desemprego (semanal)",
       "impacto": "Medio",
-      "detalhe": "Dado semanal; a divulgar"
+      "detalhe": "Projeção não informada nas fontes consultadas"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de atividade do Fed Filadélfia (dez)",
+      "evento": "EUA: Índice de atividade do Fed Filadélfia (Dez)",
       "impacto": "Medio",
-      "detalhe": "A divulgar"
+      "detalhe": "Projeção não informada nas fontes consultadas"
     },
     {
       "hora": "11:00",
       "evento": "BR: Coletiva de Galípolo e Picchetti sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Pistas sobre a Selic (13,75%) em 2027"
+      "detalhe": "Sinais sobre o início de cortes da Selic em 2027"
+    },
+    {
+      "hora": "12:00",
+      "evento": "BR: Sessão do Congresso: votação do Orçamento 2027",
+      "impacto": "Medio",
+      "detalhe": "Depende da aprovação na CMO; risco fiscal no radar"
     }
   ],
   "noticias": [
     {
-      "titulo": "BC corta projeção do PIB de 2027 de 1,4% para 0,7%",
+      "titulo": "BC vê Selic em 13,75% até agosto de 2027 e corta PIB",
       "tema": "Juros BR - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/bc-corta-projecao-de-alta-do-pib-em-2027-de-14-para-07/"
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/"
     },
     {
-      "titulo": "Futuros dos EUA sobem com Samsung, Apple e Anthropic",
+      "titulo": "Futuros dos EUA sobem com acordos bilionários em IA",
       "tema": "Exterior - peso alto",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/"
     },
     {
-      "titulo": "Ibovespa de olho no RPM e na votação do Orçamento 2027",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/"
+      "titulo": "Dólar recua a R$ 5,73 com DXY em queda",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
     },
     {
-      "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo",
+      "titulo": "Petróleo reage após mínimas; Petrobras pode acompanhar",
       "tema": "Petróleo - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/"
+    },
+    {
+      "titulo": "Governo mantém imposto de 12% sobre exportação de óleo",
+      "tema": "Petrobras - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/governo-mantem-imposto-de-12-sobre-exportacao-de-petroleo-por-ate-60-dias/"
-    },
-    {
-      "titulo": "RPM e alta de juros na Europa dão o tom; EWZ sobe",
-      "tema": "Juros globais - peso médio",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/rpm-e-decisoes-de-juro-na-europa-dao-o-tom-dos-negocios-ibovespa-em-dolar-sobe-nesta-quinta-feira-17-jcav/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
