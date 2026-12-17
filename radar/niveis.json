@@ -1,16 +1,16 @@
 {
-  "atualizado": "17/12/2026 17:17 (OI do pregao 16/12)",
+  "atualizado": "17/12/2026 18:21 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 169090,
   "exterior": "Risk On",
-  "vix": "20,12 (-15,4%)",
+  "vix": "20,26 (-14,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 670 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 940 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169645,
+      "valor": 169455,
       "tipo": "resistencia"
     },
     {
@@ -30,111 +30,118 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158270,
+      "valor": 163775,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "163.555 - 163.775",
+      "tipo": "Suporte",
+      "ativos": "4 ativos",
+      "detalhe": "EWZ put, QQQ call, SPY put, SPX put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.192,51",
+      "preco": "7.196,60",
       "regime": "Negativo",
       "detalhe": "Virada 8.363; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "718,39",
+      "preco": "719,05",
       "regime": "Negativo",
-      "detalhe": "Virada 718,67; suporte 700"
+      "detalhe": "Virada 719,37; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "666,26",
-      "regime": "Positivo",
-      "detalhe": "Virada 652,25; suporte 650"
+      "preco": "667,39",
+      "regime": "Negativo",
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "264,77",
+      "preco": "264,86",
       "regime": "Negativo",
       "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,62",
+      "preco": "29,60",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 30,77; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:00",
-      "evento": "BR: BC: Relatório de Política Monetária (4º tri)",
+      "evento": "BR: BC – Relatório de Política Monetária (4º tri)",
       "impacto": "Alto",
-      "detalhe": "PIB 2027: 0,7% (antes 1,4%); PIB 2026: 1,7% (antes 1,8%)"
+      "detalhe": "PIB 2027: 0,7% (ant. 1,4%) • IPCA 2027: 5,1% (ant. 3,9%)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de seguro-desemprego (semanal)",
+      "evento": "EUA: Pedidos de auxílio-desemprego (semana 12/12)",
       "impacto": "Medio",
-      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil (revisado)"
+      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de atividade do Fed Filadélfia (dez)",
-      "impacto": "Medio",
-      "detalhe": "2,3 vs proj. 12,3 • anterior 6,3"
+      "evento": "EUA: Construção de moradias iniciadas (Nov)",
+      "impacto": "Baixo",
+      "detalhe": "1,191 mi vs proj. 1,255 mi • anterior 1,282 mi"
     },
     {
       "hora": "11:00",
-      "evento": "BR: Galípolo e Picchetti: coletiva do RPM",
+      "evento": "BR: Coletiva de Galípolo (BC) sobre o RPM",
       "impacto": "Alto",
-      "detalhe": "Medidas fiscais na direção correta; câmbio e La Niña são riscos"
+      "detalhe": "Medidas fiscais na direção correta; mercado vê dificuldades"
     },
     {
-      "hora": "16:41",
-      "evento": "BR: CMO aprova Orçamento 2027",
+      "hora": "12:00",
+      "evento": "BR: Congresso: votação do Orçamento 2027 e vetos",
       "impacto": "Medio",
-      "detalhe": "Superávit de R$ 43,8 bi e R$ 68,7 bi em emendas"
+      "detalhe": "CMO aprovou relatório com R$ 68,7 bi em emendas"
     },
     {
       "hora": "18:00",
-      "evento": "BR: Decisões do Conselho Monetário Nacional (CMN)",
-      "impacto": "Baixo",
-      "detalhe": "Após o fechamento; pesa na abertura de sexta"
+      "evento": "EUA: Micron divulga balanço (após o fechamento)",
+      "impacto": "Medio",
+      "detalhe": "LPA US$ 39,93 vs proj. 38,44; ação cai no after-hours"
     }
   ],
   "noticias": [
     {
-      "titulo": "Petróleo sobe 4% e Petrobras avança mais de 3%",
+      "titulo": "Petróleo sobe 4% com ataques em Ormuz; Petrobras +3%",
       "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/"
+      "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/"
     },
     {
-      "titulo": "Dólar cai mais de 1% e fecha perto de R$ 5,67",
-      "tema": "Câmbio - peso alto",
+      "titulo": "BC corta PIB 2027 à metade e eleva projeção de inflação",
+      "tema": "Juros BR - peso alto",
+      "vies": "Baixa",
+      "url": "https://br.advfn.com/jornal/2026/12/banco-central-reduz-projecao-do-pib-de-2027-pela-metade-risco-de-recessao-chega-no-radar"
+    },
+    {
+      "titulo": "Dólar cai 1,7%, a R$ 5,68, com apetite global por risco",
+      "tema": "Câmbio - peso médio",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+      "url": "https://br.advfn.com/jornal/2026/12/dolar-cai-frente-ao-real-com-maior-apetite-por-risco-nos-mercados-globais"
     },
     {
-      "titulo": "Galípolo: medidas fiscais estão na direção correta",
-      "tema": "Juros BR - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/economia/galipolo-medidas-estao-na-direcao-correta-mas-mercado-segue-olhando-dificuldades/"
-    },
-    {
-      "titulo": "Comissão aprova Orçamento 2027 com superávit de R$ 43,8 bi",
+      "titulo": "CMO aprova Orçamento 2027 com R$ 68,7 bi em emendas",
       "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
+      "url": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
     },
     {
-      "titulo": "PIB de 2027 deve crescer menos de 1%, com juros altos",
-      "tema": "Atividade - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/projecoes-pib-2027-desaceleracao-economia-brasil/"
+      "titulo": "Pedidos de auxílio nos EUA no menor nível em 57 anos",
+      "tema": "Juros EUA - peso baixo",
+      "vies": "Neutro",
+      "url": "https://br.investing.com/news/economic-indicators/pedidos-semanais-de-auxiliodesemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos-2156610"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
