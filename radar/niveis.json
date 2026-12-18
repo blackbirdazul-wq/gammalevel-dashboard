@@ -1,16 +1,16 @@
 {
-  "atualizado": "18/12/2026 09:27 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 10:27 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 168510,
   "exterior": "Risk Off",
-  "vix": "20,75 (+1,8%)",
+  "vix": "20,77 (+1,9%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 670 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 1.185 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169145,
+      "valor": 168625,
       "tipo": "resistencia"
     },
     {
@@ -30,13 +30,13 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163475,
+      "valor": 162970,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "163.255 - 163.475",
+      "faixa": "162.755 - 162.970",
       "tipo": "Suporte",
       "ativos": "4 ativos",
       "detalhe": "EWZ put, QQQ put, SPY put, SPX put"
@@ -47,7 +47,7 @@
       "ticker": "SPX",
       "preco": "7.196,60",
       "regime": "Negativo",
-      "detalhe": "Virada 8.002; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.362; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -77,47 +77,59 @@
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Transações correntes e IDP (nov)",
+      "evento": "BR: Transações correntes (nov) – BC",
       "impacto": "Medio",
-      "detalhe": "-US$4,38 bi vs proj. -US$4,30 bi • IDP US$11,27 bi vs 8,3"
+      "detalhe": "-US$ 4,375 bi vs proj. -US$ 4,3 bi • IDP US$ 11,27 bi"
     },
     {
       "hora": "09:30",
-      "evento": "BR: Galípolo (BC) em audiência com a S&P Global Ratings",
+      "evento": "BR: Galípolo (BC) em audiência com a S&P Global",
       "impacto": "Baixo",
-      "detalhe": "Agenda do presidente do BC; sem divulgação prevista"
+      "detalhe": "Agenda fechada, sem fala prevista ao mercado"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Transações correntes (3º tri)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. -US$ 328 bi • anterior -US$ 246 bi"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "Dado fiscal de novembro"
+      "detalhe": "Fiscal no radar"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan (dez, final)",
+      "evento": "EUA: Michigan final (dez): sentimento e expect. inflação",
       "impacto": "Medio",
-      "detalhe": "Proj. 55,7 • anterior 51,5"
-    },
-    {
-      "hora": "12:00",
-      "evento": "EUA: Expectativa de inflação 1 ano Michigan (dez)",
-      "impacto": "Medio",
-      "detalhe": "Proj. 3,5% • anterior 3,7%"
+      "detalhe": "Sentimento prévia 55,7 • exp. infl. proj. 3,5% vs ant. 3,7%"
     },
     {
       "hora": "14:30",
-      "evento": "BR: Tesouro apresenta Plano Anual de Financiamento 2027",
+      "evento": "BR: Tesouro apresenta PAF 2027 (coletiva às 15h)",
       "impacto": "Medio",
-      "detalhe": "Coletiva às 15h; cronograma de emissões"
+      "detalhe": "Plano de financiamento e cronograma de emissões"
     }
   ],
   "noticias": [
     {
-      "titulo": "Futuros de NY caem após projeção da Micron decepcionar",
+      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa; JPM vê 2027 difícil",
+      "tema": "Fluxo - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
+    },
+    {
+      "titulo": "Ibovespa cai a 164 mil com Micron e IA pesando em NY",
       "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    },
+    {
+      "titulo": "Arrecadação e PAF 2027 do Tesouro concentram o fiscal",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/arrecadacao-confianca-eua-juros-japao-agenda-18122026/"
     },
     {
       "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
@@ -126,22 +138,10 @@
       "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
-      "titulo": "Déficit externo de US$4,4 bi em nov; IDP acima do previsto",
-      "tema": "Câmbio - peso médio",
+      "titulo": "Déficit externo de US$ 4,4 bi em nov; IDP supera projeção",
+      "tema": "Câmbio - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
-    },
-    {
-      "titulo": "Petróleo e minério recuam; Ibovespa futuro abre em baixa",
-      "tema": "Commodities - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
-    },
-    {
-      "titulo": "Orçamento 2027 em votação e vencimento de opções na B3",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-18-12-2026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
