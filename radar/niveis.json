@@ -1,16 +1,21 @@
 {
-  "atualizado": "18/12/2026 17:36 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 18:38 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 166705,
   "exterior": "Risk On",
-  "vix": "17,53 (-14,0%)",
+  "vix": "17,39 (-14,7%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 1.300 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 1.150 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175685,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 168705,
       "tipo": "resistencia"
     },
     {
@@ -24,124 +29,112 @@
       "tipo": "suporte"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 164240,
-      "tipo": "resistencia"
-    },
-    {
       "nome": "Suporte EWZ put",
-      "valor": 157615,
+      "valor": 163050,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "166.240 - 166.705",
-      "tipo": "Pivo",
-      "ativos": "3 ativos",
-      "detalhe": "BOVA11 virada, QQQ put, SPY virada"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.301,73",
+      "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.208; suporte 7.000"
+      "detalhe": "Virada 7.213; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "726,84",
+      "preco": "727,39",
       "regime": "Positivo",
-      "detalhe": "Virada 719,21; suporte 700"
+      "detalhe": "Virada 720,10; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "676,47",
+      "preco": "677,90",
       "regime": "Positivo",
-      "detalhe": "Virada 665,44; suporte 670"
+      "detalhe": "Virada 666,42; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "267,18",
+      "preco": "266,81",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 269,86; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,67",
+      "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29"
+      "detalhe": "Virada 30,68; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Transações correntes (nov)",
+      "evento": "BR: BC: Transações correntes e IDP (nov)",
       "impacto": "Medio",
-      "detalhe": "-US$ 4,4 bi vs proj. -US$ 4,3 bi • anterior -US$ 3,97 bi"
+      "detalhe": "-US$4,4 bi vs proj. -US$4,3 bi • IDP US$11,3 bi vs 8,3 bi"
     },
     {
-      "hora": "08:30",
-      "evento": "BR: Investimento direto no país (nov)",
+      "hora": "10:30",
+      "evento": "EUA: Transações correntes (3º tri)",
       "impacto": "Baixo",
-      "detalhe": "US$ 11,27 bi vs proj. US$ 8,75 bi • anterior US$ 9,09 bi"
+      "detalhe": "-US$361,4 bi vs proj. -US$328 bi • anterior -US$260 bi"
     },
     {
-      "hora": "10:45",
-      "evento": "EUA: Discurso de John Williams (Fed NY)",
+      "hora": "10:44",
+      "evento": "EUA: Williams (Fed NY) fala à CNBC",
       "impacto": "Medio",
-      "detalhe": "IA gera volatilidade; vê PIB dos EUA +2,5% no próximo ano"
+      "detalhe": "Cenário implica novas altas de juros; política mais restritiva"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "R$ 253,9 bi vs proj. R$ 251,9 bi • anterior R$ 295,0 bi"
+      "detalhe": "R$ 253,9 bi, alta real de 6,8%, recorde para o mês"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
+      "evento": "EUA: Sentimento do consumidor Michigan (dez, final)",
       "impacto": "Medio",
-      "detalhe": "56,4 vs proj. 55,7 • anterior 51,5"
+      "detalhe": "56,4 vs proj. 55,7 • anterior 51,5; infl. 1 ano 3,5% vs 3,5%"
     },
     {
       "hora": "14:30",
       "evento": "BR: Tesouro: Plano Anual de Financiamento 2027",
-      "impacto": "Medio",
-      "detalhe": "Meta DPF R$ 10,9–11,5 tri; prazo médio 3,7–4,1 anos"
+      "impacto": "Alto",
+      "detalhe": "Estoque da dívida de R$ 10,9 a 11,5 tri; prazo médio 3,7–4,1 anos"
     }
   ],
   "noticias": [
     {
+      "titulo": "LDO/Orçamento 2027 com emendas recorde pesa no fiscal",
+      "tema": "Fiscal - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+    },
+    {
       "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa; JPM vê 2027 difícil",
-      "tema": "Fluxo - peso alto",
+      "tema": "Fluxo - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
     },
     {
-      "titulo": "IFI: dívida pública pode chegar a 109,7% do PIB em 2037",
-      "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/"
+      "titulo": "PAF: Tesouro prevê dívida de até R$ 11,5 tri em 2027",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/"
     },
     {
-      "titulo": "Arrecadação de novembro é recorde e supera projeções",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Arrecadação federal cresce 6,8% em novembro, recorde",
+      "tema": "Fiscal - peso baixo",
       "vies": "Alta",
-      "url": "https://www.estadao.com.br/economia/receita-arrecadacao-federal-alta-novembro-2026-recorde/"
+      "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita/"
     },
     {
       "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
-      "tema": "Juros globais - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
-    },
-    {
-      "titulo": "Déficit em conta corrente de US$ 4,4 bi em novembro",
-      "tema": "Câmbio - peso baixo",
+      "tema": "Juros globais - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
+      "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
