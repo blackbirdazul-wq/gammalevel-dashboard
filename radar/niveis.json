@@ -1,12 +1,12 @@
 {
-  "atualizado": "18/12/2026 05:24 (OI do pregao 16/12)",
-  "pregao": "16/12/2026",
+  "atualizado": "18/12/2026 06:24 (OI do pregao 17/12)",
+  "pregao": "17/12/2026",
   "virada": 168510,
   "exterior": "Risk Off",
-  "vix": "20,38 (+0,0%)",
+  "vix": "21,03 (+3,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 385 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 375 pts",
   "niveis": [
     {
       "nome": "Virada BOVA11",
@@ -25,24 +25,24 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 164715,
+      "valor": 164725,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 153355,
+      "valor": 153365,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.175 - 168.525",
+      "faixa": "168.185 - 168.535",
       "tipo": "Pivo",
       "ativos": "5 ativos",
       "detalhe": "SPY virada, BOVA11 virada, BOVA11 call, SPY call, QQQ virada, SPX call, IWM call"
     },
     {
-      "faixa": "163.530 - 163.745",
+      "faixa": "163.540 - 163.755",
       "tipo": "Suporte",
       "ativos": "3 ativos",
       "detalhe": "QQQ call, SPY put, SPX put"
