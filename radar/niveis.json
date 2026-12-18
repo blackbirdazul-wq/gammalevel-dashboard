@@ -1,40 +1,51 @@
 {
-  "atualizado": "18/12/2026 04:23 (OI do pregao 16/12)",
+  "atualizado": "18/12/2026 05:24 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
-  "virada": 0,
+  "virada": 168510,
   "exterior": "Risk Off",
-  "vix": "20,38 (-14,3%)",
+  "vix": "20,38 (+0,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 385 pts",
   "niveis": [
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 169440,
-      "tipo": "resistencia"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 163760,
-      "tipo": "suporte"
+      "nome": "Virada BOVA11",
+      "valor": 168510,
+      "tipo": "virada"
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 151915,
+      "valor": 168450,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 151915,
+      "valor": 165350,
+      "tipo": "suporte"
+    },
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 164715,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 153355,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "163.540 - 163.760",
+      "faixa": "168.175 - 168.525",
+      "tipo": "Pivo",
+      "ativos": "5 ativos",
+      "detalhe": "SPY virada, BOVA11 virada, BOVA11 call, SPY call, QQQ virada, SPX call, IWM call"
+    },
+    {
+      "faixa": "163.530 - 163.745",
       "tipo": "Suporte",
-      "ativos": "4 ativos",
-      "detalhe": "EWZ put, QQQ call, SPY call, SPX put"
+      "ativos": "3 ativos",
+      "detalhe": "QQQ call, SPY put, SPX put"
     }
   ],
   "exterior_lista": [
@@ -48,89 +59,95 @@
       "ticker": "SPY",
       "preco": "719,14",
       "regime": "Negativo",
-      "detalhe": "Virada 737,29; suporte 680"
+      "detalhe": "Virada 720,85; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "667,39",
       "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "detalhe": "Virada 668,00; suporte 620"
     },
     {
       "ticker": "IWM",
       "preco": "264,92",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 273,10; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "29,60",
       "regime": "Negativo",
-      "detalhe": "Virada 30,77; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 31,00; suporte 27; resistência 29"
     }
   ],
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Transações correntes (nov) – BC",
+      "evento": "BR: Investimento Estrangeiro Direto (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. -US$ 4,3 bi • anterior -US$ 3,97 bi"
+      "detalhe": "Proj. US$ 8,75 bi • anterior US$ 9,09 bi"
     },
     {
       "hora": "08:30",
-      "evento": "BR: Investimento direto no país (nov) – BC",
+      "evento": "BR: Transações Correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. US$ 8,3 bi • anterior US$ 9,09 bi"
+      "detalhe": "Proj. -US$ 4,30 bi • anterior -US$ 3,97 bi"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Transações correntes (3º tri)",
+      "evento": "EUA: Transações Correntes (3º tri)",
       "impacto": "Baixo",
-      "detalhe": "Proj. -US$ 328 bi • anterior -US$ 246 bi"
+      "detalhe": "Proj. -US$ 328,0 bi • anterior -US$ 246,0 bi"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Confiança do consumidor Michigan (dez, final)",
+      "evento": "EUA: Sentimento do consumidor Michigan (dez, final)",
       "impacto": "Medio",
-      "detalhe": "Proj. 55,7 (prévia) • anterior 51,5"
+      "detalhe": "Proj. 55,7 • anterior 51,5"
     },
     {
-      "hora": "18:00",
-      "evento": "EUA: Vencimento trimestral e rebalanceamento S&P 500",
+      "hora": "12:00",
+      "evento": "EUA: Expectativa de inflação 1 ano Michigan (dez)",
       "impacto": "Medio",
-      "detalhe": "Triple witching; rebalanceamento no fechamento de NY"
+      "detalhe": "Proj. 3,5% • anterior 3,7%"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Indicadores Antecedentes (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. -0,1% • anterior -0,3%"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso derruba vetos e libera reajustes a servidores",
+      "titulo": "Congresso enfraquece ajuste na votação do Orçamento",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/"
+      "url": "https://www.bomdiamercado.com.br/morning-call/congresso-enfraquece-ajuste-na-votacao-do-orcamento/"
     },
     {
-      "titulo": "Ibovespa volta aos 165 mil com rali em NY e Petrobras",
-      "tema": "Exterior - peso alto",
-      "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-recupera-os-165-mil-pontos-com-maior-apetite-por-risco-e-alta-da-petrobras.ghtml"
+      "titulo": "Ibovespa testa estrangeiro após piora das projeções do BC",
+      "tema": "Juros Brasil - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
     },
     {
-      "titulo": "Orçamento 2027 aprovado com recorde de R$ 68,7 bi em emendas",
-      "tema": "Fiscal - peso médio",
+      "titulo": "BoJ eleva juros a 1,5%, maior nível em 31 anos",
+      "tema": "Juros globais - peso médio",
+      "vies": "Neutro",
+      "url": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-sobem-com-rally-de-wall-st-boj-eleva-juros-ao-maior-nivel-em-31-anos-2157212"
+    },
+    {
+      "titulo": "Futuros de NY recuam com tombo da Micron após balanço",
+      "tema": "Exterior - peso médio",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/18/congresso-aprova-oramento-com-recorde-de-r-687-bilhes-em-emendas-parlamentares.ghtml"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-recuam-com-tombo-da-micron-apos-balanco/"
     },
     {
-      "titulo": "Petróleo sobe 4% com ataques a navios em Ormuz",
-      "tema": "Petróleo - peso médio",
-      "vies": "Neutro",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/17/petroleo-sobe-4percent-com-tensoes-no-oriente-medio.ghtml"
-    },
-    {
-      "titulo": "BC corta PIB de 2027 para 0,7% e eleva inflação a 5,1%",
-      "tema": "Juros - peso médio",
-      "vies": "Neutro",
-      "url": "https://moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
+      "titulo": "Ibovespa sobe 0,87% com Petrobras e Vale; dólar cai 1,72%",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
