@@ -1,40 +1,42 @@
 {
-  "atualizado": "18/12/2026 19:39 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 20:43 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
-  "virada": 166705,
+  "virada": 0,
   "exterior": "Risk On",
   "vix": "17,39 (-14,7%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 1.135 pts",
+  "contexto": "",
   "niveis": [
     {
-      "nome": "Resist. BOVA11 call wall",
-      "valor": 175685,
-      "tipo": "resistencia"
-    },
-    {
       "nome": "Resist. EWZ call wall",
-      "valor": 168690,
+      "valor": 168960,
       "tipo": "resistencia"
-    },
-    {
-      "nome": "Virada BOVA11",
-      "valor": 166705,
-      "tipo": "virada"
-    },
-    {
-      "nome": "Suporte BOVA11 put",
-      "valor": 165350,
-      "tipo": "suporte"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163035,
+      "valor": 163295,
+      "tipo": "suporte"
+    },
+    {
+      "nome": "Resist. BOVA11 call wall",
+      "valor": 152020,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte BOVA11 put",
+      "valor": 152020,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "170.120 - 170.400",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "SPY virada, SPX call, IWM call"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
@@ -45,20 +47,20 @@
     {
       "ticker": "SPY",
       "preco": "727,39",
-      "regime": "Positivo",
-      "detalhe": "Virada 720,15; suporte 700"
+      "regime": "Negativo",
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
       "preco": "677,90",
       "regime": "Positivo",
-      "detalhe": "Virada 666,47; suporte 650"
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
       "preco": "266,81",
       "regime": "Negativo",
-      "detalhe": "Virada 269,88; suporte 260"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -72,62 +74,68 @@
       "hora": "08:30",
       "evento": "BR: Transações correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "Déficit US$ 4,38 bi vs proj. US$ 4,3 bi • IDP US$ 11,3 bi"
+      "detalhe": "-US$ 4,38 bi vs proj. -US$ 4,30 bi • anterior -US$ 3,97 bi"
+    },
+    {
+      "hora": "08:30",
+      "evento": "BR: Investimento Direto no País (nov)",
+      "impacto": "Medio",
+      "detalhe": "US$ 11,27 bi vs proj. US$ 8,3 bi • anterior US$ 9,09 bi"
+    },
+    {
+      "hora": "10:44",
+      "evento": "EUA: Fala de John Williams (Fed NY)",
+      "impacto": "Alto",
+      "detalhe": "Cenário atual implica novas altas de juros; política mais restritiva"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "R$ 253,9 bi, alta real de 6,8%; recorde para o mês"
+      "detalhe": "R$ 253,9 bi (recorde) vs proj. R$ 251,85 bi"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan (final dez)",
+      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
       "impacto": "Medio",
       "detalhe": "56,4 vs proj. 55,7 • anterior 51,5"
     },
     {
       "hora": "14:30",
-      "evento": "BR: Plano Anual de Financiamento 2027 (Tesouro)",
+      "evento": "BR: Tesouro: Plano Anual de Financiamento 2027",
       "impacto": "Medio",
-      "detalhe": "Estoque da dívida: meta de R$ 10,9 tri a R$ 11,5 tri"
-    },
-    {
-      "hora": "18:00",
-      "evento": "EUA: Vencimento recorde de opções (triple witching)",
-      "impacto": "Medio",
-      "detalhe": "US$ 7,6 tri; S&P 500 +1,46%, Nasdaq +1,92% no fechamento"
+      "detalhe": "Dívida pública federal entre R$ 10,9 tri e R$ 11,5 tri em 2027"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso aprova Orçamento 2027 com emendas recorde",
+      "titulo": "LDO 2027 flexibiliza ajuste fiscal e preserva emendas",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/"
+      "url": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/"
     },
     {
-      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa; JPM vê 2027 difícil",
-      "tema": "Fluxo - peso alto",
+      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa após eleições",
+      "tema": "Fluxo estrangeiro - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
     },
     {
-      "titulo": "Bolsas dos EUA sobem pelo 3º dia com tecnologia",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/acoes-nos-eua-sobem-pelo-3o-dia-consecutivo-mas-micron-freia-alta-do-setor-de-chips/"
+      "titulo": "BC do Japão sobe juros ao maior nível em 31 anos",
+      "tema": "Juros globais - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
       "titulo": "Tesouro prevê dívida pública de até R$ 11,5 tri em 2027",
-      "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
+      "tema": "Dívida pública - peso médio",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/"
     },
     {
-      "titulo": "Arrecadação federal sobe 6,8% e bate recorde em novembro",
+      "titulo": "Arrecadação federal cresce 6,8% e bate recorde em novembro",
       "tema": "Fiscal - peso baixo",
-      "vies": "Neutro",
+      "vies": "Alta",
       "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita/"
     }
   ],
