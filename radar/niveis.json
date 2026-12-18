@@ -1,12 +1,12 @@
 {
-  "atualizado": "18/12/2026 18:38 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 19:39 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 166705,
   "exterior": "Risk On",
   "vix": "17,39 (-14,7%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 1.150 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 1.135 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168705,
+      "valor": 168690,
       "tipo": "resistencia"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163050,
+      "valor": 163035,
       "tipo": "suporte"
     }
   ],
@@ -46,19 +46,19 @@
       "ticker": "SPY",
       "preco": "727,39",
       "regime": "Positivo",
-      "detalhe": "Virada 720,10; suporte 700"
+      "detalhe": "Virada 720,15; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "677,90",
       "regime": "Positivo",
-      "detalhe": "Virada 666,42; suporte 650"
+      "detalhe": "Virada 666,47; suporte 650"
     },
     {
       "ticker": "IWM",
       "preco": "266,81",
       "regime": "Negativo",
-      "detalhe": "Virada 269,86; suporte 260"
+      "detalhe": "Virada 269,88; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -70,71 +70,65 @@
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: BC: Transações correntes e IDP (nov)",
+      "evento": "BR: Transações correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "-US$4,4 bi vs proj. -US$4,3 bi • IDP US$11,3 bi vs 8,3 bi"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Transações correntes (3º tri)",
-      "impacto": "Baixo",
-      "detalhe": "-US$361,4 bi vs proj. -US$328 bi • anterior -US$260 bi"
-    },
-    {
-      "hora": "10:44",
-      "evento": "EUA: Williams (Fed NY) fala à CNBC",
-      "impacto": "Medio",
-      "detalhe": "Cenário implica novas altas de juros; política mais restritiva"
+      "detalhe": "Déficit US$ 4,38 bi vs proj. US$ 4,3 bi • IDP US$ 11,3 bi"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "R$ 253,9 bi, alta real de 6,8%, recorde para o mês"
+      "detalhe": "R$ 253,9 bi, alta real de 6,8%; recorde para o mês"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan (dez, final)",
+      "evento": "EUA: Sentimento do consumidor Michigan (final dez)",
       "impacto": "Medio",
-      "detalhe": "56,4 vs proj. 55,7 • anterior 51,5; infl. 1 ano 3,5% vs 3,5%"
+      "detalhe": "56,4 vs proj. 55,7 • anterior 51,5"
     },
     {
       "hora": "14:30",
-      "evento": "BR: Tesouro: Plano Anual de Financiamento 2027",
-      "impacto": "Alto",
-      "detalhe": "Estoque da dívida de R$ 10,9 a 11,5 tri; prazo médio 3,7–4,1 anos"
+      "evento": "BR: Plano Anual de Financiamento 2027 (Tesouro)",
+      "impacto": "Medio",
+      "detalhe": "Estoque da dívida: meta de R$ 10,9 tri a R$ 11,5 tri"
+    },
+    {
+      "hora": "18:00",
+      "evento": "EUA: Vencimento recorde de opções (triple witching)",
+      "impacto": "Medio",
+      "detalhe": "US$ 7,6 tri; S&P 500 +1,46%, Nasdaq +1,92% no fechamento"
     }
   ],
   "noticias": [
     {
-      "titulo": "LDO/Orçamento 2027 com emendas recorde pesa no fiscal",
+      "titulo": "Congresso aprova Orçamento 2027 com emendas recorde",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+      "url": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/"
     },
     {
       "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa; JPM vê 2027 difícil",
-      "tema": "Fluxo - peso médio",
+      "tema": "Fluxo - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
     },
     {
-      "titulo": "PAF: Tesouro prevê dívida de até R$ 11,5 tri em 2027",
+      "titulo": "Bolsas dos EUA sobem pelo 3º dia com tecnologia",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/acoes-nos-eua-sobem-pelo-3o-dia-consecutivo-mas-micron-freia-alta-do-setor-de-chips/"
+    },
+    {
+      "titulo": "Tesouro prevê dívida pública de até R$ 11,5 tri em 2027",
       "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
+      "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/"
     },
     {
-      "titulo": "Arrecadação federal cresce 6,8% em novembro, recorde",
+      "titulo": "Arrecadação federal sobe 6,8% e bate recorde em novembro",
       "tema": "Fiscal - peso baixo",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita/"
-    },
-    {
-      "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
-      "tema": "Juros globais - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
+      "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
