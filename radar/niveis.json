@@ -1,12 +1,12 @@
 {
-  "atualizado": "18/12/2026 11:29 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 12:30 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
-  "virada": 167945,
-  "exterior": "Risk Off",
-  "vix": "20,32 (-0,3%)",
-  "eua_gamma": "Negativo",
+  "virada": 167635,
+  "exterior": "Risk On",
+  "vix": "19,13 (-6,1%)",
+  "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 875 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 410 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,12 +15,12 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168370,
+      "valor": 169040,
       "tipo": "resistencia"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 167945,
+      "valor": 167635,
       "tipo": "virada"
     },
     {
@@ -30,52 +30,46 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157080,
+      "valor": 157705,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "167.120 - 167.465",
-      "tipo": "Resistencia",
-      "ativos": "4 ativos",
-      "detalhe": "SPY virada, QQQ virada, SPY call, SPX call, IWM call"
-    },
-    {
-      "faixa": "162.505 - 162.715",
+      "faixa": "166.740 - 167.210",
       "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "QQQ call, SPY put, SPX put"
+      "detalhe": "QQQ call, SPX virada, SPY put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.196,60",
-      "regime": "Negativo",
-      "detalhe": "Virada 8.002; abaixo = risco de movimento forte"
+      "preco": "7.255,09",
+      "regime": "Positivo",
+      "detalhe": "Virada 7.245; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "719,14",
-      "regime": "Negativo",
-      "detalhe": "Virada 720,85; suporte 700"
+      "preco": "722,09",
+      "regime": "Positivo",
+      "detalhe": "Virada 718,82; suporte 720"
     },
     {
       "ticker": "QQQ",
-      "preco": "667,39",
-      "regime": "Negativo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "preco": "670,06",
+      "regime": "Positivo",
+      "detalhe": "Virada 663,36; suporte 660"
     },
     {
       "ticker": "IWM",
-      "preco": "264,92",
+      "preco": "266,95",
       "regime": "Negativo",
-      "detalhe": "Virada 273,10; suporte 260"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,60",
+      "preco": "29,51",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
@@ -83,39 +77,39 @@
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Transações correntes (nov) e IDP – BC",
+      "evento": "BR: Transações correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "-US$4,4 bi vs proj. -US$4,3 bi • IDP US$11,3 bi vs 8,3 bi"
+      "detalhe": "-US$ 4,38 bi vs proj. -4,30 bi • anterior -3,97 bi"
     },
     {
-      "hora": "10:44",
-      "evento": "EUA: John Williams (Fed) – entrevista à CNBC",
-      "impacto": "Alto",
-      "detalhe": "Vê cenário de novas altas de juros; demanda pressiona inflação"
+      "hora": "08:30",
+      "evento": "BR: Investimento Direto no País (nov)",
+      "impacto": "Medio",
+      "detalhe": "US$ 11,27 bi vs proj. 8,75 bi • anterior 9,09 bi"
+    },
+    {
+      "hora": "09:30",
+      "evento": "BR: Galípolo (BC) em audiência com a S&P Global",
+      "impacto": "Baixo",
+      "detalhe": "Agenda fechada, sem falas divulgadas"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "R$253,9 bi, alta real de 6,8% • recorde para o mês"
+      "detalhe": "R$ 253,9 bi, +6,8% real a/a, recorde para o mês"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Confiança do consumidor Michigan final (dez)",
+      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
       "impacto": "Medio",
-      "detalhe": "Prévia 55,7 • anterior 51,5 • expect. inflação proj. 3,5%"
-    },
-    {
-      "hora": "13:00",
-      "evento": "EUA: Michelle Bowman (Fed) discursa",
-      "impacto": "Baixo",
-      "detalhe": "Tema: supervisão e regulação"
+      "detalhe": "56,4 vs proj. 55,7 • prévia 55,7"
     },
     {
       "hora": "14:30",
-      "evento": "BR: Tesouro apresenta PAF 2027 (coletiva às 15h)",
-      "impacto": "Alto",
-      "detalhe": "Cronograma de emissões da dívida em 2027"
+      "evento": "BR: Tesouro apresenta o PAF 2027",
+      "impacto": "Medio",
+      "detalhe": "Plano e cronograma de emissões; coletiva às 15h"
     }
   ],
   "noticias": [
@@ -126,10 +120,10 @@
       "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
     },
     {
-      "titulo": "Mercado de olho no PAF 2027 do Tesouro; temor com IA lá fora",
-      "tema": "Fiscal - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-fica-perto-da-estabilidade-com-foco-em-plano-do-tesouro-para-2027/"
+      "titulo": "Williams/Fed: cenário implica novas altas de juros nos EUA",
+      "tema": "Juros EUA - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     },
     {
       "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
@@ -138,16 +132,16 @@
       "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
-      "titulo": "Déficit em conta corrente de US$ 4,4 bi em novembro",
-      "tema": "Câmbio - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
+      "titulo": "Fim do subsídio ao diesel: impacto em Petrobras e pares",
+      "tema": "Petrobras - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/fim-do-subsidio-ao-diesel-quem-poderia-ganhar-e-perder-com-a-decisao-do-governo/"
     },
     {
-      "titulo": "Núcleo da inflação do Japão dispara em novembro",
-      "tema": "Juros globais - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/nucleo-da-inflacao-ao-consumidor-do-japao-dispara-em-novembro/"
+      "titulo": "Déficit externo de US$ 4,4 bi em nov; IDP supera projeção",
+      "tema": "Câmbio - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
