@@ -1,12 +1,12 @@
 {
-  "atualizado": "18/12/2026 14:33 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 15:34 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
-  "virada": 167635,
+  "virada": 166705,
   "exterior": "Risk On",
-  "vix": "17,89 (-12,2%)",
-  "eua_gamma": "Negativo",
+  "vix": "18,12 (-11,1%)",
+  "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 240 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 835 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,12 +15,12 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168810,
+      "valor": 168755,
       "tipo": "resistencia"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 167635,
+      "valor": 166705,
       "tipo": "virada"
     },
     {
@@ -30,118 +30,118 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163150,
+      "valor": 163100,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.795 - 169.275",
+      "faixa": "169.475 - 170.055",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "IWM call, EWZ call, QQQ call"
+      "detalhe": "SPY virada, SPX call, IWM call"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.310,52",
-      "regime": "Negativo",
-      "detalhe": "Virada 8.362; abaixo = risco de movimento forte"
+      "preco": "7.296,80",
+      "regime": "Positivo",
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "727,79",
-      "regime": "Positivo",
-      "detalhe": "Virada 718,48; suporte 700"
+      "preco": "726,40",
+      "regime": "Negativo",
+      "detalhe": "Virada 737,29; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "676,29",
+      "preco": "676,00",
       "regime": "Positivo",
-      "detalhe": "Virada 663,72; suporte 670"
+      "detalhe": "Virada 664,48; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "267,77",
+      "preco": "266,92",
       "regime": "Negativo",
-      "detalhe": "Virada 284,00; suporte 260"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,67",
+      "preco": "29,62",
       "regime": "Negativo",
-      "detalhe": "Virada 30,73; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 30,66; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Transações correntes e IDP (nov)",
+      "evento": "BR: Transações correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "-US$ 4,38 bi vs proj. -US$ 4,30 bi • IDP US$ 11,27 bi"
+      "detalhe": "-US$4,38 bi vs proj. -US$4,30 bi • anterior -US$3,97 bi"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Transações correntes (3º tri)",
-      "impacto": "Baixo",
-      "detalhe": "Proj. -US$ 328 bi • anterior -US$ 246 bi"
+      "hora": "08:30",
+      "evento": "BR: Investimento direto no país (nov)",
+      "impacto": "Medio",
+      "detalhe": "US$11,27 bi vs proj. US$8,75 bi • anterior US$9,09 bi"
     },
     {
       "hora": "10:44",
-      "evento": "EUA: Williams (Fed) fala à CNBC",
+      "evento": "EUA: John Williams (Fed) em entrevista à CNBC",
       "impacto": "Medio",
-      "detalhe": "Vê novas altas de juros; política precisa ser mais restritiva"
+      "detalhe": "Demanda pressiona a inflação; vê PIB dos EUA +2,5% em 2027"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
-      "impacto": "Medio",
-      "detalhe": "R$ 253,9 bi, alta real de 6,8%, recorde para o mês"
+      "impacto": "Baixo",
+      "detalhe": "R$253,9 bi, alta real de 6,8%; recorde para o mês"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Michigan: expectativa de inflação 1 ano (dez)",
+      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
       "impacto": "Medio",
-      "detalhe": "Proj. 3,5% • anterior 3,7%"
+      "detalhe": "56,4 vs proj. 55,7 • anterior 51,5; inflação 1 ano 3,5%"
     },
     {
       "hora": "14:30",
-      "evento": "BR: Tesouro apresenta PAF 2027",
+      "evento": "BR: Tesouro apresenta o PAF 2027",
       "impacto": "Medio",
-      "detalhe": "Plano de financiamento da dívida; coletiva às 15h"
+      "detalhe": "DPF de R$10,9 a 11,5 tri; prazo médio de 3,7 a 4,1 anos"
     }
   ],
   "noticias": [
     {
-      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa; JPM vê 2027 difícil",
+      "titulo": "Estrangeiros tiram R$25,5 bi da Bolsa; JPM vê 2027 difícil",
       "tema": "Fluxo - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
     },
     {
-      "titulo": "BC reduz projeção do PIB de 2027 pela metade",
-      "tema": "Atividade - peso médio",
+      "titulo": "IFI: dívida bruta irá a 109,7% do PIB em 2037",
+      "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://br.advfn.com/jornal/2026/12/banco-central-reduz-projecao-do-pib-de-2027-pela-metade-risco-de-recessao-chega-no-radar"
+      "url": "https://www.estadao.com.br/economia/ifi-pacote-fiscal-melhora-primario-divida-pib/"
     },
     {
-      "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
+      "titulo": "Michigan sobe a 56,4; expectativa de inflação cai a 3,5%",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://br.investing.com/news/economic-indicators/confianca-do-consumidor-nos-eua-melhora-em-dezembro-2157723"
+    },
+    {
+      "titulo": "BoJ eleva juros a 1,5%, maior nível em 31 anos",
       "tema": "Juros globais - peso médio",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
-      "titulo": "Déficit em conta de US$ 4,4 bi; IDP forte de US$ 11,3 bi",
-      "tema": "Câmbio - peso médio",
+      "titulo": "Déficit externo de US$4,4 bi; IDP de US$11,3 bi em nov.",
+      "tema": "Câmbio - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
-    },
-    {
-      "titulo": "Salário mínimo será de R$ 1.743 em 2027, alta de 7,52%",
-      "tema": "Fiscal - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/brasil/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro-com-alta-de-752/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
