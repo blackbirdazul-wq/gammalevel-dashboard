@@ -1,12 +1,12 @@
 {
-  "atualizado": "18/12/2026 12:30 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 13:31 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 167635,
   "exterior": "Risk On",
-  "vix": "19,13 (-6,1%)",
+  "vix": "18,23 (-10,5%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 410 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 435 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169040,
+      "valor": 169205,
       "tipo": "resistencia"
     },
     {
@@ -30,48 +30,41 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157705,
+      "valor": 163530,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "166.740 - 167.210",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ call, SPX virada, SPY put"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.255,09",
+      "preco": "7.295,23",
       "regime": "Positivo",
-      "detalhe": "Virada 7.245; suporte 7.000"
+      "detalhe": "Virada 7.221; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "722,09",
-      "regime": "Positivo",
-      "detalhe": "Virada 718,82; suporte 720"
+      "preco": "726,22",
+      "regime": "Negativo",
+      "detalhe": "Virada 737,00; suporte 680"
     },
     {
       "ticker": "QQQ",
-      "preco": "670,06",
+      "preco": "674,08",
       "regime": "Positivo",
-      "detalhe": "Virada 663,36; suporte 660"
+      "detalhe": "Virada 668,00; suporte 620"
     },
     {
       "ticker": "IWM",
-      "preco": "266,95",
+      "preco": "267,52",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 284,00; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,51",
+      "preco": "29,63",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 30,70; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -79,66 +72,66 @@
       "hora": "08:30",
       "evento": "BR: Transações correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "-US$ 4,38 bi vs proj. -4,30 bi • anterior -3,97 bi"
+      "detalhe": "-US$ 4,375 bi vs proj. -US$ 4,3 bi • anterior -US$ 3,97 bi"
     },
     {
       "hora": "08:30",
-      "evento": "BR: Investimento Direto no País (nov)",
+      "evento": "BR: Investimento direto no país (nov)",
       "impacto": "Medio",
-      "detalhe": "US$ 11,27 bi vs proj. 8,75 bi • anterior 9,09 bi"
+      "detalhe": "US$ 11,27 bi vs proj. US$ 8,3 bi • anterior US$ 9,09 bi"
     },
     {
       "hora": "09:30",
       "evento": "BR: Galípolo (BC) em audiência com a S&P Global",
       "impacto": "Baixo",
-      "detalhe": "Agenda fechada, sem falas divulgadas"
+      "detalhe": "Audiência sem fala pública prevista"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "R$ 253,9 bi, +6,8% real a/a, recorde para o mês"
+      "detalhe": "R$ 253,9 bi, alta real de 6,8%, recorde para o mês"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
+      "evento": "EUA: Confiança do consumidor Michigan (dez, final)",
       "impacto": "Medio",
-      "detalhe": "56,4 vs proj. 55,7 • prévia 55,7"
+      "detalhe": "Prévia 55,7 • anterior 51,5"
     },
     {
       "hora": "14:30",
       "evento": "BR: Tesouro apresenta o PAF 2027",
       "impacto": "Medio",
-      "detalhe": "Plano e cronograma de emissões; coletiva às 15h"
+      "detalhe": "Plano Anual de Financiamento; coletiva às 15h"
     }
   ],
   "noticias": [
     {
-      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa; JPM vê 2027 difícil",
-      "tema": "Fluxo - peso alto",
+      "titulo": "Orçamento de 2027 afrouxa ajuste fiscal e pesa na Bolsa",
+      "tema": "Fiscal - peso alto",
+      "vies": "Baixa",
+      "url": "https://moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/"
+    },
+    {
+      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa após eleições",
+      "tema": "Fluxo estrangeiro - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
     },
     {
-      "titulo": "Williams/Fed: cenário implica novas altas de juros nos EUA",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
-    },
-    {
       "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
       "tema": "Juros globais - peso médio",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
-      "titulo": "Fim do subsídio ao diesel: impacto em Petrobras e pares",
-      "tema": "Petrobras - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/fim-do-subsidio-ao-diesel-quem-poderia-ganhar-e-perder-com-a-decisao-do-governo/"
+      "titulo": "Wall St mista no triple witching; Nasdaq cai com Micron",
+      "tema": "Exterior - peso médio",
+      "vies": "Neutro",
+      "url": "https://moneytimes.com.br/wall-street-abertura-18-12-26-lils/"
     },
     {
-      "titulo": "Déficit externo de US$ 4,4 bi em nov; IDP supera projeção",
+      "titulo": "Déficit externo de US$ 4,4 bi; IDP acima do esperado",
       "tema": "Câmbio - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
