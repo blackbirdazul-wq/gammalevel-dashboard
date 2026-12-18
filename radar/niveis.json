@@ -1,16 +1,16 @@
 {
-  "atualizado": "18/12/2026 08:26 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 09:27 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 168510,
   "exterior": "Risk Off",
-  "vix": "20,86 (+2,4%)",
+  "vix": "20,75 (+1,8%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 385 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 670 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169430,
+      "valor": 169145,
       "tipo": "resistencia"
     },
     {
@@ -30,22 +30,16 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163750,
+      "valor": 163475,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "165.005 - 165.570",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ virada, BOVA11 put, IWM put"
-    },
-    {
-      "faixa": "163.530 - 163.750",
+      "faixa": "163.255 - 163.475",
       "tipo": "Suporte",
       "ativos": "4 ativos",
-      "detalhe": "EWZ put, QQQ put, SPY call, SPX put"
+      "detalhe": "EWZ put, QQQ put, SPY put, SPX put"
     }
   ],
   "exterior_lista": [
@@ -53,13 +47,13 @@
       "ticker": "SPX",
       "preco": "7.196,60",
       "regime": "Negativo",
-      "detalhe": "Virada 8.362; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.002; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "719,14",
       "regime": "Negativo",
-      "detalhe": "Virada 737,00; suporte 680"
+      "detalhe": "Virada 720,85; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -83,25 +77,25 @@
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: BC: Setor externo / Transações correntes (nov)",
+      "evento": "BR: Transações correntes e IDP (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. -US$ 4,30 bi • anterior -US$ 3,97 bi"
+      "detalhe": "-US$4,38 bi vs proj. -US$4,30 bi • IDP US$11,27 bi vs 8,3"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Transações correntes (3º tri)",
+      "hora": "09:30",
+      "evento": "BR: Galípolo (BC) em audiência com a S&P Global Ratings",
       "impacto": "Baixo",
-      "detalhe": "Proj. -US$ 328,0 bi • anterior -US$ 246,0 bi"
+      "detalhe": "Agenda do presidente do BC; sem divulgação prevista"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "Sem projeção publicada"
+      "detalhe": "Dado fiscal de novembro"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
+      "evento": "EUA: Sentimento do consumidor Michigan (dez, final)",
       "impacto": "Medio",
       "detalhe": "Proj. 55,7 • anterior 51,5"
     },
@@ -115,16 +109,10 @@
       "hora": "14:30",
       "evento": "BR: Tesouro apresenta Plano Anual de Financiamento 2027",
       "impacto": "Medio",
-      "detalhe": "Coletiva do Tesouro às 15h"
+      "detalhe": "Coletiva às 15h; cronograma de emissões"
     }
   ],
   "noticias": [
-    {
-      "titulo": "Congresso aprova Orçamento 2027 com R$ 68,7 bi em emendas",
-      "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes-fets/"
-    },
     {
       "titulo": "Futuros de NY caem após projeção da Micron decepcionar",
       "tema": "Exterior - peso alto",
@@ -138,16 +126,22 @@
       "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
-      "titulo": "Petróleo e minério de ferro recuam pela manhã",
+      "titulo": "Déficit externo de US$4,4 bi em nov; IDP acima do previsto",
+      "tema": "Câmbio - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/"
+    },
+    {
+      "titulo": "Petróleo e minério recuam; Ibovespa futuro abre em baixa",
       "tema": "Commodities - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     },
     {
-      "titulo": "Ibovespa ensaia reação e dólar futuro sofre forte queda",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-18122026/"
+      "titulo": "Orçamento 2027 em votação e vencimento de opções na B3",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-18-12-2026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
