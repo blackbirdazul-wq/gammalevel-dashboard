@@ -1,13 +1,18 @@
 {
-  "atualizado": "18/12/2026 06:24 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 07:25 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 168510,
   "exterior": "Risk Off",
-  "vix": "21,03 (+3,2%)",
+  "vix": "20,87 (+2,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 375 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 380 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 169435,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Virada BOVA11",
       "valor": 168510,
@@ -24,28 +29,23 @@
       "tipo": "suporte"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 164725,
-      "tipo": "resistencia"
-    },
-    {
       "nome": "Suporte EWZ put",
-      "valor": 153365,
+      "valor": 163755,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.185 - 168.535",
+      "faixa": "168.210 - 168.530",
       "tipo": "Pivo",
-      "ativos": "5 ativos",
-      "detalhe": "SPY virada, BOVA11 virada, BOVA11 call, SPY call, QQQ virada, SPX call, IWM call"
+      "ativos": "4 ativos",
+      "detalhe": "SPY virada, BOVA11 virada, BOVA11 call, SPY call, QQQ virada, SPX call"
     },
     {
-      "faixa": "163.540 - 163.755",
+      "faixa": "163.535 - 163.755",
       "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ call, SPY put, SPX put"
+      "ativos": "4 ativos",
+      "detalhe": "EWZ put, QQQ call, SPY put, SPX put"
     }
   ],
   "exterior_lista": [
@@ -71,83 +71,83 @@
       "ticker": "IWM",
       "preco": "264,92",
       "regime": "Negativo",
-      "detalhe": "Virada 273,10; suporte 260"
+      "detalhe": "Virada 284,00; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "29,60",
       "regime": "Negativo",
-      "detalhe": "Virada 31,00; suporte 27; resistência 29"
+      "detalhe": "Virada 30,77; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Investimento Estrangeiro Direto (nov)",
+      "evento": "BR: Transações correntes (nov) – BC",
       "impacto": "Medio",
-      "detalhe": "Proj. US$ 8,75 bi • anterior US$ 9,09 bi"
+      "detalhe": "Proj. déficit US$ 4,3 bi • anterior déficit US$ 3,97 bi"
     },
     {
       "hora": "08:30",
-      "evento": "BR: Transações Correntes (nov)",
-      "impacto": "Medio",
-      "detalhe": "Proj. -US$ 4,30 bi • anterior -US$ 3,97 bi"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Transações Correntes (3º tri)",
+      "evento": "BR: Investimento estrangeiro direto (nov) – BC",
       "impacto": "Baixo",
-      "detalhe": "Proj. -US$ 328,0 bi • anterior -US$ 246,0 bi"
+      "detalhe": "Proj. US$ 8,75 bi • anterior US$ 9,09 bi"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan (dez, final)",
+      "hora": "09:30",
+      "evento": "BR: Galípolo (BC) em audiência com a S&P Global Ratings",
       "impacto": "Medio",
-      "detalhe": "Proj. 55,7 • anterior 51,5"
+      "detalhe": "Agenda do presidente do BC; sem falas divulgadas ainda"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Expectativa de inflação 1 ano Michigan (dez)",
+      "hora": "11:00",
+      "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. 3,5% • anterior 3,7%"
+      "detalhe": "Divulgação da Receita; sem projeção publicada nas fontes"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Indicadores Antecedentes (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Proj. -0,1% • anterior -0,3%"
+      "evento": "EUA: Confiança do consumidor Michigan (dez, final)",
+      "impacto": "Medio",
+      "detalhe": "Proj. 55,7 • prévia 55,7; + expectativas de inflação"
+    },
+    {
+      "hora": "14:30",
+      "evento": "BR: Tesouro apresenta Plano Anual de Financiamento 2027",
+      "impacto": "Medio",
+      "detalhe": "Metas de dívida e emissões para 2027"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso enfraquece ajuste na votação do Orçamento",
+      "titulo": "Congresso derruba vetos e restabelece reajustes a servidores",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.bomdiamercado.com.br/morning-call/congresso-enfraquece-ajuste-na-votacao-do-orcamento/"
+      "url": "https://www.moneytimes.com.br/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores-fets/"
     },
     {
-      "titulo": "Ibovespa testa estrangeiro após piora das projeções do BC",
-      "tema": "Juros Brasil - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
-    },
-    {
-      "titulo": "BoJ eleva juros a 1,5%, maior nível em 31 anos",
-      "tema": "Juros globais - peso médio",
-      "vies": "Neutro",
-      "url": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-sobem-com-rally-de-wall-st-boj-eleva-juros-ao-maior-nivel-em-31-anos-2157212"
-    },
-    {
-      "titulo": "Futuros de NY recuam com tombo da Micron após balanço",
+      "titulo": "Futuros de NY caem após projeção da Micron decepcionar",
       "tema": "Exterior - peso médio",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-recuam-com-tombo-da-micron-apos-balanco/"
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/"
     },
     {
-      "titulo": "Ibovespa sobe 0,87% com Petrobras e Vale; dólar cai 1,72%",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/"
+      "titulo": "Petróleo recua hoje, mas caminha para alta semanal de 5%",
+      "tema": "Petróleo - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/mesmo-em-queda-nesta-sexta-petroleo-caminha-para-alta-semanal-de-5-fets/"
+    },
+    {
+      "titulo": "BoJ eleva juros a 1,5%; Ásia fecha em alta moderada",
+      "tema": "Juros globais - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-mas-projecoes-da-micron-limitam-ganhos-fets/"
+    },
+    {
+      "titulo": "Trump se diz decepcionado com Warsh e cobra juro menor",
+      "tema": "Juros EUA - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-divida-fets/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
