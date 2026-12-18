@@ -1,21 +1,21 @@
 {
-  "atualizado": "18/12/2026 00:23 (OI do pregao 16/12)",
+  "atualizado": "18/12/2026 01:24 (OI do pregao 16/12)",
   "pregao": "16/12/2026",
   "virada": 0,
   "exterior": "Neutro",
   "vix": "20,38 (-14,3%)",
-  "eua_gamma": "Positivo",
+  "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169435,
+      "valor": 169440,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163755,
+      "valor": 163760,
       "tipo": "suporte"
     },
     {
@@ -31,18 +31,18 @@
   ],
   "confluencias": [
     {
-      "faixa": "163.535 - 163.755",
+      "faixa": "163.540 - 163.760",
       "tipo": "Suporte",
       "ativos": "4 ativos",
-      "detalhe": "EWZ put, QQQ put, SPY call, SPX put"
+      "detalhe": "EWZ put, QQQ call, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.196,60",
-      "regime": "Positivo",
-      "detalhe": "Virada 7.175; suporte 7.000"
+      "regime": "Negativo",
+      "detalhe": "Virada 8.002; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -53,14 +53,14 @@
     {
       "ticker": "QQQ",
       "preco": "667,39",
-      "regime": "Positivo",
-      "detalhe": "Virada 652,38; suporte 650"
+      "regime": "Negativo",
+      "detalhe": "Virada 668,26; suporte 620"
     },
     {
       "ticker": "IWM",
       "preco": "264,92",
       "regime": "Negativo",
-      "detalhe": "Virada 273,01; suporte 260"
+      "detalhe": "Virada 284,32; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -71,72 +71,66 @@
   ],
   "agenda": [
     {
-      "hora": "08:00",
-      "evento": "BR: BC – Relatório de Política Monetária (4º tri)",
-      "impacto": "Alto",
-      "detalhe": "IPCA 12m a 6,05% em fev; Selic 13,75% até ago/27; PIB 27 0,7%"
+      "hora": "08:30",
+      "evento": "BR: Transações correntes (nov) – BC",
+      "impacto": "Medio",
+      "detalhe": "Proj. -US$ 4,3 bi • anterior -US$ 3,97 bi"
+    },
+    {
+      "hora": "08:30",
+      "evento": "BR: Investimento direto no país (nov) – BC",
+      "impacto": "Medio",
+      "detalhe": "Proj. US$ 8,3 bi • anterior US$ 9,09 bi"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego",
-      "impacto": "Medio",
-      "detalhe": "181 mil vs proj. 195 mil • anterior 195 mil"
+      "evento": "EUA: Transações correntes (3º tri)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. -US$ 328 bi • anterior -US$ 246 bi"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Índice de atividade Fed Filadélfia (dez)",
+      "hora": "12:00",
+      "evento": "EUA: Confiança do consumidor Michigan (dez, final)",
       "impacto": "Medio",
-      "detalhe": "2,3 vs proj. 12,3 • anterior 6,3"
+      "detalhe": "Proj. 55,7 (prévia) • anterior 51,5"
     },
     {
-      "hora": "11:00",
-      "evento": "BR: Coletiva de Galípolo sobre o RPM",
-      "impacto": "Alto",
-      "detalhe": "Pacote fiscal na direção certa, mas ajuste é muito difícil"
-    },
-    {
-      "hora": "16:41",
-      "evento": "BR: Comissão vota Orçamento 2027",
+      "hora": "18:00",
+      "evento": "EUA: Vencimento trimestral e rebalanceamento S&P 500",
       "impacto": "Medio",
-      "detalhe": "Aprovado: superávit R$ 43,8 bi e R$ 68,7 bi em emendas"
-    },
-    {
-      "hora": "18:05",
-      "evento": "EUA: Micron – balanço 1º tri fiscal (após fechamento)",
-      "impacto": "Medio",
-      "detalhe": "LPA US$ 39,93 vs proj. 38,34; ação cai ~6% no after"
+      "detalhe": "Triple witching; rebalanceamento no fechamento de NY"
     }
   ],
   "noticias": [
     {
-      "titulo": "S&P 500 e Nasdaq sobem 2% com chips e Lutnick no foco",
-      "tema": "Exterior - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/"
-    },
-    {
-      "titulo": "BC vê Selic em 13,75% pelo menos até agosto de 2027",
-      "tema": "Juros BR - peso alto",
+      "titulo": "Congresso derruba vetos e libera reajustes a servidores",
+      "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/"
+      "url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/"
     },
     {
-      "titulo": "Ibovespa sobe 0,87% com Petrobras e petróleo em alta de 4%",
-      "tema": "Petróleo - peso médio",
+      "titulo": "Ibovespa volta aos 165 mil com rali em NY e Petrobras",
+      "tema": "Exterior - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-recupera-os-165-mil-pontos-com-maior-apetite-por-risco-e-alta-da-petrobras.ghtml"
     },
     {
-      "titulo": "Dólar cai 1,72%, a R$ 5,677",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
-    },
-    {
-      "titulo": "Comissão aprova Orçamento 2027 com superávit de R$ 43,8 bi",
+      "titulo": "Orçamento 2027 aprovado com recorde de R$ 68,7 bi em emendas",
       "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/18/congresso-aprova-oramento-com-recorde-de-r-687-bilhes-em-emendas-parlamentares.ghtml"
+    },
+    {
+      "titulo": "Petróleo sobe 4% com ataques a navios em Ormuz",
+      "tema": "Petróleo - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/17/petroleo-sobe-4percent-com-tensoes-no-oriente-medio.ghtml"
+    },
+    {
+      "titulo": "BC corta PIB de 2027 para 0,7% e eleva inflação a 5,1%",
+      "tema": "Juros - peso médio",
+      "vies": "Neutro",
+      "url": "https://moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
