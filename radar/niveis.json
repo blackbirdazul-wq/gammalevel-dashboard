@@ -1,16 +1,16 @@
 {
-  "atualizado": "18/12/2026 07:25 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 08:26 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 168510,
   "exterior": "Risk Off",
-  "vix": "20,87 (+2,4%)",
+  "vix": "20,86 (+2,4%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma negativo, abaixo da virada, faltam 380 pts",
+  "contexto": "Gamma negativo, abaixo da virada, faltam 385 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169435,
+      "valor": 169430,
       "tipo": "resistencia"
     },
     {
@@ -30,22 +30,22 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163755,
+      "valor": 163750,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "168.210 - 168.530",
-      "tipo": "Pivo",
-      "ativos": "4 ativos",
-      "detalhe": "SPY virada, BOVA11 virada, BOVA11 call, SPY call, QQQ virada, SPX call"
+      "faixa": "165.005 - 165.570",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "QQQ virada, BOVA11 put, IWM put"
     },
     {
-      "faixa": "163.535 - 163.755",
+      "faixa": "163.530 - 163.750",
       "tipo": "Suporte",
       "ativos": "4 ativos",
-      "detalhe": "EWZ put, QQQ call, SPY put, SPX put"
+      "detalhe": "EWZ put, QQQ put, SPY call, SPX put"
     }
   ],
   "exterior_lista": [
@@ -53,25 +53,25 @@
       "ticker": "SPX",
       "preco": "7.196,60",
       "regime": "Negativo",
-      "detalhe": "Virada 8.002; abaixo = risco de movimento forte"
+      "detalhe": "Virada 8.362; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "719,14",
       "regime": "Negativo",
-      "detalhe": "Virada 720,85; suporte 700"
+      "detalhe": "Virada 737,00; suporte 680"
     },
     {
       "ticker": "QQQ",
       "preco": "667,39",
-      "regime": "Negativo",
-      "detalhe": "Virada 668,00; suporte 620"
+      "regime": "Positivo",
+      "detalhe": "Virada 657,24; suporte 650"
     },
     {
       "ticker": "IWM",
       "preco": "264,92",
       "regime": "Negativo",
-      "detalhe": "Virada 284,00; suporte 260"
+      "detalhe": "Virada 273,10; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -83,71 +83,71 @@
   "agenda": [
     {
       "hora": "08:30",
-      "evento": "BR: Transações correntes (nov) – BC",
+      "evento": "BR: BC: Setor externo / Transações correntes (nov)",
       "impacto": "Medio",
-      "detalhe": "Proj. déficit US$ 4,3 bi • anterior déficit US$ 3,97 bi"
+      "detalhe": "Proj. -US$ 4,30 bi • anterior -US$ 3,97 bi"
     },
     {
-      "hora": "08:30",
-      "evento": "BR: Investimento estrangeiro direto (nov) – BC",
+      "hora": "10:30",
+      "evento": "EUA: Transações correntes (3º tri)",
       "impacto": "Baixo",
-      "detalhe": "Proj. US$ 8,75 bi • anterior US$ 9,09 bi"
-    },
-    {
-      "hora": "09:30",
-      "evento": "BR: Galípolo (BC) em audiência com a S&P Global Ratings",
-      "impacto": "Medio",
-      "detalhe": "Agenda do presidente do BC; sem falas divulgadas ainda"
+      "detalhe": "Proj. -US$ 328,0 bi • anterior -US$ 246,0 bi"
     },
     {
       "hora": "11:00",
       "evento": "BR: Arrecadação federal (nov)",
       "impacto": "Medio",
-      "detalhe": "Divulgação da Receita; sem projeção publicada nas fontes"
+      "detalhe": "Sem projeção publicada"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Confiança do consumidor Michigan (dez, final)",
+      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
       "impacto": "Medio",
-      "detalhe": "Proj. 55,7 • prévia 55,7; + expectativas de inflação"
+      "detalhe": "Proj. 55,7 • anterior 51,5"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Expectativa de inflação 1 ano Michigan (dez)",
+      "impacto": "Medio",
+      "detalhe": "Proj. 3,5% • anterior 3,7%"
     },
     {
       "hora": "14:30",
       "evento": "BR: Tesouro apresenta Plano Anual de Financiamento 2027",
       "impacto": "Medio",
-      "detalhe": "Metas de dívida e emissões para 2027"
+      "detalhe": "Coletiva do Tesouro às 15h"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso derruba vetos e restabelece reajustes a servidores",
+      "titulo": "Congresso aprova Orçamento 2027 com R$ 68,7 bi em emendas",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores-fets/"
+      "url": "https://www.moneytimes.com.br/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes-fets/"
     },
     {
       "titulo": "Futuros de NY caem após projeção da Micron decepcionar",
-      "tema": "Exterior - peso médio",
+      "tema": "Exterior - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/"
     },
     {
-      "titulo": "Petróleo recua hoje, mas caminha para alta semanal de 5%",
-      "tema": "Petróleo - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/mesmo-em-queda-nesta-sexta-petroleo-caminha-para-alta-semanal-de-5-fets/"
-    },
-    {
-      "titulo": "BoJ eleva juros a 1,5%; Ásia fecha em alta moderada",
+      "titulo": "BC do Japão eleva juros ao maior nível em 31 anos",
       "tema": "Juros globais - peso médio",
       "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-mas-projecoes-da-micron-limitam-ganhos-fets/"
+      "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
     },
     {
-      "titulo": "Trump se diz decepcionado com Warsh e cobra juro menor",
-      "tema": "Juros EUA - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-divida-fets/"
+      "titulo": "Petróleo e minério de ferro recuam pela manhã",
+      "tema": "Commodities - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    },
+    {
+      "titulo": "Ibovespa ensaia reação e dólar futuro sofre forte queda",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-18122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
