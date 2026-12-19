@@ -1,5 +1,5 @@
 {
-  "atualizado": "19/12/2026 15:04 (OI do pregao 17/12)",
+  "atualizado": "19/12/2026 16:06 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -35,7 +35,7 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "detalhe": "Virada 7.264; suporte 7.000"
     },
     {
       "ticker": "SPY",
@@ -53,7 +53,7 @@
       "ticker": "IWM",
       "preco": "266,81",
       "regime": "Negativo",
-      "detalhe": "Virada 284,00; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -67,51 +67,45 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "Expectativas de IPCA e Selic após ata do Copom"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Expectativas de IPCA, Selic e câmbio após RPM e ata do Copom"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Sem projeção divulgada; EUA sem indicadores no dia"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso aprova pacote de benesses e piora fiscal de 2027",
+      "titulo": "LDO 2027 com emendas recorde reacende risco fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     },
     {
-      "titulo": "Mercado precifica mais altas de juros do Fed em 2027",
-      "tema": "Juros EUA - peso alto",
+      "titulo": "Estrangeiros tiram US$ 2,7 bi da bolsa em novembro",
+      "tema": "Fluxo - peso médio",
       "vies": "Baixa",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/correcao-nos-eua-e-pacote-fiscal-puxam-bolsa-para-baixo-em-dezembro/"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
     },
     {
-      "titulo": "Brent passa de US$ 90 e Petrobras segura o Ibovespa",
+      "titulo": "Petrobras sobe com Brent a US$ 90 e segura o Ibovespa",
       "tema": "Petróleo - peso médio",
       "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+    },
+    {
+      "titulo": "PAF 2027: dívida pública pode chegar a R$ 11,5 tri",
+      "tema": "Dívida pública - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-fica-perto-da-estabilidade-com-foco-em-plano-do-tesouro-para-2027/"
+    },
+    {
+      "titulo": "Vale pressiona e bancos sobem em dia de vencimento",
+      "tema": "Vale / Bancos - peso baixo",
+      "vies": "Neutro",
       "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
-    },
-    {
-      "titulo": "Dólar cai 1,6% na semana; Ibovespa fica estável em 165 mil",
-      "tema": "Câmbio - peso médio",
-      "vies": "Neutro",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-18-12-2026/"
-    },
-    {
-      "titulo": "Fim do subsídio ao diesel em 27/12 mexe com Petrobras e PRIO",
-      "tema": "Petrobras - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/fim-do-subsidio-ao-diesel-quem-poderia-ganhar-e-perder-com-a-decisao-do-governo/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
