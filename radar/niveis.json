@@ -1,5 +1,5 @@
 {
-  "atualizado": "19/12/2026 01:43 (OI do pregao 17/12)",
+  "atualizado": "19/12/2026 06:44 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -35,19 +35,19 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "detalhe": "Virada 7.264; suporte 7.000"
     },
     {
       "ticker": "SPY",
       "preco": "727,39",
-      "regime": "Negativo",
-      "detalhe": "Virada 737,29; suporte 680"
+      "regime": "Positivo",
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "677,90",
       "regime": "Positivo",
-      "detalhe": "Virada 668,26; suporte 620"
+      "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
@@ -67,51 +67,51 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio após ata do Copom"
+      "detalhe": "Expectativas de IPCA, Selic e PIB; sem projeção"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
       "impacto": "Baixo",
-      "detalhe": "Indicador de atividade de novembro"
+      "detalhe": "Sem projeção publicada"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Dados semanais de exportações e importações"
+      "detalhe": "Sem projeção publicada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Orçamento 2027 com emendas recordes mantém cautela fiscal",
+      "titulo": "Orçamento 2027 aprovado com emendas recorde mantém fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
       "url": "https://valor.globo.com/financas/noticia/2026/12/18/manha-no-mercado-cautela-com-fiscal-persiste-apos-aprovacao-do-orcamento-de-2027-e-apetite-a-risco-perde-forca-no-exterior.ghtml"
     },
     {
-      "titulo": "Ibovespa fecha estável a 165.061 pts; Petrobras sustenta",
-      "tema": "Petrobras - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
-    },
-    {
-      "titulo": "Dólar cai 1,6% na semana, a R$ 5,66, com ajuda do petróleo",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/dolar-a-vista-cai-16percent-na-semana-com-ajustes-de-fim-de-ano-e-ajuda-do-petroleo.ghtml"
-    },
-    {
-      "titulo": "BC piora projeção de PIB e vê inflação acima da meta em 2027",
+      "titulo": "Juros futuros recuam após PAF e cronograma do Tesouro",
       "tema": "Juros - peso médio",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/juros-futuros-recuam-apos-tesouro-divulgar-paf-e-cronograma-de-leiloes.ghtml"
+    },
+    {
+      "titulo": "Petrobras sobe com Brent a US$ 90 e segura o Ibovespa",
+      "tema": "Petróleo - peso médio",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
+    },
+    {
+      "titulo": "Tesouro prevê dívida pública de até R$ 11,5 tri em 2027",
+      "tema": "Dívida pública - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/"
+    },
+    {
+      "titulo": "Estrangeiros tiram US$ 2,7 bi da bolsa em novembro",
+      "tema": "Fluxo estrangeiro - peso médio",
       "vies": "Baixa",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
-    },
-    {
-      "titulo": "Vencimento de opções e Vale em queda travam o Ibovespa",
-      "tema": "Vale - peso baixo",
-      "vies": "Neutro",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
