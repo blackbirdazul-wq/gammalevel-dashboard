@@ -1,5 +1,5 @@
 {
-  "atualizado": "18/12/2026 22:43 (OI do pregao 17/12)",
+  "atualizado": "18/12/2026 23:43 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -10,28 +10,28 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168960,
+      "valor": 168965,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163295,
+      "valor": 163300,
       "tipo": "suporte"
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 152265,
+      "valor": 152260,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 152265,
+      "valor": 152260,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "170.120 - 170.400",
+      "faixa": "170.125 - 170.405",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "SPY virada, SPX call, IWM call"
