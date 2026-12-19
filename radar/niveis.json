@@ -1,5 +1,5 @@
 {
-  "atualizado": "19/12/2026 00:42 (OI do pregao 17/12)",
+  "atualizado": "19/12/2026 01:43 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -29,20 +29,13 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "170.120 - 170.400",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "SPY virada, SPX call, IWM call"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.213; suporte 7.300"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
@@ -60,83 +53,65 @@
       "ticker": "IWM",
       "preco": "266,81",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 30,68; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 31,84; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
-      "hora": "08:30",
-      "evento": "BR: Transações correntes (nov)",
+      "hora": "08:25",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "-US$ 4,38 bi vs proj. -US$ 4,30 bi • anterior -US$ 3,97 bi"
+      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio após ata do Copom"
     },
     {
-      "hora": "08:30",
-      "evento": "BR: Investimento Direto no País (nov)",
-      "impacto": "Medio",
-      "detalhe": "US$ 11,27 bi vs proj. US$ 8,3 bi • anterior US$ 9,09 bi"
+      "hora": "10:30",
+      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Indicador de atividade de novembro"
     },
     {
-      "hora": "10:44",
-      "evento": "EUA: Fala de John Williams (Fed NY)",
-      "impacto": "Alto",
-      "detalhe": "Cenário atual implica novas altas de juros; política mais restritiva"
-    },
-    {
-      "hora": "11:00",
-      "evento": "BR: Arrecadação federal (nov)",
-      "impacto": "Medio",
-      "detalhe": "R$ 253,9 bi (recorde) vs proj. R$ 251,85 bi"
-    },
-    {
-      "hora": "12:00",
-      "evento": "EUA: Sentimento do consumidor Michigan final (dez)",
-      "impacto": "Medio",
-      "detalhe": "56,4 vs proj. 55,7 • anterior 51,5"
-    },
-    {
-      "hora": "14:30",
-      "evento": "BR: Tesouro: Plano Anual de Financiamento 2027",
-      "impacto": "Medio",
-      "detalhe": "Dívida pública federal entre R$ 10,9 tri e R$ 11,5 tri em 2027"
+      "hora": "15:00",
+      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
+      "impacto": "Baixo",
+      "detalhe": "Dados semanais de exportações e importações"
     }
   ],
   "noticias": [
     {
-      "titulo": "LDO 2027 flexibiliza ajuste fiscal e preserva emendas",
+      "titulo": "Orçamento 2027 com emendas recordes mantém cautela fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/manha-no-mercado-cautela-com-fiscal-persiste-apos-aprovacao-do-orcamento-de-2027-e-apetite-a-risco-perde-forca-no-exterior.ghtml"
     },
     {
-      "titulo": "Estrangeiros tiram R$ 25,5 bi da Bolsa após eleições",
-      "tema": "Fluxo estrangeiro - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/"
-    },
-    {
-      "titulo": "BC do Japão sobe juros ao maior nível em 31 anos",
-      "tema": "Juros globais - peso médio",
+      "titulo": "Ibovespa fecha estável a 165.061 pts; Petrobras sustenta",
+      "tema": "Petrobras - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/"
+      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
     },
     {
-      "titulo": "Tesouro prevê dívida pública de até R$ 11,5 tri em 2027",
-      "tema": "Dívida pública - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/"
-    },
-    {
-      "titulo": "Arrecadação federal cresce 6,8% e bate recorde em novembro",
-      "tema": "Fiscal - peso baixo",
+      "titulo": "Dólar cai 1,6% na semana, a R$ 5,66, com ajuda do petróleo",
+      "tema": "Câmbio - peso médio",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/dolar-a-vista-cai-16percent-na-semana-com-ajustes-de-fim-de-ano-e-ajuda-do-petroleo.ghtml"
+    },
+    {
+      "titulo": "BC piora projeção de PIB e vê inflação acima da meta em 2027",
+      "tema": "Juros - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
+    },
+    {
+      "titulo": "Vencimento de opções e Vale em queda travam o Ibovespa",
+      "tema": "Vale - peso baixo",
+      "vies": "Neutro",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
