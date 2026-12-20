@@ -1,5 +1,5 @@
 {
-  "atualizado": "20/12/2026 01:11 (OI do pregao 17/12)",
+  "atualizado": "20/12/2026 05:10 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -35,13 +35,13 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.264; suporte 7.000"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
       "preco": "727,39",
-      "regime": "Positivo",
-      "detalhe": "Virada 718,93; suporte 700"
+      "regime": "Negativo",
+      "detalhe": "Virada 737,00; suporte 680"
     },
     {
       "ticker": "QQQ",
@@ -65,47 +65,53 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB)",
+      "evento": "BR: Boletim Focus (BCB) – 1ª edição após o RPM",
       "impacto": "Medio",
-      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio; 1º após o RPM"
+      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio; sem consenso"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Ainda não divulgado"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Parcial do mês"
+      "detalhe": "Ainda não divulgada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Orçamento 2027 reacende risco fiscal; Ibovespa estável",
+      "titulo": "Congresso amplia gastos e piora a percepção fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+      "url": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
     },
     {
-      "titulo": "IFI: dívida pode chegar a 172% do PIB; desafio de Trabuco",
-      "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/"
-    },
-    {
-      "titulo": "Juros futuros recuam após PAF 2027 e leilões do Tesouro",
-      "tema": "Juros - peso médio",
-      "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/juros-futuros-recuam-apos-tesouro-divulgar-paf-e-cronograma-de-leiloes.ghtml"
-    },
-    {
-      "titulo": "Petrobras sobe com petróleo; Vale pesa no Ibovespa",
-      "tema": "Petróleo - peso médio",
+      "titulo": "Brent a US$ 90 sustenta Petrobras; Vale pesa no índice",
+      "tema": "Petróleo - peso alto",
       "vies": "Alta",
       "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
     },
     {
-      "titulo": "Dólar em 2027: fiscal e juros do Fed definem o câmbio",
-      "tema": "Câmbio - peso baixo",
+      "titulo": "Ibovespa estável aos 165 mil; 3ª semana de queda",
+      "tema": "Bolsa - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/dolar-em-2027-projecoes-bancos-cambio/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    },
+    {
+      "titulo": "Fazenda propõe adiar em 2 meses início da reforma tributária",
+      "tema": "Tributário - peso médio",
+      "vies": "Neutro",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/19/trabuco-esta-a-frente-das-negociacoes-sobre-possivel-adiamento-da-reforma-tributaria-segundo-fontes.ghtml"
+    },
+    {
+      "titulo": "Saída estrangeira de US$ 2,7 bi das ações em novembro",
+      "tema": "Fluxo - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
