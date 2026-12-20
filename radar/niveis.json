@@ -1,5 +1,5 @@
 {
-  "atualizado": "19/12/2026 20:09 (OI do pregao 17/12)",
+  "atualizado": "20/12/2026 00:11 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168855,
+      "valor": 168965,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157535,
+      "valor": 163300,
       "tipo": "suporte"
     },
     {
@@ -59,59 +59,53 @@
       "ticker": "EWZ",
       "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,84; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Único dado relevante dos EUA no dia"
+      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio; 1º após o RPM"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal parcial do mês"
+      "detalhe": "Parcial do mês"
     }
   ],
   "noticias": [
     {
-      "titulo": "Orçamento e LDO 2027 aprovados; fiscal limita Ibovespa",
+      "titulo": "Orçamento 2027 reacende risco fiscal; Ibovespa estável",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     },
     {
-      "titulo": "Brent volta a US$ 90 e sobe 6% na semana",
+      "titulo": "IFI: dívida pode chegar a 172% do PIB; desafio de Trabuco",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/"
+    },
+    {
+      "titulo": "Juros futuros recuam após PAF 2027 e leilões do Tesouro",
+      "tema": "Juros - peso médio",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/juros-futuros-recuam-apos-tesouro-divulgar-paf-e-cronograma-de-leiloes.ghtml"
+    },
+    {
+      "titulo": "Petrobras sobe com petróleo; Vale pesa no Ibovespa",
       "tema": "Petróleo - peso médio",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/"
-    },
-    {
-      "titulo": "Estrangeiro tira US$ 2,7 bi da bolsa em novembro",
-      "tema": "Fluxo - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
-    },
-    {
-      "titulo": "Ibov estável em vencimento de opções; dólar e DI recuam",
-      "tema": "Câmbio - peso médio",
-      "vies": "Neutro",
       "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
     },
     {
-      "titulo": "Ibovespa tem 3ª semana de queda; MRV cai quase 7%",
-      "tema": "Bolsa - peso baixo",
+      "titulo": "Dólar em 2027: fiscal e juros do Fed definem o câmbio",
+      "tema": "Câmbio - peso baixo",
       "vies": "Neutro",
-      "url": "https://br.advfn.com/noticias/PAPERBR/2026/artigo/99935819"
+      "url": "https://www.infomoney.com.br/economia/dolar-em-2027-projecoes-bancos-cambio/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
