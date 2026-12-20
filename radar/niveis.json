@@ -1,8 +1,8 @@
 {
-  "atualizado": "20/12/2026 16:14 (OI do pregao 17/12)",
+  "atualizado": "20/12/2026 18:15 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
-  "exterior": "Risk On",
+  "exterior": "Neutro",
   "vix": "17,39 (-14,7%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157630,
+      "valor": 163295,
       "tipo": "suporte"
     },
     {
@@ -53,13 +53,13 @@
       "ticker": "IWM",
       "preco": "266,81",
       "regime": "Negativo",
-      "detalhe": "Virada 284,32; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,84; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -67,54 +67,48 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "Expectativas de IPCA, Selic e PIB; sem projeção"
+      "detalhe": "1ª edição após o RPM; foco em IPCA e Selic 2027"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional Fed Chicago (nov)",
+      "evento": "EUA: Índice de atividade nacional Fed Chicago (nov)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
-    },
-    {
-      "hora": "13:00",
-      "evento": "EUA: Fed NY: expectativas do mercado de trabalho",
-      "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Anterior -0,06"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Sem projeção divulgada"
+      "detalhe": "Dado semanal; sem projeção divulgada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Orçamento 2027 com emendas recorde mantém cautela fiscal",
+      "titulo": "Congresso piora expectativas fiscais com pacote de benesses",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/manha-no-mercado-cautela-com-fiscal-persiste-apos-aprovacao-do-orcamento-de-2027-e-apetite-a-risco-perde-forca-no-exterior.ghtml"
+      "url": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
     },
     {
-      "titulo": "Petróleo em alta sustenta Petrobras; Ibovespa fecha estável",
+      "titulo": "Brent volta a US$ 90 e sobe 6% na semana com ataques",
       "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/"
     },
     {
-      "titulo": "Rali de Natal em NY; dólar e juros caem por aqui",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/giro-das-15h-rali-de-natal-continua-em-ny-ibovespa-patina-dolar-e-juros-caem-apesar-de-incertezas-sobre-fiscal/"
+      "titulo": "Ibovespa fecha estável; Vale pesa e Petrobras segura",
+      "tema": "Bolsa - peso médio",
+      "vies": "Neutro",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
     },
     {
-      "titulo": "Dólar cai a R$ 5,65 e acumula queda de 1,6% na semana",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/"
+      "titulo": "Adiar reforma tributária custa até R$ 10 bi à União",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
     },
     {
-      "titulo": "Semana curta: IPCA-15 e PCE na quarta ditam juros",
+      "titulo": "Semana curta de Natal tem IPCA-15 e PCE na quarta",
       "tema": "Juros - peso médio",
       "vies": "Neutro",
       "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
