@@ -1,5 +1,5 @@
 {
-  "atualizado": "20/12/2026 08:09 (OI do pregao 17/12)",
+  "atualizado": "20/12/2026 09:13 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -35,25 +35,19 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "detalhe": "Virada 7.264; suporte 7.000"
     },
     {
       "ticker": "SPY",
       "preco": "727,39",
-      "regime": "Negativo",
-      "detalhe": "Virada 737,00; suporte 680"
+      "regime": "Positivo",
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "677,90",
       "regime": "Positivo",
       "detalhe": "Virada 661,63; suporte 650"
-    },
-    {
-      "ticker": "IWM",
-      "preco": "266,81",
-      "regime": "Negativo",
-      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -65,53 +59,53 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB) – 1ª edição após o RPM",
+      "evento": "BR: Boletim Focus (BCB) – 1º após o RPM",
       "impacto": "Medio",
-      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio; sem consenso"
+      "detalhe": "IPCA 2026 anterior 5,20% • 2027 anterior 5,32%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
+      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago",
       "impacto": "Baixo",
-      "detalhe": "Ainda não divulgado"
+      "detalhe": "Sem projeção divulgada"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Ainda não divulgada"
+      "detalhe": "Sem projeção divulgada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso amplia gastos e piora a percepção fiscal",
+      "titulo": "Congresso aprova 21 medidas e enfraquece ajuste fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
+      "url": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/"
     },
     {
-      "titulo": "Brent a US$ 90 sustenta Petrobras; Vale pesa no índice",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
+      "titulo": "Ibovespa fecha em leve alta com temores fiscais no radar",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/"
+    },
+    {
+      "titulo": "Petrobras sobe com petróleo; Vale pesa no Ibovespa",
+      "tema": "Petróleo/Minério - peso médio",
+      "vies": "Neutro",
       "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
     },
     {
-      "titulo": "Ibovespa estável aos 165 mil; 3ª semana de queda",
-      "tema": "Bolsa - peso médio",
-      "vies": "Neutro",
+      "titulo": "Dólar cai a R$ 5,659 e DIs recuam; Ibov 3ª semana negativa",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     },
     {
-      "titulo": "Fazenda propõe adiar em 2 meses início da reforma tributária",
-      "tema": "Tributário - peso médio",
+      "titulo": "Semana curta: IPCA-15 e PIB/PCE dos EUA são destaque",
+      "tema": "Agenda - peso médio",
       "vies": "Neutro",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/19/trabuco-esta-a-frente-das-negociacoes-sobre-possivel-adiamento-da-reforma-tributaria-segundo-fontes.ghtml"
-    },
-    {
-      "titulo": "Saída estrangeira de US$ 2,7 bi das ações em novembro",
-      "tema": "Fluxo - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-testa-apetite-do-investidor-estrangeiro-apos-piora-das-projecoes-do-bc/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/20/agenda-de-mercados-ipca-15-e-pib-dos-eua-sao-destaque.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
