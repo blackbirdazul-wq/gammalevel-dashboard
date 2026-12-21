@@ -1,16 +1,16 @@
 {
-  "atualizado": "21/12/2026 15:20 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 16:21 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 167215,
   "exterior": "Risk On",
-  "vix": "17,33 (-0,3%)",
+  "vix": "17,22 (-1,0%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.490 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.750 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 186580,
+      "valor": 185660,
       "tipo": "resistencia"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 169530,
+      "valor": 168695,
       "tipo": "suporte"
     },
     {
@@ -36,42 +36,42 @@
   ],
   "confluencias": [
     {
-      "faixa": "166.960 - 167.215",
+      "faixa": "167.190 - 167.265",
       "tipo": "Pivo",
       "ativos": "3 ativos",
-      "detalhe": "BOVA11 virada, SPY virada, SPX virada"
+      "detalhe": "SPY virada, BOVA11 virada, SPX virada"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.336,13",
+      "preco": "7.337,39",
       "regime": "Positivo",
       "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "730,35",
+      "preco": "730,54",
       "regime": "Positivo",
       "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "675,92",
+      "preco": "676,26",
       "regime": "Positivo",
-      "detalhe": "Virada 661,63; suporte 650"
+      "detalhe": "Virada 675,29; suporte 675"
     },
     {
       "ticker": "IWM",
-      "preco": "267,03",
+      "preco": "267,34",
       "regime": "Negativo",
-      "detalhe": "Virada 276,86; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,86",
+      "preco": "30,06",
       "regime": "Negativo",
-      "detalhe": "Virada 31,81; suporte 29,83; resistência 32,83"
+      "detalhe": "Virada 31,79; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
@@ -79,27 +79,39 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "Selic 2027 12,75% (de 13%) • IPCA 2027 5,38% (de 5,32%)"
+      "detalhe": "IPCA 2027 5,38% (ant. 5,32%) • Selic 2027 12,75% (ant. 13%)"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Câmara: sessão com votação do marco legal da IA",
+      "impacto": "Baixo",
+      "detalhe": "Última rodada de votações antes do recesso"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Índice de Atividade do Fed de Chicago (CFNAI) nov.",
+      "impacto": "Baixo",
+      "detalhe": "Divulgado; resultado não conferido"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Saldo 3ª semana de dez.: US$ 1,872 bi"
+      "detalhe": "3ª sem. dez.: +US$ 1,872 bi • mês: +US$ 4,145 bi"
     }
   ],
   "noticias": [
     {
-      "titulo": "Focus reduz Selic de 2027 para 12,75% e eleva IPCA",
-      "tema": "Juros - peso alto",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
-    },
-    {
-      "titulo": "Fed: mercado vê 83% de alta de juros; PCE na quarta",
+      "titulo": "Dívida de US$ 1 tri da IA deve elevar juros nos EUA",
       "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/"
+    },
+    {
+      "titulo": "Focus eleva IPCA e reduz Selic projetada para 2027",
+      "tema": "Juros BR - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
     },
     {
       "titulo": "Toffoli adia cobrança de CBS e IBS para março",
@@ -108,23 +120,23 @@
       "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
     },
     {
-      "titulo": "Bancos: 2027 difícil, mas JPMorgan aponta favoritas",
-      "tema": "Bancos - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/"
+      "titulo": "Bolsas da Europa fecham em alta com otimismo sobre IA",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/"
     },
     {
-      "titulo": "Dólar sobe a R$ 5,68 com fiscal no radar",
-      "tema": "Câmbio - peso médio",
+      "titulo": "JPMorgan vê 2027 difícil para bancos; prefere BTG e XP",
+      "tema": "Bancos - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
+      "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 às 15:00 (169.635, +1.744 pts): Ideal +23.246 e Goldman +22.054 compram; XP −19.012 ctr vende",
-    "saldo_10d": "WING27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 ctr a 167.039; Goldman −58.254",
+    "saldo_dia": "WING27 às 15h (ao vivo): Ideal +23.246 e Goldman +22.054 compram; XP −19.012 lidera a venda",
+    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254",
     "comprados": [
       {
         "nome": "Ideal",
