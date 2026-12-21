@@ -1,12 +1,12 @@
 {
-  "atualizado": "21/12/2026 09:15 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 10:15 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 166955,
-  "exterior": "Neutro",
-  "vix": "17,57 (+1,0%)",
+  "exterior": "Risk On",
+  "vix": "17,37 (-0,1%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 936 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 1.765 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168740,
+      "valor": 169575,
       "tipo": "resistencia"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163085,
+      "valor": 163890,
       "tipo": "suporte"
     }
   ],
@@ -70,21 +70,27 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "IPCA 27: 5,38% (de 5,32%) • Selic 27: 12,75% (de 13%)"
+      "detalhe": "IPCA 2027 5,38% (ant. 5,32%) • Selic 2027 12,75% (ant. 13%)"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Câmara: sessão com votações antes do recesso",
+      "impacto": "Medio",
+      "detalhe": "Pauta inclui marco legal da IA"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de atividade nacional do Fed de Chicago (nov)",
+      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
       "impacto": "Baixo",
-      "detalhe": "Dado de atividade; sem projeção publicada nas fontes"
+      "detalhe": "Aguardando divulgação"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Atualização semanal"
+      "detalhe": "Aguardando divulgação"
     }
   ],
   "noticias": [
@@ -92,31 +98,31 @@
       "titulo": "Adiar reforma tributária pode custar até R$ 11,3 bi",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/politica/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes/"
+      "url": "https://moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/"
     },
     {
-      "titulo": "Focus eleva IPCA de 2027 e corta Selic de 2027",
+      "titulo": "Focus eleva IPCA de 2027 e reduz Selic de 2027",
       "tema": "Juros - peso médio",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
     },
     {
-      "titulo": "Minério na mínima em 4 anos; petróleo sobe c/ ataque houthi",
+      "titulo": "Baixa liquidez, Focus e exterior marcam a sessão",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/21/manha-no-mercado-baixa-liquidez-relatorio-focus-e-exterior-devem-marcar-sessao.ghtml"
+    },
+    {
+      "titulo": "Minério cai ao menor nível em 4 anos; petróleo sobe",
       "tema": "Commodities - peso médio",
-      "vies": "Baixa",
+      "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
     },
     {
-      "titulo": "Futuros de NY sobem e Ibovespa em dólar avança no pré",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/mercado-entra-na-reta-final-de-2026-com-focus-e-decisoes-politicas-no-radar-ibovespa-em-dolar-sobe-hoje-21-igdl/"
-    },
-    {
-      "titulo": "Semana de Natal: baixa liquidez e mais volatilidade",
+      "titulo": "Ibovespa abre semana de Natal sob risco de volatilidade",
       "tema": "Liquidez - peso baixo",
       "vies": "Neutro",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/21/manha-no-mercado-baixa-liquidez-relatorio-focus-e-exterior-devem-marcar-sessao.ghtml"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
