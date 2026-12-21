@@ -1,12 +1,12 @@
 {
-  "atualizado": "21/12/2026 07:13 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 08:15 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 166955,
   "exterior": "Neutro",
-  "vix": "17,76 (+2,1%)",
+  "vix": "17,75 (+2,1%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 1.160 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 1.155 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168965,
+      "valor": 168960,
       "tipo": "resistencia"
     },
     {
@@ -30,16 +30,16 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157635,
+      "valor": 163295,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "175.990 - 176.425",
-      "tipo": "Resistencia",
+      "faixa": "165.735 - 166.180",
+      "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "IWM call, BOVA11 call, EWZ virada"
+      "detalhe": "SPX virada, SPY virada, BOVA11 put"
     }
   ],
   "exterior_lista": [
@@ -47,7 +47,7 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.264; suporte 7.000"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
@@ -71,38 +71,26 @@
       "ticker": "EWZ",
       "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,84; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB)",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2026 anterior 5,20% • PIB 2027 anterior 0,70%"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Câmara: sessão com marco legal da IA na pauta",
-      "impacto": "Baixo",
-      "detalhe": "Última rodada de votações antes do recesso"
+      "detalhe": "1º Focus após ata do Copom e RPM; expectativas IPCA/Selic"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Fed Chicago: Índice de Atividade Nacional (CFNAI) nov",
+      "evento": "EUA: Índice de atividade nacional do Fed de Chicago",
       "impacto": "Baixo",
-      "detalhe": "Ainda não divulgado"
-    },
-    {
-      "hora": "15:00",
-      "evento": "BR: Balança comercial semanal (Secex/MDIC)",
-      "impacto": "Baixo",
-      "detalhe": "Parcial de dezembro • ainda não divulgada"
+      "detalhe": "Sem projeção publicada nas fontes"
     }
   ],
   "noticias": [
     {
-      "titulo": "Incerteza com ajuste fiscal e Orçamento 2027 pesa na Bolsa",
+      "titulo": "Fiscal e equipe econômica limitam apetite; Focus abre semana",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
@@ -114,22 +102,22 @@
       "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/"
     },
     {
-      "titulo": "Minério em Dalian na mínima em 4 anos; Vale na mira",
-      "tema": "Minério - peso médio",
+      "titulo": "Minério em Dalian cai à mínima em mais de 4 anos",
+      "tema": "Minério/Vale - peso médio",
       "vies": "Baixa",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/"
     },
     {
-      "titulo": "IPCA-15 deve estourar teto da meta; juros pressionados",
-      "tema": "Juros - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
-    },
-    {
-      "titulo": "Ataques houthis a petróleo saudita sustentam o Brent",
+      "titulo": "Brent perto de US$ 90 com ataques no Oriente Médio",
       "tema": "Petróleo - peso médio",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/focus-confianca-consumidor-europa-agenda-21122026/"
+      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-21-12-26-lils/"
+    },
+    {
+      "titulo": "Congresso vota marco da IA antes do recesso",
+      "tema": "Política - peso baixo",
+      "vies": "Neutro",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
