@@ -1,51 +1,45 @@
 {
-  "atualizado": "21/12/2026 19:24 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 20:26 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
-  "virada": 167215,
+  "virada": 167005,
   "exterior": "Risk On",
   "vix": "17,00 (-2,2%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 3.260 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 3.445 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 197040,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 176090,
       "tipo": "resistencia"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 168780,
-      "tipo": "resistencia"
+      "nome": "Suporte EWZ put",
+      "valor": 168755,
+      "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 167215,
+      "valor": 167005,
       "tipo": "virada"
     },
     {
       "nome": "Suporte BOVA11 put",
       "valor": 165735,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 157460,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "175.795 - 176.305",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "IWM virada, BOVA11 call, EWZ virada"
-    },
-    {
-      "faixa": "168.465 - 168.780",
+      "faixa": "168.440 - 168.835",
       "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "EWZ call, SPY virada, QQQ put"
+      "detalhe": "SPX virada, EWZ put, QQQ put"
     }
   ],
   "exterior_lista": [
@@ -53,13 +47,13 @@
       "ticker": "SPX",
       "preco": "7.349,16",
       "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "detalhe": "Virada 7.279; suporte 7.300"
     },
     {
       "ticker": "SPY",
       "preco": "731,48",
       "regime": "Positivo",
-      "detalhe": "Virada 723,23; suporte 700"
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
@@ -71,13 +65,13 @@
       "ticker": "IWM",
       "preco": "267,59",
       "regime": "Negativo",
-      "detalhe": "Virada 276,74; suporte 260"
+      "detalhe": "Virada 276,75; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "30,13",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,80; suporte 29,83; resistência 34,83"
     }
   ],
   "agenda": [
@@ -85,58 +79,58 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2027 5,38% (de 5,32%) • Selic 2027 12,75% (de 13%)"
+      "detalhe": "IPCA 27 5,38% (de 5,32%) • Selic 27 12,75% (de 13%)"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional Fed Chicago (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Resultado não verificado • anterior -0,06"
-    },
-    {
-      "hora": "15:00",
+      "hora": "15:10",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Dez. até a 3ª semana: saldo de US$ 4,145 bi"
+      "detalhe": "3ª sem. dez +US$ 1,872 bi • dez. +US$ 4,145 bi"
+    },
+    {
+      "hora": "18:00",
+      "evento": "BR: STF plenário virtual: adiamento da reforma tributária",
+      "impacto": "Medio",
+      "detalhe": "Toffoli, Fux e Mendonça a favor; votação até 22/12 18h"
     }
   ],
   "noticias": [
     {
-      "titulo": "Wall Street sobe com megacaps; Fed de janeiro no radar",
+      "titulo": "Ibovespa sobe 1,41%, 4ª alta seguida, com exterior",
       "tema": "Exterior - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-ganhos-em-acoes-de-megacaps/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
     },
     {
-      "titulo": "Toffoli valida acordo e adia CBS e IBS para março",
+      "titulo": "STF tem votos para adiar reforma tributária a março/27",
       "tema": "Fiscal - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
-    },
-    {
-      "titulo": "Dólar vira no fim e fecha em baixa, a R$ 5,656",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
-    },
-    {
-      "titulo": "Minério de ferro atinge mínima em mais de quatro anos",
-      "tema": "Minério/Vale - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/minerio-de-ferro-atinge-minima-em-mais-de-quatro-anos-com-aumento-de-estoques/"
-    },
-    {
-      "titulo": "Bancos devem enfrentar 2027 difícil, diz JPMorgan",
-      "tema": "Bancos - peso baixo",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/"
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
+    },
+    {
+      "titulo": "Focus eleva IPCA de 2027 e corta PIB para 0,60%",
+      "tema": "Juros - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
+    },
+    {
+      "titulo": "IPCA-15 e PCE dos EUA na quarta guiam semana curta",
+      "tema": "Juros EUA - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
+    },
+    {
+      "titulo": "Estrangeiros retiram R$ 1,4 bi; saída de R$ 18,7 bi no mês",
+      "tema": "Fluxo - peso médio",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/21/estrangeiros-retiram-r-14-bilhao-em-acoes-da-b3-em-17-de-dezembro.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "Leitura das 15h: Ideal (+23.246) e Goldman (+22.054) compram WING27; XP vende −19.012; WING27 a 169.635 (+1.744 pts)",
-    "saldo_10d": "WING27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 a 167.166",
+    "saldo_dia": "WING27 169.635 (+1.744 pts) às 15h: Ideal (+23.246) e Goldman (+22.054) compram; XP lidera a venda (−19.012 ctr)",
+    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 a 167.166",
     "comprados": [
       {
         "nome": "Ideal",
