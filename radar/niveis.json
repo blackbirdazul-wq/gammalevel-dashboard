@@ -1,9 +1,9 @@
 {
-  "atualizado": "21/12/2026 06:13 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 07:13 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 166955,
   "exterior": "Neutro",
-  "vix": "17,74 (+2,0%)",
+  "vix": "17,76 (+2,1%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
   "contexto": "Gamma positivo, acima da virada, faltam 1.160 pts",
@@ -30,16 +30,16 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163300,
+      "valor": 157635,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "165.735 - 166.185",
-      "tipo": "Suporte",
+      "faixa": "175.990 - 176.425",
+      "tipo": "Resistencia",
       "ativos": "3 ativos",
-      "detalhe": "SPX virada, SPY virada, BOVA11 put"
+      "detalhe": "IWM call, BOVA11 call, EWZ virada"
     }
   ],
   "exterior_lista": [
@@ -47,7 +47,7 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "detalhe": "Virada 7.264; suporte 7.000"
     },
     {
       "ticker": "SPY",
@@ -71,59 +71,65 @@
       "ticker": "EWZ",
       "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 31,84; suporte 28,83; resistência 29,83"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio; Selic atual 13,75%"
+      "detalhe": "IPCA 2026 anterior 5,20% • PIB 2027 anterior 0,70%"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: Câmara: sessão com marco legal da IA na pauta",
+      "impacto": "Baixo",
+      "detalhe": "Última rodada de votações antes do recesso"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional Fed Chicago (nov)",
+      "evento": "EUA: Fed Chicago: Índice de Atividade Nacional (CFNAI) nov",
       "impacto": "Baixo",
-      "detalhe": "Proj. 0,2 • anterior -0,06"
+      "detalhe": "Ainda não divulgado"
     },
     {
       "hora": "15:00",
-      "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
+      "evento": "BR: Balança comercial semanal (Secex/MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Dado parcial do mês"
+      "detalhe": "Parcial de dezembro • ainda não divulgada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Temores fiscais seguem no radar após Ibovespa estável",
+      "titulo": "Incerteza com ajuste fiscal e Orçamento 2027 pesa na Bolsa",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
     },
     {
-      "titulo": "Lula 4: fiscal decide volta do grau de investimento",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/lula-4-comeca-fiscal-sera-fiel-da-balanca-para-retomada-de-selo-de-bom-pagador/"
+      "titulo": "Futuros de NY sobem à espera do PCE na semana do Natal",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/"
     },
     {
-      "titulo": "Fazenda pede ao STF adiar reforma tributária para março",
-      "tema": "Tributário - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/"
+      "titulo": "Minério em Dalian na mínima em 4 anos; Vale na mira",
+      "tema": "Minério - peso médio",
+      "vies": "Baixa",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
     },
     {
-      "titulo": "Semana curta: IPCA-15 e PCE dos EUA na quarta",
+      "titulo": "IPCA-15 deve estourar teto da meta; juros pressionados",
       "tema": "Juros - peso médio",
-      "vies": "Neutro",
+      "vies": "Baixa",
       "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
     },
     {
-      "titulo": "Minério sob pressão pesa sobre perspectiva da Vale",
-      "tema": "Minério - peso baixo",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/o-que-esperar-da-vale-vale3-em-2027/"
+      "titulo": "Ataques houthis a petróleo saudita sustentam o Brent",
+      "tema": "Petróleo - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/focus-confianca-consumidor-europa-agenda-21122026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
