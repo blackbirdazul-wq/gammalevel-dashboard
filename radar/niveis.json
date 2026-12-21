@@ -1,16 +1,16 @@
 {
-  "atualizado": "21/12/2026 14:19 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 15:20 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 167215,
-  "exterior": "Neutro",
-  "vix": "17,63 (+1,4%)",
+  "exterior": "Risk On",
+  "vix": "17,33 (-0,3%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.480 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.490 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 186295,
+      "valor": 186580,
       "tipo": "resistencia"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 169270,
+      "valor": 169530,
       "tipo": "suporte"
     },
     {
@@ -34,35 +34,42 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "166.960 - 167.215",
+      "tipo": "Pivo",
+      "ativos": "3 ativos",
+      "detalhe": "BOVA11 virada, SPY virada, SPX virada"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.316,89",
+      "preco": "7.336,13",
       "regime": "Positivo",
-      "detalhe": "Virada 7.285; suporte 7.300"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "728,41",
+      "preco": "730,35",
       "regime": "Positivo",
-      "detalhe": "Virada 722,94; suporte 700"
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "673,56",
+      "preco": "675,92",
       "regime": "Positivo",
       "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "266,70",
+      "preco": "267,03",
       "regime": "Negativo",
-      "detalhe": "Virada 276,88; suporte 260"
+      "detalhe": "Virada 276,86; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,91",
+      "preco": "29,86",
       "regime": "Negativo",
       "detalhe": "Virada 31,81; suporte 29,83; resistência 32,83"
     }
@@ -72,48 +79,42 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "IPCA 27: 5,38% (ant. 5,32%) • Selic 27: 12,75% (ant. 13%)"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de Atividade do Fed de Chicago (CFNAI) nov.",
-      "impacto": "Baixo",
-      "detalhe": "-0,15 vs proj. -0,02 • anterior 0,00 (revisado)"
+      "detalhe": "Selic 2027 12,75% (de 13%) • IPCA 2027 5,38% (de 5,32%)"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal; sem projeção divulgada"
+      "detalhe": "Saldo 3ª semana de dez.: US$ 1,872 bi"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa sobe com exterior e tenta manter os 166 mil pontos",
-      "tema": "Exterior - peso alto",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
-    },
-    {
-      "titulo": "Focus eleva inflação e reduz Selic projetada para 2027",
+      "titulo": "Focus reduz Selic de 2027 para 12,75% e eleva IPCA",
       "tema": "Juros - peso alto",
-      "vies": "Neutro",
+      "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
     },
     {
-      "titulo": "Estrangeiros já retiram R$ 17,2 bi da B3 em dezembro",
-      "tema": "Fluxo - peso médio",
+      "titulo": "Fed: mercado vê 83% de alta de juros; PCE na quarta",
+      "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/saldo-estrangeiro-na-b3-encolhe-quase-74-pontos-percentuais-desde-o-fim-de-outubro.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/"
     },
     {
-      "titulo": "Tesouro: taxas sobem com Focus e reforma tributária",
+      "titulo": "Toffoli adia cobrança de CBS e IBS para março",
       "tema": "Fiscal - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/"
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
     },
     {
-      "titulo": "Dólar comercial sobe a R$ 5,67 no dia",
+      "titulo": "Bancos: 2027 difícil, mas JPMorgan aponta favoritas",
+      "tema": "Bancos - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/"
+    },
+    {
+      "titulo": "Dólar sobe a R$ 5,68 com fiscal no radar",
       "tema": "Câmbio - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
@@ -121,51 +122,46 @@
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
-    "data": "18/12",
-    "saldo_dia": "WING27 às 15h (167.910, −246 pts): XP maior vendida (−11.911 ctr); Ideal (+9.598) e Morgan (+8.234) lideram a compra",
-    "saldo_10d": "WING27 (16–17/12): Morgan +191.110 ctr a 166.467 × Ágora −144.429 a 167.011; Goldman −42.802 a 166.873",
+    "data": "21/12",
+    "saldo_dia": "WING27 às 15:00 (169.635, +1.744 pts): Ideal +23.246 e Goldman +22.054 compram; XP −19.012 ctr vende",
+    "saldo_10d": "WING27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 ctr a 167.039; Goldman −58.254",
     "comprados": [
       {
         "nome": "Ideal",
-        "ctr": 9598,
-        "pm": "n/d"
+        "ctr": 23246,
+        "pm": 169526
       },
       {
-        "nome": "Morgan",
-        "ctr": 8234,
-        "pm": 167096
+        "nome": "Goldman",
+        "ctr": 22054,
+        "pm": 169087
       },
       {
         "nome": "JP Morgan",
-        "ctr": 6595,
-        "pm": 167777
-      },
-      {
-        "nome": "Genial",
-        "ctr": 4170,
-        "pm": 166956
+        "ctr": 8691,
+        "pm": 168164
       }
     ],
     "vendidos": [
       {
         "nome": "XP",
-        "ctr": -11911,
-        "pm": 167149
+        "ctr": -19012,
+        "pm": 169903
       },
       {
         "nome": "BTG",
-        "ctr": -9191,
-        "pm": "n/d"
-      },
-      {
-        "nome": "Goldman",
-        "ctr": -7644,
-        "pm": 167028
+        "ctr": -7793,
+        "pm": 169781
       },
       {
         "nome": "Ágora",
-        "ctr": -5619,
-        "pm": 167394
+        "ctr": -6985,
+        "pm": 170025
+      },
+      {
+        "nome": "Morgan",
+        "ctr": -5997,
+        "pm": "n/d"
       }
     ]
   }
