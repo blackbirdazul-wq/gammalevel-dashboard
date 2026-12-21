@@ -1,22 +1,27 @@
 {
-  "atualizado": "21/12/2026 17:22 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 18:23 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 167215,
   "exterior": "Risk On",
-  "vix": "16,99 (-2,3%)",
+  "vix": "16,98 (-2,4%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 3.140 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 3.280 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 185775,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 176090,
       "tipo": "resistencia"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 168770,
-      "tipo": "resistencia"
+      "nome": "Suporte EWZ put",
+      "valor": 168795,
+      "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
@@ -27,93 +32,94 @@
       "nome": "Suporte BOVA11 put",
       "valor": 165735,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 157455,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.344,51",
+      "preco": "7.349,16",
       "regime": "Positivo",
-      "detalhe": "Virada 7.283; suporte 7.300"
+      "detalhe": "Virada 7.280; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "731,19",
+      "preco": "731,48",
       "regime": "Positivo",
-      "detalhe": "Virada 723,27; suporte 700"
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "677,10",
+      "preco": "677,99",
       "regime": "Positivo",
       "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "267,27",
+      "preco": "267,60",
       "regime": "Negativo",
       "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,11",
+      "preco": "30,13",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,81; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB)",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "Selic 2027 12,75% (de 13%) • IPCA 2027 5,38% (de 5,32%)"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de atividade do Fed de Chicago (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Resultado não verificado"
+      "detalhe": "IPCA 2027 5,38% (ant. 5,32%) • Selic 2027 12,75% (ant. 13%)"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
-      "impacto": "Medio",
-      "detalhe": "Superávit US$ 1,872 bi na 3ª semana de dezembro"
+      "impacto": "Baixo",
+      "detalhe": "3ª semana de dez.: +US$ 1,872 bi • dez. até agora +US$ 4,145 bi"
+    },
+    {
+      "hora": "08:00",
+      "evento": "BR: Confiança do consumidor FGV (dez) — amanhã 22/12",
+      "impacto": "Baixo",
+      "detalhe": "Antes da abertura de terça; projeção não divulgada"
+    },
+    {
+      "hora": "10:15",
+      "evento": "EUA: ADP variação semanal de empregos — amanhã 22/12",
+      "impacto": "Baixo",
+      "detalhe": "Projeção não divulgada; IPCA-15 e PCE saem na quarta (23/12)"
     }
   ],
   "noticias": [
     {
-      "titulo": "Toffoli adia cobrança de CBS e IBS para março",
-      "tema": "Fiscal - peso alto",
+      "titulo": "Focus eleva IPCA 2027 e corta Selic 2027 para 12,75%",
+      "tema": "Juros - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
     },
     {
-      "titulo": "Bolsas sobem com otimismo sobre IA na semana curta",
+      "titulo": "Bolsas sobem com otimismo sobre IA na semana do Natal",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/"
     },
     {
-      "titulo": "Focus eleva inflação e reduz Selic para 2027",
-      "tema": "Juros - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
-    },
-    {
-      "titulo": "Dólar vira para queda no fim e vai a R$ 5,656",
+      "titulo": "Dólar vira e fecha em leve queda, terceira baixa seguida",
       "tema": "Câmbio - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
     },
     {
-      "titulo": "Bancos devem ter 2027 difícil, diz JPMorgan",
+      "titulo": "Toffoli adia cobrança de CBS e IBS para março",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "titulo": "JPMorgan vê 2027 difícil para bancos e aponta favoritas",
       "tema": "Bancos - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/"
@@ -122,8 +128,8 @@
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 a 169.635 (+1.744 pts) às 15:00: Ideal e Goldman compram; XP lidera a venda com −19.012 ctr",
-    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 ctr",
+    "saldo_dia": "WING27 a 169.635 (+1.744 pts) às 15h, ao vivo: Ideal e Goldman compram ~45 mil ctr; XP lidera a venda (−19.012 ctr)",
+    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 e XP −25.113",
     "comprados": [
       {
         "nome": "Ideal",
