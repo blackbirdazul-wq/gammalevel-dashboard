@@ -1,27 +1,22 @@
 {
-  "atualizado": "21/12/2026 16:21 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 17:22 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 167215,
   "exterior": "Risk On",
-  "vix": "17,22 (-1,0%)",
+  "vix": "16,99 (-2,3%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.750 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 3.140 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 185660,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 176090,
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 168695,
-      "tipo": "suporte"
+      "nome": "Resist. EWZ call wall",
+      "valor": 168770,
+      "tipo": "resistencia"
     },
     {
       "nome": "Virada BOVA11",
@@ -32,101 +27,93 @@
       "nome": "Suporte BOVA11 put",
       "valor": 165735,
       "tipo": "suporte"
-    }
-  ],
-  "confluencias": [
+    },
     {
-      "faixa": "167.190 - 167.265",
-      "tipo": "Pivo",
-      "ativos": "3 ativos",
-      "detalhe": "SPY virada, BOVA11 virada, SPX virada"
+      "nome": "Suporte EWZ put",
+      "valor": 157455,
+      "tipo": "suporte"
     }
   ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.337,39",
+      "preco": "7.344,51",
       "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "detalhe": "Virada 7.283; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "730,54",
+      "preco": "731,19",
       "regime": "Positivo",
-      "detalhe": "Virada 718,93; suporte 700"
+      "detalhe": "Virada 723,27; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "676,26",
+      "preco": "677,10",
       "regime": "Positivo",
-      "detalhe": "Virada 675,29; suporte 675"
+      "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "267,34",
+      "preco": "267,27",
       "regime": "Negativo",
       "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,06",
+      "preco": "30,11",
       "regime": "Negativo",
-      "detalhe": "Virada 31,79; suporte 29,83; resistência 32,83"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
+      "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2027 5,38% (ant. 5,32%) • Selic 2027 12,75% (ant. 13%)"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Câmara: sessão com votação do marco legal da IA",
-      "impacto": "Baixo",
-      "detalhe": "Última rodada de votações antes do recesso"
+      "detalhe": "Selic 2027 12,75% (de 13%) • IPCA 2027 5,38% (de 5,32%)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de Atividade do Fed de Chicago (CFNAI) nov.",
+      "evento": "EUA: Índice de atividade do Fed de Chicago (nov)",
       "impacto": "Baixo",
-      "detalhe": "Divulgado; resultado não conferido"
+      "detalhe": "Resultado não verificado"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
-      "impacto": "Baixo",
-      "detalhe": "3ª sem. dez.: +US$ 1,872 bi • mês: +US$ 4,145 bi"
+      "impacto": "Medio",
+      "detalhe": "Superávit US$ 1,872 bi na 3ª semana de dezembro"
     }
   ],
   "noticias": [
     {
-      "titulo": "Dívida de US$ 1 tri da IA deve elevar juros nos EUA",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/"
-    },
-    {
-      "titulo": "Focus eleva IPCA e reduz Selic projetada para 2027",
-      "tema": "Juros BR - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
-    },
-    {
       "titulo": "Toffoli adia cobrança de CBS e IBS para março",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
+      "tema": "Fiscal - peso alto",
+      "vies": "Alta",
       "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
     },
     {
-      "titulo": "Bolsas da Europa fecham em alta com otimismo sobre IA",
+      "titulo": "Bolsas sobem com otimismo sobre IA na semana curta",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/"
     },
     {
-      "titulo": "JPMorgan vê 2027 difícil para bancos; prefere BTG e XP",
+      "titulo": "Focus eleva inflação e reduz Selic para 2027",
+      "tema": "Juros - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
+    },
+    {
+      "titulo": "Dólar vira para queda no fim e vai a R$ 5,656",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
+    },
+    {
+      "titulo": "Bancos devem ter 2027 difícil, diz JPMorgan",
       "tema": "Bancos - peso baixo",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/"
@@ -135,8 +122,8 @@
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 às 15h (ao vivo): Ideal +23.246 e Goldman +22.054 compram; XP −19.012 lidera a venda",
-    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254",
+    "saldo_dia": "WING27 a 169.635 (+1.744 pts) às 15:00: Ideal e Goldman compram; XP lidera a venda com −19.012 ctr",
+    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 ctr",
     "comprados": [
       {
         "nome": "Ideal",
