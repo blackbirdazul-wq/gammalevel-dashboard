@@ -1,8 +1,8 @@
 {
-  "atualizado": "20/12/2026 21:14 (OI do pregao 17/12)",
+  "atualizado": "20/12/2026 22:15 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
-  "exterior": "Risk On",
+  "exterior": "Neutro",
   "vix": "17,39 (-14,7%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168965,
+      "valor": 168960,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163300,
+      "valor": 163295,
       "tipo": "suporte"
     },
     {
@@ -67,51 +67,45 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "1ª edição após o RPM; foco em IPCA e Selic 2027"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de atividade nacional Fed Chicago (nov)",
-      "impacto": "Baixo",
-      "detalhe": "Anterior -0,06"
+      "detalhe": "Expectativas p/ IPCA, Selic, PIB e câmbio; 1º após o RPM"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal; sem projeção divulgada"
+      "detalhe": "Dado semanal parcial do mês"
     }
   ],
   "noticias": [
     {
-      "titulo": "Congresso piora expectativas fiscais com pacote de benesses",
+      "titulo": "Orçamento 2027 com emendas recorde reacende risco fiscal",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     },
     {
-      "titulo": "Brent volta a US$ 90 e sobe 6% na semana com ataques",
+      "titulo": "Irã amplia ataques a petroleiros; Brent perto de US$ 90",
       "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/"
+      "url": "https://br.investing.com/news/economy-news/guerra-do-ira-ameaca-recuperacao-do-golfo-com-novas-sancoes-dos-eua-2158114"
     },
     {
-      "titulo": "Ibovespa fecha estável; Vale pesa e Petrobras segura",
-      "tema": "Bolsa - peso médio",
-      "vies": "Neutro",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-destoa-de-ativos-locais-e-fecha-estavel-em-dia-de-vencimento-de-opcoes.ghtml"
+      "titulo": "Petrobras sustenta Ibovespa estável aos 165 mil pontos",
+      "tema": "Petrobras - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
     },
     {
-      "titulo": "Adiar reforma tributária custa até R$ 10 bi à União",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
-    },
-    {
-      "titulo": "Semana curta de Natal tem IPCA-15 e PCE na quarta",
-      "tema": "Juros - peso médio",
+      "titulo": "Semana curta: IPCA-15 e PCE na quarta; B3 fecha dia 24",
+      "tema": "Agenda - peso médio",
       "vies": "Neutro",
       "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
+    },
+    {
+      "titulo": "Dólar cai a R$ 5,66 e acumula queda de 1,6% na semana",
+      "tema": "Câmbio - peso baixo",
+      "vies": "Alta",
+      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-18-12-26-lils/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
