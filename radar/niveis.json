@@ -1,12 +1,12 @@
 {
-  "atualizado": "21/12/2026 10:15 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 10:53 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 166955,
   "exterior": "Risk On",
-  "vix": "17,37 (-0,1%)",
+  "vix": "17,33 (-0,3%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 1.765 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.535 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169575,
+      "valor": 170345,
       "tipo": "resistencia"
     },
     {
@@ -30,17 +30,24 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 163890,
+      "valor": 164635,
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "165.165 - 165.735",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "BOVA11 put, QQQ virada, IWM put"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.264; suporte 7.000"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
@@ -72,58 +79,107 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2027 5,38% (ant. 5,32%) • Selic 2027 12,75% (ant. 13%)"
-    },
-    {
-      "hora": "10:00",
-      "evento": "BR: Câmara: sessão com votações antes do recesso",
-      "impacto": "Medio",
-      "detalhe": "Pauta inclui marco legal da IA"
+      "detalhe": "IPCA27 5,38% (ant. 5,32%) • Selic27 12,75% (ant. 13%)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (nov)",
+      "evento": "EUA: Índice de Atividade Nacional Fed Chicago (CFNAI) nov",
       "impacto": "Baixo",
-      "detalhe": "Aguardando divulgação"
+      "detalhe": "Anterior −0,06"
     },
     {
       "hora": "15:00",
-      "evento": "BR: Balança comercial semanal (Secex)",
+      "evento": "BR: Balança comercial semanal (Secex/MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Aguardando divulgação"
+      "detalhe": "Parcial de dezembro"
+    },
+    {
+      "hora": "18:00",
+      "evento": "BR: Câmara: votação do marco legal da IA (ao longo do dia)",
+      "impacto": "Baixo",
+      "detalhe": "Última semana antes do recesso (começa 23/12)"
     }
   ],
   "noticias": [
     {
-      "titulo": "Adiar reforma tributária pode custar até R$ 11,3 bi",
-      "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/"
+      "titulo": "Ibovespa sobe 1% com bancos e Petrobras e retoma 167 mil",
+      "tema": "Bolsa - peso alto",
+      "vies": "Alta",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
     },
     {
-      "titulo": "Focus eleva IPCA de 2027 e reduz Selic de 2027",
-      "tema": "Juros - peso médio",
+      "titulo": "Saldo estrangeiro na B3 encolhe; dezembro já tem −R$ 17,2 bi",
+      "tema": "Fluxo estrangeiro - peso alto",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/saldo-estrangeiro-na-b3-encolhe-quase-74-pontos-percentuais-desde-o-fim-de-outubro.ghtml"
+    },
+    {
+      "titulo": "Focus eleva IPCA de 2027 e reduz Selic de 2027 para 12,75%",
+      "tema": "Juros BR - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
     },
     {
-      "titulo": "Baixa liquidez, Focus e exterior marcam a sessão",
+      "titulo": "Futuros de NY sobem à espera do PCE na semana do Natal",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/21/manha-no-mercado-baixa-liquidez-relatorio-focus-e-exterior-devem-marcar-sessao.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/"
     },
     {
-      "titulo": "Minério cai ao menor nível em 4 anos; petróleo sobe",
-      "tema": "Commodities - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
-    },
-    {
-      "titulo": "Ibovespa abre semana de Natal sob risco de volatilidade",
-      "tema": "Liquidez - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
+      "titulo": "Orçamento 2027 aprovado com R$ 68,7 bi recorde em emendas",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://exame.com/brasil/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-parlamentares/"
     }
   ],
-  "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
+  "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
+  "players": {
+    "data": "18/12",
+    "saldo_dia": "WING27 às 15:00 (167.910, ao vivo): XP maior vendida −11.911 ctr; Ideal maior compradora +9.598 ctr",
+    "saldo_10d": "WING27 (2 pregões, 16–17/12): Morgan +191.110 ctr a 166.467 × Ágora −144.429 ctr a 167.011; Goldman −42.802",
+    "comprados": [
+      {
+        "nome": "Ideal",
+        "ctr": 9598,
+        "pm": "n/d"
+      },
+      {
+        "nome": "Morgan",
+        "ctr": 8234,
+        "pm": 167096
+      },
+      {
+        "nome": "JP Morgan",
+        "ctr": 6595,
+        "pm": 167777
+      },
+      {
+        "nome": "Genial",
+        "ctr": 4170,
+        "pm": 166956
+      }
+    ],
+    "vendidos": [
+      {
+        "nome": "XP",
+        "ctr": -11911,
+        "pm": 167149
+      },
+      {
+        "nome": "BTG",
+        "ctr": -9191,
+        "pm": "n/d"
+      },
+      {
+        "nome": "Goldman",
+        "ctr": -7644,
+        "pm": 167028
+      },
+      {
+        "nome": "Ágora",
+        "ctr": -5619,
+        "pm": 167394
+      }
+    ]
+  }
 }
