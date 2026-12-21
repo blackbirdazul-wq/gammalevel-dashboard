@@ -1,5 +1,5 @@
 {
-  "atualizado": "21/12/2026 02:14 (OI do pregao 17/12)",
+  "atualizado": "21/12/2026 03:14 (OI do pregao 17/12)",
   "pregao": "17/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -35,7 +35,7 @@
       "ticker": "SPX",
       "preco": "7.301,33",
       "regime": "Positivo",
-      "detalhe": "Virada 7.264; suporte 7.000"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
@@ -65,47 +65,53 @@
   "agenda": [
     {
       "hora": "08:25",
-      "evento": "BR: Boletim Focus (BCB)",
+      "evento": "BR: Boletim Focus (BC)",
       "impacto": "Medio",
-      "detalhe": "Expectativas p/ IPCA, Selic, PIB e câmbio; 1º após o RPM"
+      "detalhe": "Projeções de IPCA, Selic, PIB e câmbio; Selic atual 13,75%"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Índice de Atividade Nacional Fed Chicago (nov)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. 0,2 • anterior -0,06"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial parcial de dezembro (MDIC)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal parcial do mês"
+      "detalhe": "Dado parcial do mês"
     }
   ],
   "noticias": [
     {
-      "titulo": "Orçamento 2027 com emendas recorde reacende risco fiscal",
+      "titulo": "Temores fiscais seguem no radar após Ibovespa estável",
       "tema": "Fiscal - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/"
     },
     {
-      "titulo": "Irã amplia ataques a petroleiros; Brent perto de US$ 90",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
-      "url": "https://br.investing.com/news/economy-news/guerra-do-ira-ameaca-recuperacao-do-golfo-com-novas-sancoes-dos-eua-2158114"
+      "titulo": "Lula 4: fiscal decide volta do grau de investimento",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/lula-4-comeca-fiscal-sera-fiel-da-balanca-para-retomada-de-selo-de-bom-pagador/"
     },
     {
-      "titulo": "Petrobras sustenta Ibovespa estável aos 165 mil pontos",
-      "tema": "Petrobras - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+      "titulo": "Fazenda pede ao STF adiar reforma tributária para março",
+      "tema": "Tributário - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/"
     },
     {
-      "titulo": "Semana curta: IPCA-15 e PCE na quarta; B3 fecha dia 24",
-      "tema": "Agenda - peso médio",
+      "titulo": "Semana curta: IPCA-15 e PCE dos EUA na quarta",
+      "tema": "Juros - peso médio",
       "vies": "Neutro",
       "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
     },
     {
-      "titulo": "Dólar cai a R$ 5,66 e acumula queda de 1,6% na semana",
-      "tema": "Câmbio - peso baixo",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-18-12-26-lils/"
+      "titulo": "Minério sob pressão pesa sobre perspectiva da Vale",
+      "tema": "Minério - peso baixo",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/o-que-esperar-da-vale-vale3-em-2027/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava."
