@@ -1,31 +1,31 @@
 {
-  "atualizado": "21/12/2026 10:55 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 11:16 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
-  "virada": 166955,
-  "exterior": "Risk On",
-  "vix": "17,33 (-0,3%)",
+  "virada": 167005,
+  "exterior": "Neutro",
+  "vix": "17,40 (+0,1%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.265 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.080 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 187180,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 176090,
       "tipo": "resistencia"
     },
     {
+      "nome": "Resist. EWZ call wall",
+      "valor": 169940,
+      "tipo": "resistencia"
+    },
+    {
       "nome": "Suporte EWZ put",
-      "valor": 170075,
+      "valor": 169940,
       "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 166955,
+      "valor": 167005,
       "tipo": "virada"
     },
     {
@@ -64,7 +64,7 @@
       "ticker": "EWZ",
       "preco": "29,68",
       "regime": "Negativo",
-      "detalhe": "Virada 31,84; suporte 29,83; resistência 32,83"
+      "detalhe": "Virada 31,84; suporte 29,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -72,58 +72,58 @@
       "hora": "08:25",
       "evento": "BR: Boletim Focus (BCB)",
       "impacto": "Medio",
-      "detalhe": "IPCA 2027 5,38% (ant. 5,32%) • Selic 2027 12,75% (ant. 13%)"
+      "detalhe": "IPCA 27: 5,38% (ant. 5,32%) • Selic 27: 12,75% (ant. 13%)"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Índice de Atividade Nacional do Fed de Chicago (CFNAI)",
       "impacto": "Baixo",
-      "detalhe": "Referente a novembro"
+      "detalhe": "Ref. novembro"
     },
     {
       "hora": "15:00",
       "evento": "BR: Balança comercial semanal (Secex)",
       "impacto": "Baixo",
-      "detalhe": "Parcial de dezembro"
+      "detalhe": "Dados semanais de dezembro"
     }
   ],
   "noticias": [
     {
-      "titulo": "83% de chance de alta do Fed em janeiro; PCE na quarta",
+      "titulo": "Ibovespa sobe mais de 1% com bom humor externo",
+      "tema": "Exterior - peso alto",
+      "vies": "Alta",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
+    },
+    {
+      "titulo": "IPCA-15 e PCE nos EUA na quarta guiam semana curta",
       "tema": "Juros EUA - peso alto",
       "vies": "Neutro",
       "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
     },
     {
-      "titulo": "Focus eleva IPCA de 2027 e reduz Selic projetada para 2027",
-      "tema": "Juros BR - peso médio",
+      "titulo": "Focus eleva IPCA de 2027 e reduz Selic de 2027",
+      "tema": "Juros - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
     },
     {
-      "titulo": "Ibovespa sobe 1% e retoma 167 mil com bancos e Petrobras",
-      "tema": "Bolsa - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
-    },
-    {
-      "titulo": "Ibovespa acompanha Focus e marco da IA; Orçamento no radar",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Saldo estrangeiro na B3 encolhe; saída de R$ 17 bi em dez",
+      "tema": "Fluxo - peso médio",
       "vies": "Baixa",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/18/saldo-estrangeiro-na-b3-encolhe-quase-74-pontos-percentuais-desde-o-fim-de-outubro.ghtml"
     },
     {
-      "titulo": "Casas Bahia tem prejuízo de R$ 4,5 bi no 3T; BHIA3 desaba",
-      "tema": "Empresas - peso baixo",
+      "titulo": "Congresso faz últimas votações antes do recesso",
+      "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-resultados-terceiro-trimestre-2026/"
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "18/12",
-    "saldo_dia": "WING27 às 15h: XP maior vendida (−11.911 ctr), Ideal maior compradora (+9.598); edge agregado dos posicionados: VENDA (score −625)",
-    "saldo_10d": "WING27 (2 pregões): Morgan +191.110 ctr a 166.467 × Ágora −144.429 a 167.011; Goldman −42.802 a 166.873",
+    "saldo_dia": "Leitura 15h no WING27 (167.910): XP maior vendida (−11.911 ctr) e Ideal maior compradora (+9.598 ctr).",
+    "saldo_10d": "WING27 (2 pregões): Morgan +191.110 ctr a 166.467 × Ágora −144.429 ctr a 167.011; Goldman −42.802 ctr.",
     "comprados": [
       {
         "nome": "Ideal",
