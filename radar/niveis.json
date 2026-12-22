@@ -1,77 +1,54 @@
 {
-  "atualizado": "22/12/2026 10:31 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 11:33 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
-  "virada": 165540,
+  "virada": 165180,
   "exterior": "Neutro",
-  "vix": "18,13 (+4,3%)",
+  "vix": "17,55 (+0,9%)",
   "eua_gamma": "Positivo",
-  "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.345 pts",
+  "ewz_gamma": "",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.830 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 194075,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175635,
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 166215,
+      "nome": "Suporte BOVA11 put",
+      "valor": 165305,
       "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 165540,
+      "valor": 165180,
       "tipo": "virada"
-    },
-    {
-      "nome": "Suporte BOVA11 put",
-      "valor": 165305,
-      "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "165.460 - 165.925",
-      "tipo": "Pivo",
-      "ativos": "3 ativos",
-      "detalhe": "SPY virada, QQQ put, BOVA11 virada, QQQ virada"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.349,16",
+      "preco": "7.304,17",
       "regime": "Positivo",
-      "detalhe": "Virada 7.295; suporte 7.300"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "731,48",
+      "preco": "727,22",
       "regime": "Positivo",
       "detalhe": "Virada 722,94; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "677,99",
+      "preco": "668,08",
       "regime": "Positivo",
-      "detalhe": "Virada 668,20; suporte 670"
+      "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "267,59",
+      "preco": "266,66",
       "regime": "Negativo",
       "detalhe": "Virada 277,13; suporte 260"
-    },
-    {
-      "ticker": "EWZ",
-      "preco": "30,13",
-      "regime": "Negativo",
-      "detalhe": "Virada 31,80; suporte 29,83; resistência 34,83"
     }
   ],
   "agenda": [
@@ -83,9 +60,9 @@
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP: variação semanal do emprego",
+      "evento": "EUA: ADP semanal – emprego privado (NER Pulse)",
       "impacto": "Medio",
-      "detalhe": "Anterior 1.250 (média 4 semanas)"
+      "detalhe": "4.750/semana • anterior revisado 2.750"
     },
     {
       "hora": "12:00",
@@ -95,54 +72,54 @@
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Índice industrial do Fed de Richmond (dez)",
+      "evento": "EUA: Índice de manufatura do Fed de Richmond (dez)",
       "impacto": "Baixo",
       "detalhe": "Proj. 4 • anterior 3"
     },
     {
       "hora": "18:30",
-      "evento": "EUA: API: estoques semanais de petróleo",
+      "evento": "EUA: API – estoques semanais de petróleo",
       "impacto": "Baixo",
-      "detalhe": "Após o fechamento; mexe com petróleo/Petrobras"
+      "detalhe": "anterior −1,432 mi de barris"
     }
   ],
   "noticias": [
     {
-      "titulo": "Câmara dos EUA aprova controle de exportação de chips de IA",
-      "tema": "Exterior - peso alto",
+      "titulo": "Câmara dos EUA aprova controle de exportação de chips",
+      "tema": "Exterior / IA - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mundo/camara-dos-eua-aprova-controle-mais-rigido-a-exportacao-de-chips-de-ia-apos-nvidia/"
     },
     {
-      "titulo": "STF e adiamento da reforma tributária mantêm fiscal no radar",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-tem-decisao-do-stf-sobre-reforma-tributaria-e-confianca-do-consumidor-no-radar/"
-    },
-    {
-      "titulo": "Estrangeiros já tiram R$ 18,7 bi da B3 em dezembro",
-      "tema": "Fluxo - peso médio",
+      "titulo": "Venda de semicondutores interrompe rali; Nvidia cai forte",
+      "tema": "Bolsas EUA - peso médio",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/21/estrangeiros-retiram-r-14-bilhao-em-acoes-da-b3-em-17-de-dezembro.ghtml"
+      "url": "https://www.infomoney.com.br/mercados/liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-nvidia-cai-forte/"
     },
     {
-      "titulo": "Irã confirma ataque a base dos EUA no Kuwait; petróleo sobe",
-      "tema": "Petróleo - peso médio",
+      "titulo": "Irã confirma ataque a base dos EUA no Kuwait",
+      "tema": "Geopolítica/Petróleo - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/ira-confirma-envolvimento-em-ataque-a-base-militar-dos-eua-no-kuwait/"
     },
     {
-      "titulo": "Ibovespa entra em sobrevenda; histórico aponta alta, diz BBA",
-      "tema": "Técnico - peso baixo",
+      "titulo": "Ibovespa em sobrevenda; histórico aponta alta, diz BBA",
+      "tema": "Técnico - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/"
+    },
+    {
+      "titulo": "Ritmo de Natal com reforma tributária adiada no radar",
+      "tema": "Fiscal - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/mercado-entra-em-ritmo-de-natal-com-agenda-esvaziada-e-reforma-tributaria-no-radar-ibovespa-em-dolar-sobe-hoje-22-igdl/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 a 169.635 (+1.744) às 15h: Ideal e Goldman compram (+45,3 mil ctr); XP lidera a venda com −19.012 ctr",
-    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 e XP −25.113",
+    "saldo_dia": "WING27 às 15:00: Ideal +23.246 e Goldman +22.054 ctr na compra; XP −19.012 ctr lidera a venda",
+    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 a 167.166",
     "comprados": [
       {
         "nome": "Ideal",
