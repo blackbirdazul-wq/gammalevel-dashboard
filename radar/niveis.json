@@ -1,16 +1,16 @@
 {
-  "atualizado": "22/12/2026 05:27 (OI do pregao 18/12)",
-  "pregao": "18/12/2026",
+  "atualizado": "22/12/2026 06:27 (OI do pregao 21/12)",
+  "pregao": "21/12/2026",
   "virada": 165540,
   "exterior": "Neutro",
-  "vix": "17,00 (+0,0%)",
+  "vix": "17,59 (+3,5%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 4.935 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 4.930 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 197070,
+      "valor": 197060,
       "tipo": "resistencia"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 168780,
+      "valor": 168775,
       "tipo": "suporte"
     },
     {
