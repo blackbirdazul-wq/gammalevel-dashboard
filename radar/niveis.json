@@ -1,8 +1,8 @@
 {
-  "atualizado": "22/12/2026 00:25 (OI do pregao 18/12)",
+  "atualizado": "22/12/2026 01:25 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 0,
-  "exterior": "Risk On",
+  "exterior": "Neutro",
   "vix": "17,00 (-2,2%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 197070,
+      "valor": 168755,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 168780,
+      "valor": 157440,
       "tipo": "suporte"
     },
     {
@@ -29,20 +29,13 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "168.465 - 168.860",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "SPX virada, EWZ put, QQQ put"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.349,16",
       "regime": "Positivo",
-      "detalhe": "Virada 7.279; suporte 7.300"
+      "detalhe": "Virada 7.295; suporte 7.300"
     },
     {
       "ticker": "SPY",
@@ -54,78 +47,90 @@
       "ticker": "QQQ",
       "preco": "677,99",
       "regime": "Positivo",
-      "detalhe": "Virada 675,64; suporte 670"
+      "detalhe": "Virada 668,20; suporte 670"
     },
     {
       "ticker": "IWM",
       "preco": "267,59",
       "regime": "Negativo",
-      "detalhe": "Virada 276,75; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "30,13",
       "regime": "Negativo",
-      "detalhe": "Virada 31,80; suporte 29,83; resistência 34,83"
+      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
   ],
   "agenda": [
     {
-      "hora": "08:25",
-      "evento": "BR: Boletim Focus (BC)",
-      "impacto": "Medio",
-      "detalhe": "IPCA 27 5,38% (de 5,32%) • Selic 27 12,75% (de 13%)"
-    },
-    {
-      "hora": "15:10",
-      "evento": "BR: Balança comercial semanal (Secex)",
+      "hora": "08:00",
+      "evento": "BR: Confiança do Consumidor FGV (dez)",
       "impacto": "Baixo",
-      "detalhe": "3ª sem. dez +US$ 1,872 bi • dez. +US$ 4,145 bi"
+      "detalhe": "Anterior 83,5"
     },
     {
-      "hora": "18:00",
-      "evento": "BR: STF plenário virtual: adiamento da reforma tributária",
+      "hora": "10:15",
+      "evento": "EUA: ADP: variação semanal do emprego",
+      "impacto": "Baixo",
+      "detalhe": "Anterior 1,3 mil"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Confiança do consumidor Conference Board (dez)",
       "impacto": "Medio",
-      "detalhe": "Toffoli, Fux e Mendonça a favor; votação até 22/12 18h"
+      "detalhe": "Proj. 101,6 • anterior 103,3"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Índice industrial do Fed de Richmond (dez)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. 4 • anterior 3"
+    },
+    {
+      "hora": "18:30",
+      "evento": "EUA: API: estoques semanais de petróleo",
+      "impacto": "Baixo",
+      "detalhe": "Pós-fechamento; véspera de IPCA-15 e PCE (23/12)"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa sobe 1,41%, 4ª alta seguida, com exterior",
-      "tema": "Exterior - peso alto",
+      "titulo": "Petróleo firme com ataques no Oriente Médio; Brent ~US$ 90",
+      "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+      "url": "https://br.investing.com/news/commodities-news/petroleo-se-mantem-firme-com-ataques-no-oriente-medio-alimentando-preocupacoes-2159283"
     },
     {
-      "titulo": "STF tem votos para adiar reforma tributária a março/27",
-      "tema": "Fiscal - peso médio",
-      "vies": "Neutro",
-      "url": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
+      "titulo": "Ibovespa sobe 1,41%; Petrobras passa a ex-dividendos",
+      "tema": "Petrobras - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.moneytimes.com.br/ibovespa-21-12-26-lils"
     },
     {
-      "titulo": "Focus eleva IPCA de 2027 e corta PIB para 0,60%",
+      "titulo": "Juros sobem com piora do Focus e saída de fim de ano",
       "tema": "Juros - peso médio",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/21/semana-curta-tem-liquidez-baixa-fluxo-de-saida-de-fim-de-ano-e-avanco-nos-juros-com-piora-nas-projecoes-de-2027.ghtml"
     },
     {
-      "titulo": "IPCA-15 e PCE dos EUA na quarta guiam semana curta",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
+      "titulo": "Tecnologia em NY se recupera e sustenta apetite a risco",
+      "tema": "Exterior - peso médio",
+      "vies": "Alta",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
     },
     {
-      "titulo": "Estrangeiros retiram R$ 1,4 bi; saída de R$ 18,7 bi no mês",
-      "tema": "Fluxo - peso médio",
+      "titulo": "Minério cai 1,68% em Dalian, menor nível em 4 anos",
+      "tema": "Minério/Vale - peso baixo",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/21/estrangeiros-retiram-r-14-bilhao-em-acoes-da-b3-em-17-de-dezembro.ghtml"
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 169.635 (+1.744 pts) às 15h: Ideal (+23.246) e Goldman (+22.054) compram; XP lidera a venda (−19.012 ctr)",
-    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 a 167.166",
+    "saldo_dia": "WING27 169.635 (+1.744) às 15h: Ideal +23.246 e Goldman +22.054 compram; XP −19.012 lidera a venda",
+    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113",
     "comprados": [
       {
         "nome": "Ideal",
