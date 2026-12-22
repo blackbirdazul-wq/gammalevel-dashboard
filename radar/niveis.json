@@ -1,27 +1,22 @@
 {
-  "atualizado": "22/12/2026 12:34 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 13:35 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
   "virada": 165130,
   "exterior": "Neutro",
-  "vix": "17,40 (+0,1%)",
-  "eua_gamma": "Positivo",
+  "vix": "17,80 (+2,4%)",
+  "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.775 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.470 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 184605,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175635,
       "tipo": "resistencia"
     },
     {
-      "nome": "Suporte EWZ put",
-      "valor": 167735,
-      "tipo": "suporte"
+      "nome": "Resist. EWZ call wall",
+      "valor": 168165,
+      "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
@@ -32,39 +27,44 @@
       "nome": "Virada BOVA11",
       "valor": 165130,
       "tipo": "virada"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 162525,
+      "tipo": "suporte"
     }
   ],
   "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.312,61",
-      "regime": "Positivo",
-      "detalhe": "Virada 7.218; suporte 7.000"
+      "preco": "7.294,56",
+      "regime": "Negativo",
+      "detalhe": "Virada 7.321; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "728,02",
+      "preco": "726,30",
       "regime": "Positivo",
-      "detalhe": "Virada 724,19; suporte 700"
+      "detalhe": "Virada 724,46; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "667,97",
+      "preco": "665,35",
       "regime": "Negativo",
-      "detalhe": "Virada 673,12; suporte 650"
+      "detalhe": "Virada 673,46; suporte 665"
     },
     {
       "ticker": "IWM",
-      "preco": "266,29",
+      "preco": "265,44",
       "regime": "Negativo",
       "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,86",
+      "preco": "29,73",
       "regime": "Negativo",
-      "detalhe": "Virada 31,70; suporte 29,83; resistência 32,83"
+      "detalhe": "Virada 31,70; suporte 28,83; resistência 29,83"
     }
   ],
   "agenda": [
@@ -72,13 +72,13 @@
       "hora": "08:00",
       "evento": "BR: Confiança do Consumidor FGV (dez)",
       "impacto": "Baixo",
-      "detalhe": "84,0 pts • anterior 83,5"
+      "detalhe": "84,0 pts (+0,5 pt) • anterior 83,5"
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP – variação semanal de empregos",
+      "evento": "EUA: Variação semanal de empregos ADP",
       "impacto": "Medio",
-      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado)"
+      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado de 1,25 mil)"
     },
     {
       "hora": "12:00",
@@ -87,55 +87,61 @@
       "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (revisado)"
     },
     {
-      "hora": "15:00",
-      "evento": "EUA: Leilão do Tesouro – T-bond 20 anos",
+      "hora": "12:00",
+      "evento": "EUA: Índice de Manufatura Fed Richmond (dez)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. 4 • anterior 3"
+    },
+    {
+      "hora": "13:30",
+      "evento": "EUA: Leilão de T-bill de 52 semanas",
       "impacto": "Medio",
-      "detalhe": "Resultado após o leilão"
+      "detalhe": "Anterior 4,365%"
     },
     {
       "hora": "18:30",
       "evento": "EUA: Estoques de petróleo API (semanal)",
       "impacto": "Baixo",
-      "detalhe": "Anterior -1,432 mi barris"
+      "detalhe": "Anterior −1,432 mi barris"
     }
   ],
   "noticias": [
     {
-      "titulo": "Lei de chips nos EUA reacende temor com IA e derruba Nasdaq",
+      "titulo": "Lei de chips nos EUA derruba semicondutores e Nasdaq",
       "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/"
+      "url": "https://www.infomoney.com.br/mercados/liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-nvidia-cai-forte/"
     },
     {
-      "titulo": "Ibovespa recua com pressão de Vale e minério em queda",
+      "titulo": "Minério perto de US$ 85 pressiona VALE3 e CMIN3",
       "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/"
+      "url": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/"
     },
     {
-      "titulo": "Adiamento da reforma tributária e fiscal pesam na bolsa",
-      "tema": "Fiscal - peso médio",
+      "titulo": "FMI: dívida pressiona juros longos; DIs sobem",
+      "tema": "Juros - peso médio",
       "vies": "Baixa",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/"
+      "url": "https://www.infomoney.com.br/economia/fmi-alerta-para-pressao-de-aumento-da-divida-sobre-taxas-de-juros-de-longo-prazo/"
     },
     {
-      "titulo": "Brent amplia ganhos após alta de quase 9% em 4 pregões",
-      "tema": "Petróleo - peso médio",
+      "titulo": "Ibovespa em sobrevenda; histórico aponta alta, diz BBA",
+      "tema": "Técnico - peso médio",
       "vies": "Alta",
-      "url": "https://br.advfn.com/jornal/2026/12/petroleo-brent-amplia-ganhos-alta-9-quatro-pregoes"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/"
     },
     {
-      "titulo": "Estrangeiros seguem tirando bilhões da B3 em dezembro",
-      "tema": "Fluxo estrangeiro - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/o-vai-e-vem-dos-bilhoes-estrangeiros-na-bolsa-brasileira-e-o-que-pode-traze-los-de-volta-em-2027/"
+      "titulo": "Governo Lula revisa regras contra importações",
+      "tema": "Política - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/governo-lula-prepara-revisao-de-regras-para-proteger-industria-de-importacoes/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 a 169.635 (+1.744 pts) às 15:00: Ideal (+23.246) e Goldman (+22.054) compram; XP lidera a venda (−19.012 ctr).",
-    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113.",
+    "saldo_dia": "WING27 (15h, 21/12): Ideal +23.246 e Goldman +22.054 lideram compra; XP −19.012 lidera venda",
+    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113",
     "comprados": [
       {
         "nome": "Ideal",
