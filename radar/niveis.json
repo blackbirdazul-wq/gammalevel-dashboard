@@ -1,16 +1,16 @@
 {
-  "atualizado": "22/12/2026 15:37 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 16:38 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
   "virada": 165130,
   "exterior": "Neutro",
-  "vix": "17,51 (+0,7%)",
+  "vix": "17,44 (+0,3%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.810 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 3.030 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 184735,
+      "valor": 184760,
       "tipo": "resistencia"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 167855,
+      "valor": 167880,
       "tipo": "suporte"
     },
     {
@@ -38,33 +38,33 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.305,55",
+      "preco": "7.309,44",
       "regime": "Negativo",
-      "detalhe": "Virada 7.326; abaixo = risco de movimento forte"
+      "detalhe": "Virada 7.322; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "727,39",
+      "preco": "727,74",
       "regime": "Positivo",
-      "detalhe": "Virada 724,55; suporte 700"
+      "detalhe": "Virada 724,61; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "667,10",
-      "regime": "Positivo",
-      "detalhe": "Virada 661,63; suporte 650"
+      "preco": "668,38",
+      "regime": "Negativo",
+      "detalhe": "Virada 673,95; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "265,63",
+      "preco": "265,67",
       "regime": "Negativo",
-      "detalhe": "Virada 276,99; suporte 260"
+      "detalhe": "Virada 277,01; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,85",
+      "preco": "29,88",
       "regime": "Negativo",
-      "detalhe": "Virada 31,64; suporte 29,83; resistência 32,83"
+      "detalhe": "Virada 31,70; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
@@ -72,11 +72,11 @@
       "hora": "08:00",
       "evento": "BR: Confiança do Consumidor FGV (dez)",
       "impacto": "Baixo",
-      "detalhe": "84,0 pts • anterior 83,5"
+      "detalhe": "84,0 pts (+0,5) • anterior 83,5"
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP – variação semanal de empregos",
+      "evento": "EUA: Variação semanal de empregos ADP",
       "impacto": "Medio",
       "detalhe": "+4,75 mil • anterior 2,75 mil (revisado)"
     },
@@ -87,52 +87,46 @@
       "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (revisado)"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Índice de Manufatura Fed de Richmond (dez)",
-      "impacto": "Baixo",
-      "detalhe": "Proj. 4 • anterior 3"
-    },
-    {
       "hora": "13:30",
-      "evento": "EUA: Leilão do Tesouro – T-bill 52 semanas",
-      "impacto": "Medio",
+      "evento": "EUA: Leilão T-Bill 52 semanas",
+      "impacto": "Baixo",
       "detalhe": "Anterior 4,365%"
     },
     {
       "hora": "18:30",
       "evento": "EUA: Estoques de petróleo API (semanal)",
       "impacto": "Baixo",
-      "detalhe": "Anterior −1,432 mi barris"
+      "detalhe": "Anterior −1,432M barris"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ibovespa cai com ajustes e pressão de Vale",
-      "tema": "Bolsa / Minério - peso alto",
+      "titulo": "Câmara dos EUA aprova controle de exportação de chips de IA",
+      "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/"
+      "url": "https://www.infomoney.com.br/mundo/camara-dos-eua-aprova-controle-mais-rigido-a-exportacao-de-chips-de-ia-apos-nvidia/"
     },
     {
-      "titulo": "Minério perto de “ruptura” a US$ 85 pesa em VALE3",
-      "tema": "Minério - peso alto",
+      "titulo": "Minério perto de ruptura a US$ 85 pressiona VALE3",
+      "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/"
     },
     {
-      "titulo": "Liquidação em chips derruba Nasdaq e esfria rali",
-      "tema": "Exterior - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-nvidia-cai-forte/"
-    },
-    {
-      "titulo": "Irã confirma ataque a base dos EUA; petróleo sobe",
+      "titulo": "Trump sugere fim da guerra com Irã; petróleo segue em alta",
       "tema": "Petróleo - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mundo/ira-confirma-envolvimento-em-ataque-a-base-militar-dos-eua-no-kuwait/"
+      "url": "https://www.infomoney.com.br/mundo/trump-sugere-fim-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia/"
     },
     {
-      "titulo": "BBA: Ibovespa em sobrevenda; histórico aponta alta",
-      "tema": "Bolsa - peso baixo",
+      "titulo": "Trabuco convida Samuel Pessôa para Política Econômica",
+      "tema": "Fiscal - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/politica/trabuco-convida-samuel-pessoa-para-secretaria-de-politica-economica-diz-jornal/"
+    },
+    {
+      "titulo": "Ibovespa entra em sobrevenda, diz BBA",
+      "tema": "Técnico - peso baixo",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/"
     }
@@ -140,8 +134,8 @@
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "22/12",
-    "saldo_dia": "Ao vivo 15:00, WING27 a 167.460: Goldman −62.600 e Morgan −31.441 vendem; XP +36.263 e BTG +19.390 compram",
-    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 a 166.396",
+    "saldo_dia": "WING27 a 167.460 (15:00, ao vivo): Goldman vende −62.600 ctr e Morgan −31.441; XP +36.263 e BTG +19.390 compram.",
+    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 a 166.396; XP −31.805.",
     "comprados": [
       {
         "nome": "XP",
