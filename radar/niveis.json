@@ -1,8 +1,8 @@
 {
-  "atualizado": "21/12/2026 22:26 (OI do pregao 18/12)",
+  "atualizado": "21/12/2026 23:25 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
   "virada": 0,
-  "exterior": "Neutro",
+  "exterior": "Risk On",
   "vix": "17,00 (-2,2%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
@@ -20,12 +20,12 @@
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 153920,
+      "valor": 153940,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 153920,
+      "valor": 153940,
       "tipo": "suporte"
     }
   ],
