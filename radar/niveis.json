@@ -1,16 +1,16 @@
 {
-  "atualizado": "22/12/2026 06:27 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 07:28 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
   "virada": 165540,
   "exterior": "Neutro",
-  "vix": "17,59 (+3,5%)",
+  "vix": "17,71 (+4,2%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 4.930 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 4.935 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 197060,
+      "valor": 197070,
       "tipo": "resistencia"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 168775,
+      "valor": 168780,
       "tipo": "suporte"
     },
     {
@@ -46,13 +46,13 @@
       "ticker": "SPY",
       "preco": "731,48",
       "regime": "Positivo",
-      "detalhe": "Virada 722,94; suporte 700"
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "677,99",
       "regime": "Positivo",
-      "detalhe": "Virada 661,63; suporte 650"
+      "detalhe": "Virada 668,20; suporte 670"
     },
     {
       "ticker": "IWM",
@@ -71,14 +71,14 @@
     {
       "hora": "08:00",
       "evento": "BR: Confiança do Consumidor FGV (dez)",
-      "impacto": "Medio",
+      "impacto": "Baixo",
       "detalhe": "Anterior 83,5"
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP: variação semanal de empregos",
+      "evento": "EUA: ADP: variação semanal do emprego",
       "impacto": "Baixo",
-      "detalhe": "Anterior 1,3 mil"
+      "detalhe": "Anterior 1,25 mil"
     },
     {
       "hora": "12:00",
@@ -88,60 +88,60 @@
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Índice de Manufatura Fed Richmond (dez)",
+      "evento": "EUA: Índice industrial do Fed de Richmond (dez)",
       "impacto": "Baixo",
       "detalhe": "Proj. 4 • anterior 3"
     },
     {
-      "hora": "13:30",
-      "evento": "EUA: Leilão T-Bill 52 semanas",
-      "impacto": "Baixo",
-      "detalhe": "Anterior 4,365%"
+      "hora": "15:00",
+      "evento": "EUA: Leilão de Treasuries de 20 anos",
+      "impacto": "Medio",
+      "detalhe": "Demanda pelo papel longo; Fed com alta em jan. precificada"
     },
     {
-      "hora": "18:00",
-      "evento": "BR: STF encerra julgamento do adiamento da reforma tributária",
-      "impacto": "Medio",
-      "detalhe": "Julgamento virtual; pesa na abertura de 23/12"
+      "hora": "18:30",
+      "evento": "EUA: API: estoques semanais de petróleo",
+      "impacto": "Baixo",
+      "detalhe": "Anterior −1,432 mi barris"
     }
   ],
   "noticias": [
     {
-      "titulo": "Estrangeiros tiram R$ 1,4 bi; dezembro soma −R$ 18,7 bi",
-      "tema": "Fluxo - peso alto",
+      "titulo": "EUA x China: lei de chips derruba tech; Nasdaq futuro cai",
+      "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/21/estrangeiros-retiram-r-14-bilhao-em-acoes-da-b3-em-17-de-dezembro.ghtml"
+      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-22-12-26-lils/"
     },
     {
-      "titulo": "Ibovespa sobe 1,41% com exterior, petróleo e Petrobras",
-      "tema": "Exterior - peso médio",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/ibovespa-21-12-26-lils/"
+      "titulo": "Mercado vê alta do Fed em janeiro; PCE sai na quarta",
+      "tema": "Juros EUA - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-com-duvidas-sobre-acoes-de-ia-e-trajetoria-dos-juros/"
     },
     {
-      "titulo": "STF decide até 18h adiamento da reforma tributária",
+      "titulo": "Reforma tributária adiada; Dino leva caso ao plenário",
       "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-tem-decisao-do-stf-sobre-reforma-tributaria-e-confianca-do-consumidor-no-radar/"
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/22/reforma-tributaria-tem-inicio-adiado-mas-cenario-e-incerto.ghtml"
     },
     {
-      "titulo": "Focus piora IPCA e PIB de 2027; minério na mínima de 4 anos",
-      "tema": "Juros - peso médio",
+      "titulo": "Minério na mínima em 4 anos pesa sobre Vale",
+      "tema": "Minério - peso médio",
       "vies": "Baixa",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/"
     },
     {
-      "titulo": "Mercado espera que Trabuco alinhe fiscal e monetária",
-      "tema": "Fiscal - peso médio",
+      "titulo": "Brent acima de US$ 90 com Ormuz; Petrobras ex-proventos",
+      "tema": "Petróleo - peso médio",
       "vies": "Neutro",
-      "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml"
+      "url": "https://www.moneytimes.com.br/ibovespa-21-12-26-lils"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 169.635 (+1.744) às 15h: Ideal +23.246 e Goldman +22.054 compram; XP −19.012 lidera a venda",
-    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113",
+    "saldo_dia": "WING27 a 169.635 (+1.744 pts) às 15h: Ideal (+23.246) e Goldman (+22.054) compram; XP lidera venda (−19.012 ctr)",
+    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 a 167.166",
     "comprados": [
       {
         "nome": "Ideal",
