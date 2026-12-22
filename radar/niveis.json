@@ -1,22 +1,27 @@
 {
-  "atualizado": "22/12/2026 14:36 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 15:37 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
   "virada": 165130,
   "exterior": "Neutro",
-  "vix": "18,10 (+4,1%)",
+  "vix": "17,51 (+0,7%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.245 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.810 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 184735,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175635,
       "tipo": "resistencia"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 168135,
-      "tipo": "resistencia"
+      "nome": "Suporte EWZ put",
+      "valor": 167855,
+      "tipo": "suporte"
     },
     {
       "nome": "Suporte BOVA11 put",
@@ -27,44 +32,39 @@
       "nome": "Virada BOVA11",
       "valor": 165130,
       "tipo": "virada"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 156865,
-      "tipo": "suporte"
     }
   ],
   "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.281,69",
+      "preco": "7.305,55",
       "regime": "Negativo",
-      "detalhe": "Virada 7.324; abaixo = risco de movimento forte"
+      "detalhe": "Virada 7.326; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "725,00",
+      "preco": "727,39",
       "regime": "Positivo",
-      "detalhe": "Virada 724,47; suporte 700"
+      "detalhe": "Virada 724,55; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "664,04",
-      "regime": "Negativo",
-      "detalhe": "Virada 673,83; suporte 660"
+      "preco": "667,10",
+      "regime": "Positivo",
+      "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "264,94",
+      "preco": "265,63",
       "regime": "Negativo",
-      "detalhe": "Virada 277,01; suporte 260"
+      "detalhe": "Virada 276,99; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,70",
+      "preco": "29,85",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,64; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
@@ -76,15 +76,27 @@
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP – variação semanal do emprego",
+      "evento": "EUA: ADP – variação semanal de empregos",
       "impacto": "Medio",
-      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado de 1,25 mil)"
+      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado)"
     },
     {
       "hora": "12:00",
       "evento": "EUA: Confiança do Consumidor Conference Board (dez)",
-      "impacto": "Medio",
+      "impacto": "Alto",
       "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (revisado)"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Índice de Manufatura Fed de Richmond (dez)",
+      "impacto": "Baixo",
+      "detalhe": "Proj. 4 • anterior 3"
+    },
+    {
+      "hora": "13:30",
+      "evento": "EUA: Leilão do Tesouro – T-bill 52 semanas",
+      "impacto": "Medio",
+      "detalhe": "Anterior 4,365%"
     },
     {
       "hora": "18:30",
@@ -95,77 +107,82 @@
   ],
   "noticias": [
     {
-      "titulo": "Lei de chips dos EUA derruba semicondutores e Nasdaq",
-      "tema": "Exterior - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-nvidia-cai-forte/"
-    },
-    {
-      "titulo": "Ibovespa recua com ajustes e pressão de Vale",
-      "tema": "Ibovespa - peso alto",
+      "titulo": "Ibovespa cai com ajustes e pressão de Vale",
+      "tema": "Bolsa / Minério - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/"
     },
     {
-      "titulo": "Minério perto da mínima de 4 anos pesa sobre VALE3",
-      "tema": "Minério - peso médio",
+      "titulo": "Minério perto de “ruptura” a US$ 85 pesa em VALE3",
+      "tema": "Minério - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/"
     },
     {
-      "titulo": "FMI alerta para dívida pressionando juros longos",
-      "tema": "Fiscal/Juros - peso médio",
+      "titulo": "Liquidação em chips derruba Nasdaq e esfria rali",
+      "tema": "Exterior - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/fmi-alerta-para-pressao-de-aumento-da-divida-sobre-taxas-de-juros-de-longo-prazo/"
+      "url": "https://www.infomoney.com.br/mercados/liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-nvidia-cai-forte/"
     },
     {
-      "titulo": "Irã confirma ataque a base dos EUA no Kuwait",
+      "titulo": "Irã confirma ataque a base dos EUA; petróleo sobe",
       "tema": "Petróleo - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/ira-confirma-envolvimento-em-ataque-a-base-militar-dos-eua-no-kuwait/"
+    },
+    {
+      "titulo": "BBA: Ibovespa em sobrevenda; histórico aponta alta",
+      "tema": "Bolsa - peso baixo",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
-    "data": "21/12",
-    "saldo_dia": "21/12 (15:00): WING27 a 169.635 (+1.744); Ideal +23.246 e Goldman +22.054 compram; XP −19.012 lidera a venda.",
-    "saldo_10d": "WING27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 e XP −25.113.",
+    "data": "22/12",
+    "saldo_dia": "Ao vivo 15:00, WING27 a 167.460: Goldman −62.600 e Morgan −31.441 vendem; XP +36.263 e BTG +19.390 compram",
+    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 a 166.396",
     "comprados": [
       {
-        "nome": "Ideal",
-        "ctr": 23246,
-        "pm": 169526
+        "nome": "XP",
+        "ctr": 36263,
+        "pm": 168953
       },
       {
-        "nome": "Goldman",
-        "ctr": 22054,
-        "pm": 169087
+        "nome": "BTG",
+        "ctr": 19390,
+        "pm": 168814
       },
       {
-        "nome": "JP Morgan",
-        "ctr": 8691,
-        "pm": 168164
+        "nome": "Itaú",
+        "ctr": 9370,
+        "pm": 168642
+      },
+      {
+        "nome": "Citigroup",
+        "ctr": 7976,
+        "pm": 167743
       }
     ],
     "vendidos": [
       {
-        "nome": "XP",
-        "ctr": -19012,
-        "pm": 169903
-      },
-      {
-        "nome": "BTG",
-        "ctr": -7793,
-        "pm": 169781
-      },
-      {
-        "nome": "Ágora",
-        "ctr": -6985,
-        "pm": 170025
+        "nome": "Goldman",
+        "ctr": -62600,
+        "pm": 167916
       },
       {
         "nome": "Morgan",
-        "ctr": -5997,
+        "ctr": -31441,
+        "pm": 168347
+      },
+      {
+        "nome": "BGC",
+        "ctr": -5380,
+        "pm": 167492
+      },
+      {
+        "nome": "Ideal",
+        "ctr": -4665,
         "pm": "n/d"
       }
     ]
