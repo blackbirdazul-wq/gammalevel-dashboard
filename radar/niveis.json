@@ -1,17 +1,27 @@
 {
-  "atualizado": "22/12/2026 11:33 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 12:34 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
-  "virada": 165180,
+  "virada": 165130,
   "exterior": "Neutro",
-  "vix": "17,55 (+0,9%)",
+  "vix": "17,40 (+0,1%)",
   "eua_gamma": "Positivo",
-  "ewz_gamma": "",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.830 pts",
+  "ewz_gamma": "Negativo",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.775 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 184605,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175635,
       "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 167735,
+      "tipo": "suporte"
     },
     {
       "nome": "Suporte BOVA11 put",
@@ -20,7 +30,7 @@
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 165180,
+      "valor": 165130,
       "tipo": "virada"
     }
   ],
@@ -28,27 +38,33 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.304,17",
+      "preco": "7.312,61",
       "regime": "Positivo",
       "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
-      "preco": "727,22",
+      "preco": "728,02",
       "regime": "Positivo",
-      "detalhe": "Virada 722,94; suporte 700"
+      "detalhe": "Virada 724,19; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "668,08",
-      "regime": "Positivo",
-      "detalhe": "Virada 661,63; suporte 650"
+      "preco": "667,97",
+      "regime": "Negativo",
+      "detalhe": "Virada 673,12; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "266,66",
+      "preco": "266,29",
       "regime": "Negativo",
-      "detalhe": "Virada 277,13; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
+    },
+    {
+      "ticker": "EWZ",
+      "preco": "29,86",
+      "regime": "Negativo",
+      "detalhe": "Virada 31,70; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
@@ -56,70 +72,70 @@
       "hora": "08:00",
       "evento": "BR: Confiança do Consumidor FGV (dez)",
       "impacto": "Baixo",
-      "detalhe": "84,0 pts (+0,5 pt) • anterior 83,5"
+      "detalhe": "84,0 pts • anterior 83,5"
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP semanal – emprego privado (NER Pulse)",
+      "evento": "EUA: ADP – variação semanal de empregos",
       "impacto": "Medio",
-      "detalhe": "4.750/semana • anterior revisado 2.750"
+      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado)"
     },
     {
       "hora": "12:00",
       "evento": "EUA: Confiança do Consumidor Conference Board (dez)",
-      "impacto": "Medio",
-      "detalhe": "Proj. 101,6 • anterior 103,3"
+      "impacto": "Alto",
+      "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (revisado)"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Índice de manufatura do Fed de Richmond (dez)",
-      "impacto": "Baixo",
-      "detalhe": "Proj. 4 • anterior 3"
+      "hora": "15:00",
+      "evento": "EUA: Leilão do Tesouro – T-bond 20 anos",
+      "impacto": "Medio",
+      "detalhe": "Resultado após o leilão"
     },
     {
       "hora": "18:30",
-      "evento": "EUA: API – estoques semanais de petróleo",
+      "evento": "EUA: Estoques de petróleo API (semanal)",
       "impacto": "Baixo",
-      "detalhe": "anterior −1,432 mi de barris"
+      "detalhe": "Anterior -1,432 mi barris"
     }
   ],
   "noticias": [
     {
-      "titulo": "Câmara dos EUA aprova controle de exportação de chips",
-      "tema": "Exterior / IA - peso alto",
+      "titulo": "Lei de chips nos EUA reacende temor com IA e derruba Nasdaq",
+      "tema": "Exterior - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mundo/camara-dos-eua-aprova-controle-mais-rigido-a-exportacao-de-chips-de-ia-apos-nvidia/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/"
     },
     {
-      "titulo": "Venda de semicondutores interrompe rali; Nvidia cai forte",
-      "tema": "Bolsas EUA - peso médio",
+      "titulo": "Ibovespa recua com pressão de Vale e minério em queda",
+      "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-nvidia-cai-forte/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/"
     },
     {
-      "titulo": "Irã confirma ataque a base dos EUA no Kuwait",
-      "tema": "Geopolítica/Petróleo - peso médio",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mundo/ira-confirma-envolvimento-em-ataque-a-base-militar-dos-eua-no-kuwait/"
+      "titulo": "Adiamento da reforma tributária e fiscal pesam na bolsa",
+      "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/"
     },
     {
-      "titulo": "Ibovespa em sobrevenda; histórico aponta alta, diz BBA",
-      "tema": "Técnico - peso médio",
+      "titulo": "Brent amplia ganhos após alta de quase 9% em 4 pregões",
+      "tema": "Petróleo - peso médio",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/"
+      "url": "https://br.advfn.com/jornal/2026/12/petroleo-brent-amplia-ganhos-alta-9-quatro-pregoes"
     },
     {
-      "titulo": "Ritmo de Natal com reforma tributária adiada no radar",
-      "tema": "Fiscal - peso baixo",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/mercado-entra-em-ritmo-de-natal-com-agenda-esvaziada-e-reforma-tributaria-no-radar-ibovespa-em-dolar-sobe-hoje-22-igdl/"
+      "titulo": "Estrangeiros seguem tirando bilhões da B3 em dezembro",
+      "tema": "Fluxo estrangeiro - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/o-vai-e-vem-dos-bilhoes-estrangeiros-na-bolsa-brasileira-e-o-que-pode-traze-los-de-volta-em-2027/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
-    "saldo_dia": "WING27 às 15:00: Ideal +23.246 e Goldman +22.054 ctr na compra; XP −19.012 ctr lidera a venda",
-    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254 a 167.166",
+    "saldo_dia": "WING27 a 169.635 (+1.744 pts) às 15:00: Ideal (+23.246) e Goldman (+22.054) compram; XP lidera a venda (−19.012 ctr).",
+    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113.",
     "comprados": [
       {
         "nome": "Ideal",
