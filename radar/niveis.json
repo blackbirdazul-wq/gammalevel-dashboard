@@ -1,12 +1,12 @@
 {
-  "atualizado": "22/12/2026 18:41 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 20:42 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
-  "virada": 165130,
-  "exterior": "Neutro",
+  "virada": 165285,
+  "exterior": "Risk On",
   "vix": "17,35 (-0,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 3.260 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 3.105 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 165130,
+      "valor": 165285,
       "tipo": "virada"
     }
   ],
