@@ -1,16 +1,16 @@
 {
-  "atualizado": "22/12/2026 16:38 (OI do pregao 21/12)",
+  "atualizado": "22/12/2026 17:39 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
   "virada": 165130,
   "exterior": "Neutro",
-  "vix": "17,44 (+0,3%)",
+  "vix": "17,56 (+1,0%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 3.030 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 3.365 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 184760,
+      "valor": 184885,
       "tipo": "resistencia"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 167880,
+      "valor": 167990,
       "tipo": "suporte"
     },
     {
@@ -38,31 +38,31 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.309,44",
+      "preco": "7.310,34",
       "regime": "Negativo",
-      "detalhe": "Virada 7.322; abaixo = risco de movimento forte"
+      "detalhe": "Virada 7.324; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "727,74",
+      "preco": "727,89",
       "regime": "Positivo",
-      "detalhe": "Virada 724,61; suporte 700"
+      "detalhe": "Virada 718,93; suporte 700"
     },
     {
       "ticker": "QQQ",
-      "preco": "668,38",
-      "regime": "Negativo",
-      "detalhe": "Virada 673,95; suporte 650"
+      "preco": "667,83",
+      "regime": "Positivo",
+      "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
-      "preco": "265,67",
+      "preco": "265,45",
       "regime": "Negativo",
-      "detalhe": "Virada 277,01; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,88",
+      "preco": "29,92",
       "regime": "Negativo",
       "detalhe": "Virada 31,70; suporte 29,83; resistência 32,83"
     }
@@ -72,70 +72,76 @@
       "hora": "08:00",
       "evento": "BR: Confiança do Consumidor FGV (dez)",
       "impacto": "Baixo",
-      "detalhe": "84,0 pts (+0,5) • anterior 83,5"
+      "detalhe": "84,0 pts • anterior 83,5"
     },
     {
       "hora": "10:15",
-      "evento": "EUA: Variação semanal de empregos ADP",
-      "impacto": "Medio",
-      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado)"
+      "evento": "EUA: ADP variação semanal de empregos",
+      "impacto": "Baixo",
+      "detalhe": "+4,75 mil • anterior +2,75 mil (rev.)"
     },
     {
       "hora": "12:00",
       "evento": "EUA: Confiança do Consumidor Conference Board (dez)",
+      "impacto": "Medio",
+      "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (rev.)"
+    },
+    {
+      "hora": "09:00",
+      "evento": "BR: IPCA-15 dez (qua 23/12, pesa na abertura)",
       "impacto": "Alto",
-      "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (revisado)"
+      "detalhe": "Proj. 0,67% m/m (5,07% 12m) • anterior 0,22%"
     },
     {
-      "hora": "13:30",
-      "evento": "EUA: Leilão T-Bill 52 semanas",
-      "impacto": "Baixo",
-      "detalhe": "Anterior 4,365%"
+      "hora": "10:30",
+      "evento": "EUA: PCE nov (qua 23/12)",
+      "impacto": "Alto",
+      "detalhe": "Proj. 0,0% m/m, 3,7% a/a; núcleo 0,2% / 3,3% • ant. 3,8% a/a"
     },
     {
-      "hora": "18:30",
-      "evento": "EUA: Estoques de petróleo API (semanal)",
-      "impacto": "Baixo",
-      "detalhe": "Anterior −1,432M barris"
+      "hora": "10:30",
+      "evento": "EUA: PIB 3T, 3ª estimativa (qua 23/12)",
+      "impacto": "Medio",
+      "detalhe": "Proj. 4,3% anualizado"
     }
   ],
   "noticias": [
     {
-      "titulo": "Câmara dos EUA aprova controle de exportação de chips de IA",
+      "titulo": "Câmara dos EUA aprova controle de chips e derruba tech",
       "tema": "Exterior - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mundo/camara-dos-eua-aprova-controle-mais-rigido-a-exportacao-de-chips-de-ia-apos-nvidia/"
     },
     {
-      "titulo": "Minério perto de ruptura a US$ 85 pressiona VALE3",
+      "titulo": "Minério perto de 'ruptura' a US$ 85 pressiona Vale",
       "tema": "Minério / Vale - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/"
     },
     {
-      "titulo": "Trump sugere fim da guerra com Irã; petróleo segue em alta",
+      "titulo": "IPCA-15 de dezembro deve acelerar e passar de 5% em 12m",
+      "tema": "Inflação / Juros - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/economia/ipca-15-de-dezembro-deve-mostrar-aceleracao-e-inflacao-anualizada-acima-de-5"
+    },
+    {
+      "titulo": "Trump sugere fim da guerra com o Irã; petróleo em foco",
       "tema": "Petróleo - peso médio",
       "vies": "Neutro",
       "url": "https://www.infomoney.com.br/mundo/trump-sugere-fim-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia/"
     },
     {
-      "titulo": "Trabuco convida Samuel Pessôa para Política Econômica",
+      "titulo": "Trabuco convida Samuel Pessôa para a SPE, diz jornal",
       "tema": "Fiscal - peso médio",
       "vies": "Alta",
       "url": "https://www.infomoney.com.br/politica/trabuco-convida-samuel-pessoa-para-secretaria-de-politica-economica-diz-jornal/"
-    },
-    {
-      "titulo": "Ibovespa entra em sobrevenda, diz BBA",
-      "tema": "Técnico - peso baixo",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "22/12",
-    "saldo_dia": "WING27 a 167.460 (15:00, ao vivo): Goldman vende −62.600 ctr e Morgan −31.441; XP +36.263 e BTG +19.390 compram.",
-    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 a 166.396; XP −31.805.",
+    "saldo_dia": "WING27 a 167.460 (15h): Goldman −62.600 e Morgan −31.441 vendem; XP +36.263 e BTG +19.390 compram",
+    "saldo_10d": "G27 (16–21/12): Morgan +162.741 a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461, XP −31.805",
     "comprados": [
       {
         "nome": "XP",
