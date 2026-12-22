@@ -1,31 +1,36 @@
 {
-  "atualizado": "22/12/2026 01:25 (OI do pregao 18/12)",
+  "atualizado": "22/12/2026 05:27 (OI do pregao 18/12)",
   "pregao": "18/12/2026",
-  "virada": 0,
+  "virada": 165540,
   "exterior": "Neutro",
-  "vix": "17,00 (-2,2%)",
+  "vix": "17,00 (+0,0%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "",
+  "contexto": "Gamma positivo, acima da virada, faltam 4.935 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168755,
+      "valor": 197070,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Resist. BOVA11 call wall",
+      "valor": 175635,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157440,
+      "valor": 168780,
       "tipo": "suporte"
     },
     {
-      "nome": "Resist. BOVA11 call wall",
-      "valor": 153940,
-      "tipo": "resistencia"
+      "nome": "Virada BOVA11",
+      "valor": 165540,
+      "tipo": "virada"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 153940,
+      "valor": 165305,
       "tipo": "suporte"
     }
   ],
@@ -35,102 +40,108 @@
       "ticker": "SPX",
       "preco": "7.349,16",
       "regime": "Positivo",
-      "detalhe": "Virada 7.295; suporte 7.300"
+      "detalhe": "Virada 7.218; suporte 7.000"
     },
     {
       "ticker": "SPY",
       "preco": "731,48",
       "regime": "Positivo",
-      "detalhe": "Virada 718,93; suporte 700"
+      "detalhe": "Virada 722,94; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "677,99",
       "regime": "Positivo",
-      "detalhe": "Virada 668,20; suporte 670"
+      "detalhe": "Virada 661,63; suporte 650"
     },
     {
       "ticker": "IWM",
       "preco": "267,59",
       "regime": "Negativo",
-      "detalhe": "Virada 278,45; suporte 260"
+      "detalhe": "Virada 277,13; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "30,13",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,80; suporte 29,83; resistência 34,83"
     }
   ],
   "agenda": [
     {
       "hora": "08:00",
       "evento": "BR: Confiança do Consumidor FGV (dez)",
-      "impacto": "Baixo",
+      "impacto": "Medio",
       "detalhe": "Anterior 83,5"
     },
     {
       "hora": "10:15",
-      "evento": "EUA: ADP: variação semanal do emprego",
+      "evento": "EUA: ADP: variação semanal de empregos",
       "impacto": "Baixo",
       "detalhe": "Anterior 1,3 mil"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Confiança do consumidor Conference Board (dez)",
+      "evento": "EUA: Confiança do Consumidor Conference Board (dez)",
       "impacto": "Medio",
       "detalhe": "Proj. 101,6 • anterior 103,3"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Índice industrial do Fed de Richmond (dez)",
+      "evento": "EUA: Índice de Manufatura Fed Richmond (dez)",
       "impacto": "Baixo",
       "detalhe": "Proj. 4 • anterior 3"
     },
     {
-      "hora": "18:30",
-      "evento": "EUA: API: estoques semanais de petróleo",
+      "hora": "13:30",
+      "evento": "EUA: Leilão T-Bill 52 semanas",
       "impacto": "Baixo",
-      "detalhe": "Pós-fechamento; véspera de IPCA-15 e PCE (23/12)"
+      "detalhe": "Anterior 4,365%"
+    },
+    {
+      "hora": "18:00",
+      "evento": "BR: STF encerra julgamento do adiamento da reforma tributária",
+      "impacto": "Medio",
+      "detalhe": "Julgamento virtual; pesa na abertura de 23/12"
     }
   ],
   "noticias": [
     {
-      "titulo": "Petróleo firme com ataques no Oriente Médio; Brent ~US$ 90",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
-      "url": "https://br.investing.com/news/commodities-news/petroleo-se-mantem-firme-com-ataques-no-oriente-medio-alimentando-preocupacoes-2159283"
-    },
-    {
-      "titulo": "Ibovespa sobe 1,41%; Petrobras passa a ex-dividendos",
-      "tema": "Petrobras - peso médio",
+      "titulo": "Estrangeiros tiram R$ 1,4 bi; dezembro soma −R$ 18,7 bi",
+      "tema": "Fluxo - peso alto",
       "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-21-12-26-lils"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/21/estrangeiros-retiram-r-14-bilhao-em-acoes-da-b3-em-17-de-dezembro.ghtml"
     },
     {
-      "titulo": "Juros sobem com piora do Focus e saída de fim de ano",
-      "tema": "Juros - peso médio",
-      "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/21/semana-curta-tem-liquidez-baixa-fluxo-de-saida-de-fim-de-ano-e-avanco-nos-juros-com-piora-nas-projecoes-de-2027.ghtml"
-    },
-    {
-      "titulo": "Tecnologia em NY se recupera e sustenta apetite a risco",
+      "titulo": "Ibovespa sobe 1,41% com exterior, petróleo e Petrobras",
       "tema": "Exterior - peso médio",
       "vies": "Alta",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
+      "url": "https://www.moneytimes.com.br/ibovespa-21-12-26-lils/"
     },
     {
-      "titulo": "Minério cai 1,68% em Dalian, menor nível em 4 anos",
-      "tema": "Minério/Vale - peso baixo",
+      "titulo": "STF decide até 18h adiamento da reforma tributária",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-tem-decisao-do-stf-sobre-reforma-tributaria-e-confianca-do-consumidor-no-radar/"
+    },
+    {
+      "titulo": "Focus piora IPCA e PIB de 2027; minério na mínima de 4 anos",
+      "tema": "Juros - peso médio",
       "vies": "Baixa",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-abre-semana-de-natal-de-olho-no-focus-e-sob-risco-de-maior-volatilidade/"
+    },
+    {
+      "titulo": "Mercado espera que Trabuco alinhe fiscal e monetária",
+      "tema": "Fiscal - peso médio",
+      "vies": "Neutro",
+      "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "21/12",
     "saldo_dia": "WING27 169.635 (+1.744) às 15h: Ideal +23.246 e Goldman +22.054 compram; XP −19.012 lidera a venda",
-    "saldo_10d": "G27 (3 pregões): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113",
+    "saldo_10d": "WING27 (16–18/12): Morgan +188.019 ctr a 166.408 × Ágora −156.738 a 167.039; Goldman −58.254, XP −25.113",
     "comprados": [
       {
         "nome": "Ideal",
