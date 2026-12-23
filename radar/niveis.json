@@ -1,31 +1,36 @@
 {
-  "atualizado": "23/12/2026 05:40 (OI do pregao 21/12)",
-  "pregao": "21/12/2026",
-  "virada": 0,
+  "atualizado": "23/12/2026 06:41 (OI do pregao 22/12)",
+  "pregao": "22/12/2026",
+  "virada": 165495,
   "exterior": "Risk On",
-  "vix": "17,34 (-0,1%)",
-  "eua_gamma": "Positivo",
+  "vix": "17,22 (-0,7%)",
+  "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.895 pts",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 184640,
+      "valor": 184645,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Resist. BOVA11 call wall",
+      "valor": 175445,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 167765,
+      "valor": 167770,
       "tipo": "suporte"
     },
     {
-      "nome": "Resist. BOVA11 call wall",
-      "valor": 151705,
-      "tipo": "resistencia"
+      "nome": "Virada BOVA11",
+      "valor": 165495,
+      "tipo": "virada"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 151705,
+      "valor": 165125,
       "tipo": "suporte"
     }
   ],
@@ -33,9 +38,9 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.349,16",
-      "regime": "Positivo",
-      "detalhe": "Virada 7.320; suporte 7.300"
+      "preco": "7.318,07",
+      "regime": "Negativo",
+      "detalhe": "Virada 7.320; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
