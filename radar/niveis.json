@@ -1,10 +1,10 @@
 {
-  "atualizado": "23/12/2026 01:40 (OI do pregao 21/12)",
+  "atualizado": "23/12/2026 02:40 (OI do pregao 21/12)",
   "pregao": "21/12/2026",
   "virada": 0,
   "exterior": "Neutro",
   "vix": "17,35 (-0,2%)",
-  "eua_gamma": "Positivo",
+  "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
@@ -33,9 +33,9 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.349,16",
-      "regime": "Positivo",
-      "detalhe": "Virada 7.320; suporte 7.300"
+      "preco": "7.318,07",
+      "regime": "Negativo",
+      "detalhe": "Virada 7.320; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
