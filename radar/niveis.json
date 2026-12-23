@@ -1,9 +1,9 @@
 {
-  "atualizado": "23/12/2026 06:41 (OI do pregao 22/12)",
+  "atualizado": "23/12/2026 07:41 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
   "virada": 165495,
   "exterior": "Risk On",
-  "vix": "17,22 (-0,7%)",
+  "vix": "17,25 (-0,6%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "Gamma positivo, acima da virada, faltam 2.895 pts",
@@ -46,19 +46,19 @@
       "ticker": "SPY",
       "preco": "728,70",
       "regime": "Positivo",
-      "detalhe": "Virada 725,06; suporte 700"
+      "detalhe": "Virada 723,75; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "669,19",
       "regime": "Negativo",
-      "detalhe": "Virada 674,14; suporte 669"
+      "detalhe": "Virada 671,13; suporte 650"
     },
     {
       "ticker": "IWM",
       "preco": "265,58",
       "regime": "Negativo",
-      "detalhe": "Virada 276,92; suporte 260"
+      "detalhe": "Virada 277,29; suporte 260"
     },
     {
       "ticker": "EWZ",
@@ -69,73 +69,79 @@
   ],
   "agenda": [
     {
-      "hora": "08:00",
-      "evento": "BR: Confiança do Consumidor FGV (dez)",
-      "impacto": "Baixo",
-      "detalhe": "84,0 pts • anterior 83,5"
+      "hora": "09:00",
+      "evento": "BR: IPCA-15 de dezembro (IBGE)",
+      "impacto": "Alto",
+      "detalhe": "Proj. 0,67% (5,08% em 12m) • anterior 0,22%"
     },
     {
-      "hora": "10:15",
-      "evento": "EUA: ADP – variação semanal do emprego",
-      "impacto": "Baixo",
-      "detalhe": "+4,75 mil • anterior 2,75 mil (revisado)"
+      "hora": "10:30",
+      "evento": "EUA: Inflação PCE e renda/gastos pessoais (nov)",
+      "impacto": "Alto",
+      "detalhe": "Núcleo proj. 3,7% a/a (LSEG)"
     },
     {
-      "hora": "12:00",
-      "evento": "EUA: Confiança do Consumidor Conference Board (dez)",
+      "hora": "10:30",
+      "evento": "EUA: PIB 3º tri — leitura final",
       "impacto": "Medio",
-      "detalhe": "92,2 vs proj. 102,0 • anterior 102,4 (revisado)"
+      "detalhe": "Proj. 4,3% anualizado • anterior 4,3%"
     },
     {
-      "hora": "15:00",
-      "evento": "EUA: Leilão de Treasuries de 20 anos",
+      "hora": "10:30",
+      "evento": "EUA: Encomendas de bens duráveis (nov)",
       "impacto": "Medio",
-      "detalhe": "Resultado não verificado"
+      "detalhe": "Proj. −0,6%"
     },
     {
-      "hora": "18:30",
-      "evento": "EUA: Estoques de petróleo API (pós-fechamento)",
+      "hora": "10:30",
+      "evento": "EUA: Pedidos de auxílio-desemprego",
       "impacto": "Baixo",
-      "detalhe": "Pós-fechamento; pesa na abertura de 23/12"
+      "detalhe": "Proj. 190 mil"
+    },
+    {
+      "hora": "14:30",
+      "evento": "BR: Fluxo cambial semanal (BC)",
+      "impacto": "Baixo",
+      "detalhe": "Dados até 18/12"
     }
   ],
   "noticias": [
     {
-      "titulo": "Dino leva ao plenário adiamento da reforma tributária",
+      "titulo": "Pessôa na Fazenda: juros desabam e Ibovespa reduz perdas",
       "tema": "Fiscal - peso alto",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/"
-    },
-    {
-      "titulo": "IPCA-15 e PCE amanhã; IPCA-15 deve passar de 5% em 12m",
-      "tema": "Inflação - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/"
-    },
-    {
-      "titulo": "Trabuco convida Samuel Pessôa; Ibovespa reduz perdas",
-      "tema": "Fiscal - peso médio",
       "vies": "Alta",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/22/ibovespa-recua-mas-reduz-perdas-com-possivel-indicacao-de-samuel-pessoa-a-fazenda.ghtml"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/23/juros-desabam-e-ibovespa-reduz-perdas-com-pessoa-na-fazenda.ghtml"
     },
     {
-      "titulo": "Lei de chips de IA nos EUA derruba Nasdaq e Ibovespa",
-      "tema": "Exterior - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.moneytimes.com.br/ibovespa-22-12-26-lils/"
+      "titulo": "IPCA-15 deve acelerar a 0,67% e levar 12m a 5,08%",
+      "tema": "Inflação BR - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/ipca-15-e-dados-de-inflacao-nos-eua-mexem-com-mercado-o-que-esperar-do-ibovespa-hoje-igdl"
     },
     {
-      "titulo": "Minério na mínima desde 2022 derruba Vale",
-      "tema": "Commodities - peso médio",
+      "titulo": "PCE e PIB dos EUA às 10h30 calibram apostas no Fed",
+      "tema": "Juros EUA - peso alto",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026"
+    },
+    {
+      "titulo": "Petróleo cai ~2% após Trump negar ação imediata no Irã",
+      "tema": "Petróleo - peso médio",
+      "vies": "Neutro",
+      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/"
+    },
+    {
+      "titulo": "Ibovespa cai 0,86% com pressão de Vale e minério fraco",
+      "tema": "Vale/minério - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "22/12",
-    "saldo_dia": "Leitura das 15:00: Goldman −62.600 ctr lidera a venda; XP +36.263 e BTG +19.390 compram; WING27 a 167.460",
-    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 ctr a 167.194; Goldman −39.461 ctr a 166.396",
+    "saldo_dia": "WING27 a 167.460 (15:00): Goldman vende −62.600 ctr e Morgan −31.441; XP compra +36.263 e BTG +19.390",
+    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 a 166.396",
     "comprados": [
       {
         "nome": "XP",
