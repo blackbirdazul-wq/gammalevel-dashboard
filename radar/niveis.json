@@ -1,70 +1,77 @@
 {
-  "atualizado": "23/12/2026 10:45 (OI do pregao 22/12)",
+  "atualizado": "23/12/2026 11:46 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
-  "virada": 165495,
-  "exterior": "Risk On",
-  "vix": "17,15 (-1,2%)",
-  "eua_gamma": "Negativo",
+  "virada": 165855,
+  "exterior": "Neutro",
+  "vix": "17,36 (+0,1%)",
+  "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.680 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.155 pts",
   "niveis": [
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 184135,
+      "tipo": "resistencia"
+    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175445,
       "tipo": "resistencia"
     },
     {
-      "nome": "Resist. EWZ call wall",
-      "valor": 167555,
-      "tipo": "resistencia"
+      "nome": "Suporte EWZ put",
+      "valor": 167310,
+      "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 165495,
+      "valor": 165855,
       "tipo": "virada"
     },
     {
       "nome": "Suporte BOVA11 put",
       "valor": 165125,
       "tipo": "suporte"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 156325,
-      "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "167.590 - 167.930",
+      "tipo": "Suporte",
+      "ativos": "3 ativos",
+      "detalhe": "QQQ virada, SPY put, QQQ put, SPX virada"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.318,07",
-      "regime": "Negativo",
-      "detalhe": "Virada 7.320; abaixo = risco de movimento forte"
+      "preco": "7.337,97",
+      "regime": "Positivo",
+      "detalhe": "Virada 7.320; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "728,70",
+      "preco": "730,61",
       "regime": "Positivo",
-      "detalhe": "Virada 718,93; suporte 700"
+      "detalhe": "Virada 723,75; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "669,19",
-      "regime": "Negativo",
-      "detalhe": "Virada 671,13; suporte 650"
+      "preco": "671,44",
+      "regime": "Positivo",
+      "detalhe": "Virada 671,13; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "265,58",
+      "preco": "266,30",
       "regime": "Negativo",
-      "detalhe": "Virada 278,45; suporte 260"
+      "detalhe": "Virada 277,29; suporte 260"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,94",
+      "preco": "29,96",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,70; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
@@ -72,76 +79,76 @@
       "hora": "09:00",
       "evento": "BR: IPCA-15 (dez)",
       "impacto": "Alto",
-      "detalhe": "0,67% vs proj. 0,66% • anterior 0,22%"
+      "detalhe": "0,67% vs proj. 0,66% • anterior 0,22%; 12m 5,08% vs proj. 5,07%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Núcleo do PCE (nov), a/a",
+      "evento": "EUA: Índice de preços PCE (nov)",
       "impacto": "Alto",
-      "detalhe": "3,4% vs proj. 3,4% • anterior 3,3%"
+      "detalhe": "0,1% m/m (núcleo 0,2%) • anterior 0,3% (núcleo 0,3%)"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: PCE cheio (nov), a/a",
+      "evento": "EUA: PIB 3º tri (final)",
       "impacto": "Medio",
-      "detalhe": "3,8% vs proj. 3,7% • anterior 3,8%"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: PIB 3º tri (leitura final, anualizado)",
-      "impacto": "Medio",
-      "detalhe": "4,3% vs proj. 4,3% • anterior 4,3%"
+      "detalhe": "4,3% vs proj. 4,3%"
     },
     {
       "hora": "10:30",
       "evento": "EUA: Pedidos de auxílio-desemprego",
       "impacto": "Medio",
-      "detalhe": "181 mil vs proj. 190 mil • anterior 181 mil"
+      "detalhe": "181 mil vs proj. 190 mil"
+    },
+    {
+      "hora": "10:30",
+      "evento": "EUA: Encomendas de bens duráveis (nov)",
+      "impacto": "Medio",
+      "detalhe": "-1,6% vs proj. -0,6% • anterior 0,2%"
     },
     {
       "hora": "14:30",
-      "evento": "BR: BC: fluxo cambial semanal",
+      "evento": "BR: Fluxo cambial semanal (BC)",
       "impacto": "Baixo",
-      "detalhe": "Dado semanal do BC"
+      "detalhe": "Anterior -US$ 1,515 bi"
     }
   ],
   "noticias": [
     {
-      "titulo": "IPCA-15 sobe 0,67% e serviços aceleram; DIs sobem",
-      "tema": "Juros BR - peso alto",
+      "titulo": "IPCA-15 sobe 0,67%; serviços aceleram e DIs sobem",
+      "tema": "Inflação/Juros - peso alto",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
     },
     {
-      "titulo": "PCE dos EUA em 3,8% a/a, acima do esperado; núcleo em linha",
+      "titulo": "Pós-PCE, mercado amplia aposta de alta do Fed em jan",
       "tema": "Juros EUA - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/economia/inflacao-nos-eua-nucleo-pce-novembro-2026/"
+      "vies": "Baixa",
+      "url": "https://br.advfn.com/jornal/2026/12/mercados-eua-abertura-dow-jones-hoje-quarta-feira-23-12-2026"
     },
     {
-      "titulo": "Petróleo cai ~3% após Trump negar plano contra o Irã",
+      "titulo": "Petróleo cai 3% com Trump sem plano contra Irã; PETR recua",
       "tema": "Petróleo - peso médio",
       "vies": "Baixa",
       "url": "https://www.infomoney.com.br/mundo/trump-diz-que-eua-nao-tem-um-plano-imediato-em-relacao-ao-ira/"
     },
     {
-      "titulo": "Equipe de Trabuco na Fazenda fica no radar do mercado",
+      "titulo": "Minério se recupera de mínimas de 4 anos; Vale em alta",
+      "tema": "Minério - peso médio",
+      "vies": "Alta",
+      "url": "https://www.infomoney.com.br/mercados/minerio-de-ferro-reduz-ganhos-apos-se-recuperar-das-minimas-de-quatro-anos/"
+    },
+    {
+      "titulo": "Equipe de Trabuco na Fazenda segue no radar",
       "tema": "Fiscal - peso médio",
       "vies": "Neutro",
       "url": "https://valor.globo.com/financas/noticia/2026/12/23/manha-no-mercado-dados-de-inflacao-no-brasil-e-eua-e-equipe-de-trabuco-guiam-negociacoes.ghtml"
-    },
-    {
-      "titulo": "Minério se recupera das mínimas de quatro anos",
-      "tema": "Minério / Vale - peso baixo",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/minerio-de-ferro-reduz-ganhos-apos-se-recuperar-das-minimas-de-quatro-anos/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "22/12",
-    "saldo_dia": "Leitura 15h: Goldman −62.600 e Morgan −31.441 vendem; XP +36.263 e BTG +19.390 compram; WING27 a 167.460",
-    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 a 166.396",
+    "saldo_dia": "Leitura 15h: Goldman −62.600 e Morgan −31.441 × XP +36.263 e BTG +19.390; WING27 a 167.460",
+    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461; XP −31.805",
     "comprados": [
       {
         "nome": "XP",
