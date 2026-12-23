@@ -1,27 +1,17 @@
 {
-  "atualizado": "23/12/2026 08:43 (OI do pregao 22/12)",
+  "atualizado": "23/12/2026 09:44 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
   "virada": 165495,
   "exterior": "Risk On",
-  "vix": "17,28 (-0,4%)",
+  "vix": "17,23 (-0,7%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 2.895 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 2.780 pts",
   "niveis": [
-    {
-      "nome": "Resist. EWZ call wall",
-      "valor": 184645,
-      "tipo": "resistencia"
-    },
     {
       "nome": "Resist. BOVA11 call wall",
       "valor": 175445,
       "tipo": "resistencia"
-    },
-    {
-      "nome": "Suporte EWZ put",
-      "valor": 167770,
-      "tipo": "suporte"
     },
     {
       "nome": "Virada BOVA11",
@@ -31,6 +21,16 @@
     {
       "nome": "Suporte BOVA11 put",
       "valor": 165125,
+      "tipo": "suporte"
+    },
+    {
+      "nome": "Resist. EWZ call wall",
+      "valor": 162990,
+      "tipo": "resistencia"
+    },
+    {
+      "nome": "Suporte EWZ put",
+      "valor": 151750,
       "tipo": "suporte"
     }
   ],
@@ -58,90 +58,90 @@
       "ticker": "IWM",
       "preco": "265,58",
       "regime": "Negativo",
-      "detalhe": "Virada 277,29; suporte 260"
+      "detalhe": "Virada 278,45; suporte 260"
     },
     {
       "ticker": "EWZ",
       "preco": "29,94",
       "regime": "Negativo",
-      "detalhe": "Virada 31,70; suporte 29,83; resistência 32,83"
+      "detalhe": "Virada 31,07; suporte 27; resistência 29"
     }
   ],
   "agenda": [
     {
       "hora": "09:00",
-      "evento": "BR: IPCA-15 (dez)",
+      "evento": "BR: IPCA-15 de dezembro",
       "impacto": "Alto",
-      "detalhe": "Proj. 0,67% m/m (5,08% 12m) • anterior 0,22% (4,64%)"
+      "detalhe": "0,67% vs proj. 0,66% • anterior 0,22%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Índice de preços PCE (nov)",
+      "evento": "EUA: PIB do 3º trimestre",
       "impacto": "Alto",
-      "detalhe": "Proj. 3,7% a/a (núcleo 3,4%) • anterior 3,8% (núcleo 3,3%)"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: PIB 3º tri (final, anualizado)",
-      "impacto": "Medio",
       "detalhe": "Proj. e anterior 4,3%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos de bens duráveis (nov)",
-      "impacto": "Medio",
-      "detalhe": "Anterior 0,2%"
+      "evento": "EUA: PCE e núcleo do PCE de novembro (12 meses)",
+      "impacto": "Alto",
+      "detalhe": "Proj. 3,7% / núcleo 3,4% • anterior 3,8% / 3,3%"
     },
     {
       "hora": "10:30",
-      "evento": "EUA: Pedidos iniciais de seguro-desemprego",
-      "impacto": "Baixo",
-      "detalhe": "Anterior 181 mil"
+      "evento": "EUA: Seguro-desemprego e bens duráveis",
+      "impacto": "Medio",
+      "detalhe": "Anterior 181 mil • duráveis 0,2%"
     },
     {
-      "hora": "14:30",
-      "evento": "BR: Fluxo cambial semanal (BC)",
+      "hora": "12:00",
+      "evento": "EUA: Vendas de casas novas de novembro",
       "impacto": "Baixo",
-      "detalhe": "Anterior −US$ 1,515 bi"
+      "detalhe": "Anterior 701 mil"
+    },
+    {
+      "hora": "12:30",
+      "evento": "EUA: Estoques de petróleo bruto (EIA)",
+      "impacto": "Medio",
+      "detalhe": "Anterior −2,07 mi de barris"
     }
   ],
   "noticias": [
     {
-      "titulo": "Trabuco escolhe Pessôa, Santoro e Salto para a Fazenda",
-      "tema": "Fiscal - peso alto",
-      "vies": "Alta",
-      "url": "https://www.moneytimes.com.br/trabuco-escolhe-samuel-pessoa-e-santoro-para-compor-sua-equipe-segundo-fontes"
-    },
-    {
-      "titulo": "IPCA-15 de dezembro deve acelerar para 0,67% às 9h",
-      "tema": "Inflação/Juros - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.moneytimes.com.br/ipca-15-e-dados-de-inflacao-nos-eua-mexem-com-mercado-o-que-esperar-do-ibovespa-hoje-igdl"
-    },
-    {
-      "titulo": "PCE e PIB dos EUA às 10h30; mercado vê alta do Fed em jan.",
-      "tema": "Juros EUA - peso alto",
-      "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026"
-    },
-    {
-      "titulo": "Petróleo cai mais de 3% após Trump negar plano contra Irã",
-      "tema": "Petróleo - peso médio",
+      "titulo": "DIs sobem após IPCA-15 com serviços pressionados",
+      "tema": "Juros - peso alto",
       "vies": "Baixa",
-      "url": "https://br.advfn.com/jornal/2026/12/petroleo-hoje-brent-wti-queda-trump-ira-estoques-eua"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-tem-alta-apos-ipca-15-mostrar-inflacao-de-servicos-pressionada.ghtml"
     },
     {
-      "titulo": "Minério de ferro sobe 2,3% em Dalian; apoio a Vale",
-      "tema": "Minério - peso médio",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+      "titulo": "Petróleo cai 3% após Trump negar plano imediato contra Irã",
+      "tema": "Petróleo - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mundo/trump-diz-que-eua-nao-tem-um-plano-imediato-em-relacao-ao-ira/"
+    },
+    {
+      "titulo": "Petrobras adia até jun/27 apuração da política de preços",
+      "tema": "Petrobras - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-estende-periodo-para-apuracao-de-politica-de-precos-de-combustiveis/"
+    },
+    {
+      "titulo": "Estrangeiros acumulam saída de R$ 16,1 bi da B3 em dezembro",
+      "tema": "Fluxo - peso médio",
+      "vies": "Baixa",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/22/estrangeiros-aportam-r-25-bilhes-em-aes-na-b3-na-primeira-entrada-de-recursos-de-dezembro.ghtml"
+    },
+    {
+      "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam",
+      "tema": "Política - peso baixo",
+      "vies": "Neutro",
+      "url": "https://www.infomoney.com.br/politica/quaest-mostra-que-47-aprovam-o-governo-do-presidente-lula-e-45-desaprovam/"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "22/12",
-    "saldo_dia": "WING27 a 167.460 às 15h (−3.034 pts): Goldman −62.600 e Morgan −31.441 ctr vendem; XP +36.263 e BTG +19.390 compram",
-    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 ctr a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 e XP −31.805",
+    "saldo_dia": "WING27 às 15h (167.460): Goldman −62.600 e Morgan −31.441 vendem; XP +36.263 e BTG +19.390 compram",
+    "saldo_10d": "WING27 (16–21/12): Morgan +162.741 a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461, XP −31.805",
     "comprados": [
       {
         "nome": "XP",
