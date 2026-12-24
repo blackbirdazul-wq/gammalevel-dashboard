@@ -1,21 +1,21 @@
 {
-  "atualizado": "24/12/2026 11:44 (OI do pregao 22/12)",
+  "atualizado": "24/12/2026 12:43 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
   "virada": 0,
   "exterior": "Risk On",
-  "vix": "15,40 (-1,8%)",
+  "vix": "15,13 (-3,5%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 167040,
+      "valor": 166725,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 155840,
+      "valor": 155550,
       "tipo": "suporte"
     },
     {
@@ -31,46 +31,46 @@
   ],
   "confluencias": [
     {
-      "faixa": "167.040 - 167.440",
+      "faixa": "166.725 - 167.290",
       "tipo": "Suporte",
       "ativos": "4 ativos",
-      "detalhe": "SPY put, IWM put, SPX virada, EWZ call"
+      "detalhe": "IWM put, SPY put, SPX virada, EWZ call"
     },
     {
-      "faixa": "166.125 - 166.700",
+      "faixa": "165.995 - 166.480",
       "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "SPX put, SPY virada, QQQ put, QQQ virada"
+      "detalhe": "SPX put, QQQ put, SPY virada, QQQ virada"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.421,45",
+      "preco": "7.430,89",
       "regime": "Positivo",
       "detalhe": "Virada 7.320; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "738,87",
+      "preco": "739,90",
       "regime": "Positivo",
       "detalhe": "Virada 726,09; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "682,00",
+      "preco": "682,51",
       "regime": "Positivo",
       "detalhe": "Virada 668,53; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "268,29",
+      "preco": "268,45",
       "regime": "Negativo",
       "detalhe": "Virada 275,85; suporte 265"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,27",
+      "preco": "30,32",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
