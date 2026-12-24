@@ -1,5 +1,5 @@
 {
-  "atualizado": "23/12/2026 22:46 (OI do pregao 22/12)",
+  "atualizado": "23/12/2026 23:45 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
   "virada": 0,
   "exterior": "Risk On",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 167235,
+      "valor": 167225,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 156020,
+      "valor": 156010,
       "tipo": "suporte"
     },
     {
@@ -31,13 +31,13 @@
   ],
   "confluencias": [
     {
-      "faixa": "168.125 - 168.450",
+      "faixa": "168.115 - 168.440",
       "tipo": "Suporte",
       "ativos": "3 ativos",
       "detalhe": "SPY put, IWM put, SPX virada"
     },
     {
-      "faixa": "167.235 - 167.675",
+      "faixa": "167.225 - 167.665",
       "tipo": "Suporte",
       "ativos": "4 ativos",
       "detalhe": "SPX put, QQQ put, SPY virada, QQQ virada, EWZ call"
