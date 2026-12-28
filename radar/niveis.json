@@ -1,21 +1,21 @@
 {
-  "atualizado": "28/12/2026 12:41 (OI do pregao 22/12)",
+  "atualizado": "28/12/2026 13:33 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "16,19 (+9,2%)",
+  "vix": "16,21 (+9,4%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 167875,
+      "valor": 167730,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 156620,
+      "valor": 156485,
       "tipo": "suporte"
     },
     {
@@ -31,46 +31,40 @@
   ],
   "confluencias": [
     {
-      "faixa": "167.290 - 167.875",
+      "faixa": "167.220 - 167.730",
       "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "EWZ call, QQQ put, SPY put"
-    },
-    {
-      "faixa": "166.895 - 167.160",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ virada, SPX virada, IWM put"
+      "ativos": "4 ativos",
+      "detalhe": "EWZ call, IWM put, QQQ put, SPY put, QQQ virada"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.398,99",
+      "preco": "7.398,06",
       "regime": "Positivo",
       "detalhe": "Virada 7.320; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "736,73",
+      "preco": "736,65",
       "regime": "Positivo",
       "detalhe": "Virada 726,09; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "675,20",
+      "preco": "675,07",
       "regime": "Positivo",
       "detalhe": "Virada 668,53; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "268,07",
+      "preco": "266,96",
       "regime": "Negativo",
       "detalhe": "Virada 275,85; suporte 265"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,00",
+      "preco": "30,03",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
