@@ -1,5 +1,5 @@
 {
-  "atualizado": "28/12/2026 20:20 (OI do pregao 22/12)",
+  "atualizado": "28/12/2026 21:21 (OI do pregao 22/12)",
   "pregao": "22/12/2026",
   "virada": 0,
   "exterior": "Neutro",
@@ -20,12 +20,12 @@
     },
     {
       "nome": "Resist. BOVA11 call wall",
-      "valor": 153320,
+      "valor": 153515,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte BOVA11 put",
-      "valor": 153320,
+      "valor": 153515,
       "tipo": "suporte"
     }
   ],
