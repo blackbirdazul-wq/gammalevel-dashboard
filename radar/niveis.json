@@ -1,12 +1,12 @@
 {
-  "atualizado": "29/12/2026 16:19 (OI do pregao 28/12)",
+  "atualizado": "29/12/2026 17:19 (OI do pregao 28/12)",
   "pregao": "28/12/2026",
   "virada": 165950,
   "exterior": "Neutro",
-  "vix": "15,71 (+1,8%)",
+  "vix": "15,61 (+1,2%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 5.405 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 5.020 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,7 +15,7 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168255,
+      "valor": 168345,
       "tipo": "resistencia"
     },
     {
@@ -30,52 +30,46 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 156970,
+      "valor": 157060,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "174.760 - 175.245",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "EWZ virada, BOVA11 call, SPY call"
-    },
-    {
-      "faixa": "169.825 - 170.100",
+      "faixa": "169.455 - 169.945",
       "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "SPY put, QQQ virada, SPX virada"
+      "detalhe": "IWM put, QQQ put, SPY put, QQQ virada"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.385,53",
+      "preco": "7.393,54",
       "regime": "Positivo",
       "detalhe": "Virada 7.320; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "735,39",
+      "preco": "736,21",
       "regime": "Positivo",
       "detalhe": "Virada 726,09; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "674,30",
+      "preco": "674,51",
       "regime": "Positivo",
       "detalhe": "Virada 668,53; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "265,93",
+      "preco": "266,60",
       "regime": "Negativo",
       "detalhe": "Virada 275,85; suporte 265"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,38",
+      "preco": "30,30",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
