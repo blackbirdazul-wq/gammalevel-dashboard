@@ -1,12 +1,12 @@
 {
-  "atualizado": "29/12/2026 11:31 (OI do pregao 28/12)",
+  "atualizado": "29/12/2026 12:32 (OI do pregao 28/12)",
   "pregao": "28/12/2026",
-  "virada": 165895,
+  "virada": 165950,
   "exterior": "Neutro",
-  "vix": "15,68 (+1,6%)",
+  "vix": "15,62 (+1,2%)",
   "eua_gamma": "Positivo",
   "ewz_gamma": "Negativo",
-  "contexto": "Gamma positivo, acima da virada, faltam 4.585 pts",
+  "contexto": "Gamma positivo, acima da virada, faltam 4.505 pts",
   "niveis": [
     {
       "nome": "Resist. BOVA11 call wall",
@@ -15,12 +15,12 @@
     },
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 168335,
+      "valor": 168170,
       "tipo": "resistencia"
     },
     {
       "nome": "Virada BOVA11",
-      "valor": 165895,
+      "valor": 165950,
       "tipo": "virada"
     },
     {
@@ -30,46 +30,52 @@
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 157050,
+      "valor": 156895,
       "tipo": "suporte"
     }
   ],
   "confluencias": [
     {
-      "faixa": "167.895 - 168.470",
+      "faixa": "168.170 - 168.735",
+      "tipo": "Suporte",
+      "ativos": "4 ativos",
+      "detalhe": "SPY put, SPX virada, QQQ put, EWZ call"
+    },
+    {
+      "faixa": "167.830 - 168.020",
       "tipo": "Suporte",
       "ativos": "3 ativos",
-      "detalhe": "QQQ put, SPX virada, EWZ call, QQQ virada, SPX put"
+      "detalhe": "SPX put, QQQ virada, SPY virada"
     }
   ],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.412,38",
+      "preco": "7.405,90",
       "regime": "Positivo",
       "detalhe": "Virada 7.320; suporte 7.300"
     },
     {
       "ticker": "SPY",
-      "preco": "738,06",
+      "preco": "737,44",
       "regime": "Positivo",
       "detalhe": "Virada 726,09; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "677,99",
+      "preco": "678,62",
       "regime": "Positivo",
       "detalhe": "Virada 668,53; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "267,17",
+      "preco": "266,76",
       "regime": "Negativo",
       "detalhe": "Virada 275,85; suporte 265"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,21",
+      "preco": "30,24",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
