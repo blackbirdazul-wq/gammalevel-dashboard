@@ -1,21 +1,21 @@
 {
-  "atualizado": "31/12/2026 11:28 (OI do pregao 29/12)",
+  "atualizado": "31/12/2026 12:24 (OI do pregao 29/12)",
   "pregao": "29/12/2026",
   "virada": 0,
   "exterior": "Neutro",
-  "vix": "17,57 (+4,5%)",
-  "eua_gamma": "Positivo",
+  "vix": "17,48 (+3,9%)",
+  "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169725,
+      "valor": 168605,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158345,
+      "valor": 157300,
       "tipo": "suporte"
     },
     {
@@ -29,48 +29,35 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "170.300 - 170.675",
-      "tipo": "Pivo",
-      "ativos": "3 ativos",
-      "detalhe": "QQQ put, SPY put, SPX virada, QQQ virada"
-    },
-    {
-      "faixa": "169.725 - 169.850",
-      "tipo": "Suporte",
-      "ativos": "3 ativos",
-      "detalhe": "SPX put, SPY virada, EWZ call"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.331,44",
-      "regime": "Positivo",
-      "detalhe": "Virada 7.320; suporte 7.300"
+      "preco": "7.277,77",
+      "regime": "Negativo",
+      "detalhe": "Virada 7.320; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "729,61",
-      "regime": "Positivo",
+      "preco": "724,77",
+      "regime": "Negativo",
       "detalhe": "Virada 726,09; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "669,63",
-      "regime": "Positivo",
+      "preco": "663,68",
+      "regime": "Negativo",
       "detalhe": "Virada 668,53; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "262,45",
+      "preco": "260,14",
       "regime": "Negativo",
       "detalhe": "Virada 275,85; suporte 265"
     },
     {
       "ticker": "EWZ",
-      "preco": "29,98",
+      "preco": "30,18",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
