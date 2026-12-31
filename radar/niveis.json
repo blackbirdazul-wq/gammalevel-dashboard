@@ -1,21 +1,21 @@
 {
-  "atualizado": "31/12/2026 18:15 (OI do pregao 29/12)",
+  "atualizado": "31/12/2026 19:17 (OI do pregao 29/12)",
   "pregao": "29/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "17,67 (+5,1%)",
+  "vix": "17,69 (+5,2%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 170125,
+      "valor": 170135,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158720,
+      "valor": 158725,
       "tipo": "suporte"
     },
     {
@@ -31,7 +31,7 @@
   ],
   "confluencias": [
     {
-      "faixa": "176.850 - 177.195",
+      "faixa": "176.860 - 177.205",
       "tipo": "Resistencia",
       "ativos": "3 ativos",
       "detalhe": "EWZ virada, IWM call, SPY call"
