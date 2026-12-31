@@ -1,21 +1,21 @@
 {
-  "atualizado": "31/12/2026 14:20 (OI do pregao 29/12)",
+  "atualizado": "31/12/2026 15:17 (OI do pregao 29/12)",
   "pregao": "29/12/2026",
   "virada": 0,
   "exterior": "Risk Off",
-  "vix": "18,47 (+9,8%)",
+  "vix": "19,11 (+13,6%)",
   "eua_gamma": "Negativo",
   "ewz_gamma": "Negativo",
   "contexto": "",
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 169585,
+      "valor": 170010,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158215,
+      "valor": 158610,
       "tipo": "suporte"
     },
     {
@@ -33,31 +33,31 @@
   "exterior_lista": [
     {
       "ticker": "SPX",
-      "preco": "7.232,12",
+      "preco": "7.225,45",
       "regime": "Negativo",
       "detalhe": "Virada 7.320; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
-      "preco": "720,19",
+      "preco": "719,63",
       "regime": "Negativo",
       "detalhe": "Virada 726,09; suporte 730"
     },
     {
       "ticker": "QQQ",
-      "preco": "658,57",
+      "preco": "657,94",
       "regime": "Negativo",
       "detalhe": "Virada 668,53; suporte 670"
     },
     {
       "ticker": "IWM",
-      "preco": "258,57",
+      "preco": "258,39",
       "regime": "Negativo",
       "detalhe": "Virada 275,85; suporte 265"
     },
     {
       "ticker": "EWZ",
-      "preco": "30,01",
+      "preco": "29,93",
       "regime": "Negativo",
       "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
     }
