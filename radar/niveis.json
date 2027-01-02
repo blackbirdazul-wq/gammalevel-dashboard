@@ -1,5 +1,5 @@
 {
-  "atualizado": "02/01/2027 07:14 (OI do pregao 29/12)",
+  "atualizado": "02/01/2027 11:22 (OI do pregao 29/12)",
   "pregao": "29/12/2026",
   "virada": 0,
   "exterior": "Neutro",
@@ -29,13 +29,20 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [],
+  "confluencias": [
+    {
+      "faixa": "173.580 - 173.900",
+      "tipo": "Resistencia",
+      "ativos": "3 ativos",
+      "detalhe": "IWM put, SPX put, QQQ virada"
+    }
+  ],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.265,61",
       "regime": "Negativo",
-      "detalhe": "Virada 7.427; abaixo = risco de movimento forte"
+      "detalhe": "Virada 7.317; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
@@ -53,7 +60,7 @@
       "ticker": "IWM",
       "preco": "259,94",
       "regime": "Negativo",
-      "detalhe": "Virada 277,68; suporte 255"
+      "detalhe": "Virada 275,06; suporte 265"
     },
     {
       "ticker": "EWZ",
@@ -64,32 +71,32 @@
   ],
   "agenda": [
     {
-      "hora": "10:00",
-      "evento": "BR: PMI Industrial S&P Global (dez)",
+      "hora": "08:25",
+      "evento": "BR: Boletim Focus (BC) – 1º de 2027",
       "impacto": "Medio",
+      "detalhe": "Anterior: IPCA 2027 5,38% • Selic fim 2027 12,75%"
+    },
+    {
+      "hora": "10:00",
+      "evento": "BR: PMI industrial S&P Global (dez)",
+      "impacto": "Baixo",
       "detalhe": "Anterior 43,4"
     },
     {
       "hora": "10:00",
       "evento": "EUA: Discurso de Michael Barr (Fed)",
       "impacto": "Medio",
-      "detalhe": "Vice-presidente de Supervisão do Fed"
-    },
-    {
-      "hora": "11:30",
-      "evento": "BR: Boletim Focus (BC) – 1º de 2027",
-      "impacto": "Medio",
-      "detalhe": "Anterior: IPCA 2027 5,38% • Selic 12,75% • câmbio R$ 5,55"
+      "detalhe": "Vice-presidente de supervisão do Fed"
     },
     {
       "hora": "11:45",
-      "evento": "EUA: PMI Industrial S&P Global final (dez)",
+      "evento": "EUA: PMI industrial S&P Global final (dez)",
       "impacto": "Medio",
       "detalhe": "Proj. 52,2 • anterior 53,8"
     },
     {
       "hora": "12:00",
-      "evento": "EUA: Gastos com construção (nov)",
+      "evento": "EUA: Gastos com construção (mensal)",
       "impacto": "Baixo",
       "detalhe": "Proj. 0,5% • anterior 1,7%"
     },
@@ -102,41 +109,41 @@
   ],
   "noticias": [
     {
-      "titulo": "EUA e Israel retomam ataques ao Irã; tensão no Golfo",
+      "titulo": "Ataques de EUA e Israel ao Irã: petróleo pode ir a US$ 100",
       "tema": "Geopolítica - peso alto",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mundo/eua-e-israel-retomam-ataques-ao-ira-explosoes-atingem-teera-e-outras-cidades"
+      "url": "https://www.infomoney.com.br/mercados/preco-do-petroleo-deve-disparar-para-us100-apos-ataques-dos-eua-ao-ira/"
     },
     {
-      "titulo": "Petróleo deve disparar na reabertura após ataque ao Irã",
-      "tema": "Petróleo - peso alto",
-      "vies": "Alta",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027"
-    },
-    {
-      "titulo": "Ata hawkish do Fed pesou no último pregão de 2026",
-      "tema": "Juros EUA - peso médio",
+      "titulo": "Ata do Fed abre espaço para novas altas de juros em 2027",
+      "tema": "Juros EUA - peso alto",
       "vies": "Baixa",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/30/ibovespa-termina-ultimo-pregao-do-ano-estavel-e-registra-pior-variacao-anual-desde-2024.ghtml"
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs"
     },
     {
-      "titulo": "Trabuco é peça-chave para valorização do real em 2027",
-      "tema": "Câmbio - peso médio",
-      "vies": "Alta",
-      "url": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml"
-    },
-    {
-      "titulo": "Lula veta 97 trechos da LDO 2027, incluindo emendas",
+      "titulo": "Déficit primário e Caged negativo reforçam temor fiscal",
       "tema": "Fiscal - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026"
+    },
+    {
+      "titulo": "Dólar sobe 0,92% a R$ 5,73 no último pregão de 2026",
+      "tema": "Câmbio - peso médio",
+      "vies": "Baixa",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-encerra-2026-sob-expectativa-de-novos-sinais-sobre-os-juros-dos-eua/"
+    },
+    {
+      "titulo": "Petróleo após alta de 48% em 2026; Petrobras no radar",
+      "tema": "Petróleo - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas"
+      "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
     "data": "30/12",
-    "saldo_dia": "WIN G27 a 170.545 (−221 pts vs ajuste) na leitura das 15h: Ágora maior vendedora (−16.747), Ideal maior compradora (+13.811)",
-    "saldo_10d": "G27 (8 pregões): Morgan +125.711 a 165.279 e Ideal +83.861 comprados; Ágora −171.823 a 167.320 e Goldman −114.184 vendidos",
+    "saldo_dia": "WIN G27 a 170.545 (−221 pts vs ajuste) às 15h: Ágora maior vendedora; Ideal maior compradora pelo 3º pregão",
+    "saldo_10d": "G27 (16–29/12): Morgan +125.711 a 165.279 e Ideal +83.861 × Ágora −171.823 e Goldman −114.184",
     "comprados": [
       {
         "nome": "Ideal",
@@ -149,7 +156,7 @@
         "pm": 170187
       },
       {
-        "nome": "Morgan Stanley",
+        "nome": "Morgan",
         "ctr": 8847,
         "pm": 171755
       },
