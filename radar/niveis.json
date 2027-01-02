@@ -1,5 +1,5 @@
 {
-  "atualizado": "01/01/2027 23:14 (OI do pregao 29/12)",
+  "atualizado": "02/01/2027 07:14 (OI do pregao 29/12)",
   "pregao": "29/12/2026",
   "virada": 0,
   "exterior": "Neutro",
@@ -10,12 +10,12 @@
   "niveis": [
     {
       "nome": "Resist. EWZ call wall",
-      "valor": 170125,
+      "valor": 187235,
       "tipo": "resistencia"
     },
     {
       "nome": "Suporte EWZ put",
-      "valor": 158720,
+      "valor": 170125,
       "tipo": "suporte"
     },
     {
@@ -29,163 +29,156 @@
       "tipo": "suporte"
     }
   ],
-  "confluencias": [
-    {
-      "faixa": "176.850 - 177.195",
-      "tipo": "Resistencia",
-      "ativos": "3 ativos",
-      "detalhe": "EWZ virada, IWM call, SPY call"
-    }
-  ],
+  "confluencias": [],
   "exterior_lista": [
     {
       "ticker": "SPX",
       "preco": "7.265,61",
       "regime": "Negativo",
-      "detalhe": "Virada 7.320; abaixo = risco de movimento forte"
+      "detalhe": "Virada 7.427; abaixo = risco de movimento forte"
     },
     {
       "ticker": "SPY",
       "preco": "723,41",
       "regime": "Negativo",
-      "detalhe": "Virada 726,09; suporte 730"
+      "detalhe": "Virada 727,52; suporte 700"
     },
     {
       "ticker": "QQQ",
       "preco": "662,52",
       "regime": "Negativo",
-      "detalhe": "Virada 668,53; suporte 670"
+      "detalhe": "Virada 674,18; suporte 650"
     },
     {
       "ticker": "IWM",
       "preco": "259,94",
       "regime": "Negativo",
-      "detalhe": "Virada 275,85; suporte 265"
+      "detalhe": "Virada 277,68; suporte 255"
     },
     {
       "ticker": "EWZ",
       "preco": "29,91",
       "regime": "Negativo",
-      "detalhe": "Virada 31,07; suporte 27,83; resistência 29,83"
+      "detalhe": "Virada 31,87; suporte 29,83; resistência 32,83"
     }
   ],
   "agenda": [
     {
-      "hora": "09:00",
-      "evento": "BR: IPCA-15 (dez)",
-      "impacto": "Alto",
-      "detalhe": "0,67% vs proj. 0,66% • anterior 0,22% • 12m 5,08%"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: Índice de preços PCE (nov)",
-      "impacto": "Alto",
-      "detalhe": "0,1% vs proj. 0,3% • núcleo 0,2% vs proj. 0,3%"
-    },
-    {
-      "hora": "10:30",
-      "evento": "EUA: PIB 3º tri (final)",
+      "hora": "10:00",
+      "evento": "BR: PMI Industrial S&P Global (dez)",
       "impacto": "Medio",
-      "detalhe": "4,3% vs proj. 4,3% • anterior 4,3%"
+      "detalhe": "Anterior 43,4"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Pedidos de auxílio-desemprego",
+      "hora": "10:00",
+      "evento": "EUA: Discurso de Michael Barr (Fed)",
       "impacto": "Medio",
-      "detalhe": "181 mil vs proj. 190 mil"
+      "detalhe": "Vice-presidente de Supervisão do Fed"
     },
     {
-      "hora": "10:30",
-      "evento": "EUA: Encomendas de bens duráveis (nov)",
+      "hora": "11:30",
+      "evento": "BR: Boletim Focus (BC) – 1º de 2027",
       "impacto": "Medio",
-      "detalhe": "−1,6% vs proj. −0,6%"
+      "detalhe": "Anterior: IPCA 2027 5,38% • Selic 12,75% • câmbio R$ 5,55"
     },
     {
-      "hora": "12:30",
-      "evento": "EUA: Estoques de petróleo (DoE)",
+      "hora": "11:45",
+      "evento": "EUA: PMI Industrial S&P Global final (dez)",
+      "impacto": "Medio",
+      "detalhe": "Proj. 52,2 • anterior 53,8"
+    },
+    {
+      "hora": "12:00",
+      "evento": "EUA: Gastos com construção (nov)",
       "impacto": "Baixo",
-      "detalhe": "+828 mil barris vs proj. −764 mil"
+      "detalhe": "Proj. 0,5% • anterior 1,7%"
+    },
+    {
+      "hora": "16:30",
+      "evento": "EUA: Discurso de Lisa Cook (Fed)",
+      "impacto": "Medio",
+      "detalhe": "Diretora do Fed"
     }
   ],
   "noticias": [
     {
-      "titulo": "Trabuco confirma Salto no Tesouro e Pessôa na SPE",
-      "tema": "Fiscal - peso alto",
+      "titulo": "EUA e Israel retomam ataques ao Irã; tensão no Golfo",
+      "tema": "Geopolítica - peso alto",
+      "vies": "Baixa",
+      "url": "https://www.infomoney.com.br/mundo/eua-e-israel-retomam-ataques-ao-ira-explosoes-atingem-teera-e-outras-cidades"
+    },
+    {
+      "titulo": "Petróleo deve disparar na reabertura após ataque ao Irã",
+      "tema": "Petróleo - peso alto",
       "vies": "Alta",
-      "url": "https://www.infomoney.com.br/politica/trabuco-confirma-felipe-salto-samuel-pessoa-e-laura-carvalho-na-equipe-da-fazenda"
+      "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027"
     },
     {
-      "titulo": "IPCA-15 anualizado é o mais alto em 4 anos",
-      "tema": "Juros BR - peso alto",
+      "titulo": "Ata hawkish do Fed pesou no último pregão de 2026",
+      "tema": "Juros EUA - peso médio",
       "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/economia/ipca-15-anualizado-e-o-mais-alto-em-4-anos-e-pressao-deve-continuar-em-2027/"
+      "url": "https://valor.globo.com/financas/noticia/2026/12/30/ibovespa-termina-ultimo-pregao-do-ano-estavel-e-registra-pior-variacao-anual-desde-2024.ghtml"
     },
     {
-      "titulo": "Petrobras, PRIO e Brava caem com baixa do petróleo",
-      "tema": "Petróleo - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo"
+      "titulo": "Trabuco é peça-chave para valorização do real em 2027",
+      "tema": "Câmbio - peso médio",
+      "vies": "Alta",
+      "url": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml"
     },
     {
-      "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027",
-      "tema": "Fluxo - peso médio",
-      "vies": "Baixa",
-      "url": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/"
-    },
-    {
-      "titulo": "Minério reduz ganhos após mínimas de quatro anos",
-      "tema": "Minério - peso baixo",
+      "titulo": "Lula veta 97 trechos da LDO 2027, incluindo emendas",
+      "tema": "Fiscal - peso médio",
       "vies": "Neutro",
-      "url": "https://www.infomoney.com.br/mercados/minerio-de-ferro-reduz-ganhos-apos-se-recuperar-das-minimas-de-quatro-anos/"
+      "url": "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas"
     }
   ],
   "aviso": "Estimativas, sem garantia. Negativo estica, positivo trava.",
   "players": {
-    "data": "22/12",
-    "saldo_dia": "WING27 (leitura 15h, 167.460): Goldman −62.600 e Morgan −31.441 vendem; XP +36.263 e BTG +19.390 compram",
-    "saldo_10d": "G27 (16–21/12): Morgan +162.741 a 165.984 × Ágora −165.195 a 167.194; Goldman −39.461 e XP −31.805 vendidos",
+    "data": "30/12",
+    "saldo_dia": "WIN G27 a 170.545 (−221 pts vs ajuste) na leitura das 15h: Ágora maior vendedora (−16.747), Ideal maior compradora (+13.811)",
+    "saldo_10d": "G27 (8 pregões): Morgan +125.711 a 165.279 e Ideal +83.861 comprados; Ágora −171.823 a 167.320 e Goldman −114.184 vendidos",
     "comprados": [
       {
-        "nome": "XP",
-        "ctr": 36263,
-        "pm": 168953
+        "nome": "Ideal",
+        "ctr": 13811,
+        "pm": 171960
       },
       {
         "nome": "BTG",
-        "ctr": 19390,
-        "pm": 168814
+        "ctr": 11478,
+        "pm": 170187
       },
       {
-        "nome": "Itaú",
-        "ctr": 9370,
-        "pm": 168642
+        "nome": "Morgan Stanley",
+        "ctr": 8847,
+        "pm": 171755
       },
       {
-        "nome": "Citigroup",
-        "ctr": 7976,
-        "pm": 167743
+        "nome": "Inter",
+        "ctr": 4980,
+        "pm": 170618
       }
     ],
     "vendidos": [
       {
+        "nome": "Ágora",
+        "ctr": -16747,
+        "pm": 171169
+      },
+      {
+        "nome": "Genial",
+        "ctr": -12573,
+        "pm": 171174
+      },
+      {
         "nome": "Goldman",
-        "ctr": -62600,
-        "pm": 167916
+        "ctr": -5404,
+        "pm": 171112
       },
       {
-        "nome": "Morgan",
-        "ctr": -31441,
-        "pm": 168347
-      },
-      {
-        "nome": "BGC",
-        "ctr": -5380,
-        "pm": 167492
-      },
-      {
-        "nome": "Ideal",
-        "ctr": -4665,
-        "pm": "n/d"
+        "nome": "Itau",
+        "ctr": -5303,
+        "pm": 170354
       }
     ]
   }
